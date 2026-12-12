@@ -9,12 +9,23 @@
     "6df5b5266473": 1797060672520,
     "124234434a7d": 1797060672520,
     "4d04e022317c": 1797066098777,
-    "9093427bec49": 1797066098777
+    "9093427bec49": 1797066098777,
+    "3555d94bab06": 1797110644295,
+    "9ca54d68d6bd": 1797110644295,
+    "0a09898cf0b4": 1797110644295,
+    "e5b7bcae1a48": 1797110644295,
+    "b4c4c7d861e4": 1797110644295,
+    "6c3d3c13dca3": 1797110644295,
+    "87c7978c7804": 1797110644295,
+    "b3c54c3284c8": 1797110644295,
+    "81bd4db3ff4f": 1797110644295,
+    "c83db6fbb377": 1797110644295,
+    "79aca0282509": 1797110644295
   },
   "drafts": {
     "20261212-bf9d2c": {
       "id": "20261212-bf9d2c",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797060675304,
       "source": "CNBC",
       "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
@@ -26,7 +37,7 @@
     },
     "20261212-4760c2": {
       "id": "20261212-4760c2",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797060676083,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -38,7 +49,7 @@
     },
     "20261212-909342": {
       "id": "20261212-909342",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797066100635,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/12/weight-loss-drugs-glp-1-uk-festive-food-drinks-sales",
@@ -47,12 +58,38 @@
       "caption": "Weight-loss jabs may be taking the fun out of the Christmas shop 🎄\n\nA consultancy report suggests people taking GLP-1 weight-loss medication could trim £100m from UK festive food and drink sales. Buyers are cutting back on items like alcohol, chocolate and meat. As many as 6.75 million adults could be using these drugs over the festive period.\n\nWould you change your Christmas shop if you were on weight-loss medication? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #consumerspending #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-909342.jpg",
       "messageId": 6
+    },
+    "20261212-b4c4c7": {
+      "id": "20261212-b4c4c7",
+      "status": "pending",
+      "createdAt": 1797110647498,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "storyTitle": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "headline": "Nvidia boss faces fresh questions over China chip saga",
+      "caption": "The Nvidia CEO scandal keeps growing, and key answers are still missing 🤔\n\nNvidia's chief executive, Jensen Huang, has faced lawmakers again over an alleged espionage case linked to an affair with a suspected Chinese spy. Questions also remain about what the company knew about illegal chip smuggling. Lawmakers have promised closer checks on Nvidia in the coming weeks.\n\nShould tech bosses face tougher rules over national security? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#nvidia #bigtech #businessnews #tech #businessnews",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-b4c4c7.jpg",
+      "messageId": 7
+    },
+    "20261212-0a0989": {
+      "id": "20261212-0a0989",
+      "status": "pending",
+      "createdAt": 1797110648506,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+      "storyTitle": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "headline": "£90bn of water debt could move onto the government's books",
+      "caption": "£90bn of water company debt could be counted as public debt 💧\n\nThe UK's statistics agency is considering whether more than £90bn of liabilities owed by English and Welsh water companies should count as public debt. Campaigners say this would remove a key reason for avoiding full nationalisation of the sector. The move could come before Andy Burnham sets out his plans for water.\n\nShould water companies be brought fully into public ownership? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#water #ukeconomy #publicfinance #businessnews #businessnews",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-0a0989.jpg",
+      "messageId": 8
     }
   },
   "draftLog": [
     1797060676032,
     1797060676519,
-    1797066101449
+    1797066101449,
+    1797110648448,
+    1797110648899
   ],
   "telegramOffset": 959632742
 }
