@@ -11,7 +11,7 @@ const api = async (token, method, body) => {
   return data.result;
 };
 
-export async function sendDraft({ token, chatId }, draft, jpg) {
+export async function sendDraft({ token, chatId }, draft, jpg, manual = false) {
   const form = new FormData();
   form.append("chat_id", chatId);
   form.append("photo", new Blob([jpg], { type: "image/jpeg" }), `${draft.id}.jpg`);
@@ -24,7 +24,7 @@ export async function sendDraft({ token, chatId }, draft, jpg) {
     JSON.stringify({
       inline_keyboard: [
         [
-          { text: "✅ Post to Instagram", callback_data: `post:${draft.id}` },
+          { text: manual ? "✅ Send me the files" : "✅ Post to Instagram", callback_data: `post:${draft.id}` },
           { text: "❌ Skip", callback_data: `skip:${draft.id}` },
         ],
         [{ text: "Read the source", url: draft.link }],
@@ -52,3 +52,23 @@ export const sendMessage = (token, chatId, text, replyTo) =>
   api(token, "sendMessage", { chat_id: chatId, text, reply_to_message_id: replyTo, disable_web_page_preview: true }).catch((e) =>
     console.warn(e.message)
   );
+
+export async function sendDocument(token, chatId, bytes, filename, caption, replyTo) {
+  const form = new FormData();
+  form.append("chat_id", chatId);
+  form.append("document", new Blob([bytes], { type: "image/jpeg" }), filename);
+  if (caption) form.append("caption", caption);
+  if (replyTo) form.append("reply_to_message_id", String(replyTo));
+  return api(token, "sendDocument", form);
+}
+
+const escapeHtml = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// The caption in a code block, so one tap copies all of it.
+export const sendCaption = (token, chatId, caption) =>
+  api(token, "sendMessage", {
+    chat_id: chatId,
+    text: `<b>Caption (tap to copy):</b>\n<pre>${escapeHtml(caption)}</pre>`,
+    parse_mode: "HTML",
+    disable_web_page_preview: true,
+  });
