@@ -1,0 +1,49 @@
+name: News bot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *" # every 15 minutes (GitHub may run it a few minutes late)
+  workflow_dispatch: {} # lets you run it by hand from the Actions tab
+
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write # needed to save state.json and draft images back to the repo
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run bot
+        run: node src/run.js
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+
+      - name: Save state and draft images
+        if: always()
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add -A drafts state.json
+          if git diff --cached --quiet; then
+            echo "Nothing to save."
+          else
+            git commit -m "bot: update drafts and state"
+            git push
+          fi
