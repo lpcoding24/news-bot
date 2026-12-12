@@ -7,7 +7,9 @@
     "a08ff37a94b4": 1797060672520,
     "bf9d2cbee274": 1797060672520,
     "6df5b5266473": 1797060672520,
-    "124234434a7d": 1797060672520
+    "124234434a7d": 1797060672520,
+    "4d04e022317c": 1797066098777,
+    "9093427bec49": 1797066098777
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -33,11 +35,24 @@
       "caption": "Data breach hits Ryanair and Jet2 customers 🔐\n\nA data breach has affected 575,000 passengers of Ryanair and Jet2. Separately, UK sales platform Gumtree reported a cyber-security incident that involved private customer information. Cyber attacks are becoming a regular threat for big consumer brands.\n\nHave you ever had to change your details after a data breach? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#databreach #cybersecurity #ryanair #businessnews #businessnews",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-4760c2.jpg",
       "messageId": 5
+    },
+    "20261212-909342": {
+      "id": "20261212-909342",
+      "status": "pending",
+      "createdAt": 1797066100635,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/12/weight-loss-drugs-glp-1-uk-festive-food-drinks-sales",
+      "storyTitle": "Weight-loss drugs could trim £100m from UK festive food and drinks sales",
+      "headline": "Weight-loss jabs could cut £100m from Christmas food sales",
+      "caption": "Weight-loss jabs may be taking the fun out of the Christmas shop 🎄\n\nA consultancy report suggests people taking GLP-1 weight-loss medication could trim £100m from UK festive food and drink sales. Buyers are cutting back on items like alcohol, chocolate and meat. As many as 6.75 million adults could be using these drugs over the festive period.\n\nWould you change your Christmas shop if you were on weight-loss medication? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #consumerspending #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-909342.jpg",
+      "messageId": 6
     }
   },
   "draftLog": [
     1797060676032,
-    1797060676519
+    1797060676519,
+    1797066101449
   ],
   "telegramOffset": 959632742
 }
