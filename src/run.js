@@ -46,6 +46,28 @@ async function handleApprovals(state, env) {
       await tg.clearButtons(tgEnv.token, tgEnv.chatId, draft.messageId, draft.link);
       continue;
     }
+    if (action === "post" && env.manual) {
+      // Manual mode (no Instagram keys yet): send the full-quality image and the caption to copy.
+      const file = path.join(DRAFTS_DIR, `${draft.id}.jpg`);
+      if (!fs.existsSync(file)) {
+        await tg.answerCallback(tgEnv.token, cq.id, "The image for this draft is missing.");
+        continue;
+      }
+      await tg.answerCallback(tgEnv.token, cq.id, "Sending the image and caption…");
+      try {
+        await tg.sendDocument(tgEnv.token, tgEnv.chatId, fs.readFileSync(file), `successbehindit-${draft.id}.jpg`,
+          "📲 Full-quality image. Save it, then post it on Instagram.", draft.messageId);
+        await tg.sendCaption(tgEnv.token, tgEnv.chatId, draft.caption);
+        draft.status = "sent";
+        draft.postedAt = Date.now();
+        removeImage(draft);
+        await tg.clearButtons(tgEnv.token, tgEnv.chatId, draft.messageId, draft.link);
+      } catch (err) {
+        console.error(err);
+        await tg.sendMessage(tgEnv.token, tgEnv.chatId, `⚠️ Couldn't send this one: ${err.message}\nTap the button again to retry.`, draft.messageId);
+      }
+      continue;
+    }
     if (action === "post") {
       await tg.answerCallback(tgEnv.token, cq.id, "Posting to Instagram…");
       try {
@@ -111,7 +133,7 @@ async function makeDrafts(state, env) {
       caption: buildCaption(p),
       imageUrl: imageUrlFor(`${id}.jpg`),
     };
-    draft.messageId = await tg.sendDraft({ token: env.TELEGRAM_BOT_TOKEN, chatId: env.TELEGRAM_CHAT_ID }, draft, jpg);
+    draft.messageId = await tg.sendDraft({ token: env.TELEGRAM_BOT_TOKEN, chatId: env.TELEGRAM_CHAT_ID }, draft, jpg, env.manual);
     state.drafts[id] = draft;
     state.draftLog.push(Date.now());
     console.log(`Draft sent: ${p.headline}`);
@@ -119,7 +141,12 @@ async function makeDrafts(state, env) {
 }
 
 async function main() {
-  const env = requireEnv("ANTHROPIC_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "IG_USER_ID", "IG_ACCESS_TOKEN");
+  const env = requireEnv("ANTHROPIC_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID");
+  env.IG_USER_ID = process.env.IG_USER_ID;
+  env.IG_ACCESS_TOKEN = process.env.IG_ACCESS_TOKEN;
+  // Without Instagram keys the bot runs in manual mode: you post the image yourself.
+  env.manual = !env.IG_USER_ID || !env.IG_ACCESS_TOKEN;
+  console.log(env.manual ? "Manual mode: no Instagram keys, so approved drafts are sent to you to post." : "Auto mode: approved drafts post to Instagram.");
   const state = loadState();
   try {
     await handleApprovals(state, env);
