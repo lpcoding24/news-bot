@@ -31,7 +31,27 @@
     "1a3afbd1d058": 1797149743426,
     "d50623654663": 1797153344208,
     "584b9e6e6998": 1797154262525,
-    "fd2a1dcc2351": 1797154262525
+    "fd2a1dcc2351": 1797154262525,
+    "83025392c7f4": 1797197453323,
+    "f8b6790da116": 1797197453323,
+    "8e5861356761": 1797197453323,
+    "bfe10ec91354": 1797197453323,
+    "8f61d1f0af93": 1797197453323,
+    "892a9c7ca9af": 1797197453323,
+    "821e2172e086": 1797197453323,
+    "50fe6ac039dd": 1797197453323,
+    "834bf7488613": 1797197453323,
+    "c33e033bbd96": 1797197453323,
+    "872af457e154": 1797197453323,
+    "a8e3b7bf59b2": 1797197453323,
+    "59d0e1edd95d": 1797197453323,
+    "566deda66f7e": 1797197453323,
+    "a3019030bebd": 1797197453323,
+    "ab1acf6ff106": 1797197453323,
+    "49b13284a3a2": 1797197453323,
+    "9d7ef0d2d1e1": 1797197453323,
+    "224124106811": 1797197453323,
+    "2c933dbea734": 1797197453323
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -120,7 +140,7 @@
     },
     "20261213-d50623": {
       "id": "20261213-d50623",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797153346225,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
@@ -141,15 +161,39 @@
       "caption": "Some Aston Martin F1 staff have quit over a new sponsor's deal 🏎️\n\nSeveral people left Aston Martin's Formula One team after being asked to promote Ondas, a tech firm with a multimillion dollar contract to build drones for Israel's Ministry of Defence. The three-and-a-half year marketing partnership put Ondas's logo on Fernando Alonso's and Lance Stroll's cars in the final races of the season.\n\nShould F1 teams be able to take sponsors linked to the military? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#formulaone #astonmartin #businessnews #sponsorship #businessnews",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-584b9e.jpg",
       "messageId": 12
+    },
+    "20261213-50fe6a": {
+      "id": "20261213-50fe6a",
+      "status": "pending",
+      "createdAt": 1797197456400,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/prize-draw-operator-winvia-hits-jackpot-with-romania-sale-13623366",
+      "storyTitle": "Prize draw operator Winvia hits jackpot with Romania sale",
+      "headline": "Prize draw firm sells Romanian arm for half its value",
+      "caption": "A London-listed prize draw firm is set for a big pre-Christmas boost 🎯\n\nWinvia Entertainment, a prize draw operator listed in London, is selling its online gaming arm in Romania for more than £150m. That sum is equal to half the company's current market value. It would give the business a useful lift just before the Christmas period.\n\nDo you ever buy prize draw tickets, or do you prefer other ways to win? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #deals #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-50fe6a.jpg",
+      "messageId": 13
+    },
+    "20261213-8e5861": {
+      "id": "20261213-8e5861",
+      "status": "pending",
+      "createdAt": 1797197457213,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
+      "storyTitle": "BP close to offloading historic North Sea operations",
+      "headline": "BP nears sale of its historic North Sea business",
+      "caption": "BP is close to selling off its historic North Sea operations 🛢️\n\nBP is close to offloading its long-standing North Sea business. The move comes months after the company started a sale process, which shone a light on how challenging the economics of UK oil production have become. It is a sign of how the energy giant is reshaping its portfolio.\n\nShould the UK keep producing North Sea oil, or move faster to other energy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#energy #bp #oilandgas #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-8e5861.jpg",
+      "messageId": 14
     }
   },
   "draftLog": [
-    1797110648448,
-    1797110648899,
     1797145269132,
     1797147946362,
     1797153346809,
-    1797154265485
+    1797154265485,
+    1797197457163,
+    1797197457675
   ],
   "telegramOffset": 959632742
 }
