@@ -22,7 +22,10 @@
     "c83db6fbb377": 1797110644295,
     "79aca0282509": 1797110644295,
     "877b8d61dcb7": 1797145266256,
-    "dda466e341cf": 1797145266256
+    "dda466e341cf": 1797145266256,
+    "57f4913e9a1a": 1797147943409,
+    "2f687e343875": 1797147943409,
+    "3f130b7a62b4": 1797147943409
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -96,15 +99,26 @@
       "caption": "Europe wants to take on Starlink in the space race 🛰️\n\nThe European Commission has proposed reserving part of a radio band for European players, so phones can connect directly to satellites. Brussels wants a 'sovereign' network for mobile services and military communications, but the story notes it faces numerous obstacles.\n\nShould Europe build its own rival to Starlink, or rely on what already exists? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#starlink #spacetech #europe #businessnews #businessnews",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-dda466.jpg",
       "messageId": 9
+    },
+    "20261213-2f687e": {
+      "id": "20261213-2f687e",
+      "status": "pending",
+      "createdAt": 1797147945712,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+      "storyTitle": "Download with care: fake mobile apps can cost you dear",
+      "headline": "Fake app icons are tricking kids into spending money",
+      "caption": "Your child's game app might be a fake 📱\n\nFake apps made to look like Roblox, PayPal or Netflix are appearing in the Google Play Store, and children are often the ones targeted. One example in the story shows a child asking for card details to buy extra coins, with a $49.99 charge waiting to go through. Keep an eye on what gets installed and who is typing in card details.\n\nDo your kids ask to download games on your phone? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#onlinesafety #mobileapps #parentingtips #technews #businessnews",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-2f687e.jpg",
+      "messageId": 10
     }
   },
   "draftLog": [
-    1797060676032,
-    1797060676519,
     1797066101449,
     1797110648448,
     1797110648899,
-    1797145269132
+    1797145269132,
+    1797147946362
   ],
   "telegramOffset": 959632742
 }
