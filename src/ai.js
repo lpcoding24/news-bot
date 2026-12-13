@@ -9,6 +9,8 @@ Your job: from a list of fresh news stories, choose the ones genuinely worth pos
 Choose stories about: big company moves, deals and takeovers, surprising earnings or numbers, famous brands, founders and billionaires, major launches, big layoffs or closures, market-moving events people will talk about.
 Skip: party politics, crime, deaths and tragedies, personal finance advice, stock tips or predictions, small or local stories, live blogs, opinion pieces, anything vague or unconfirmed.
 If several stories cover the same event, choose at most one of them.
+Skip stories that are mainly about party politics, war or the military, crime, scandals or allegations about a named person, or health and medical treatment. Prefer stories about companies, money, deals, launches, earnings, jobs and prices that most people can relate to.
+Never ask a question that invites people to take a political side. Ask about the reader's own habits, opinions on products or brands, or predictions instead.
 It is fine to choose nothing.
 
 Rules for writing:
@@ -68,10 +70,12 @@ export async function writePosts(stories, maxPosts, apiKey) {
 }
 
 export function buildCaption(post) {
-  const tags = [...new Set([...(post.hashtags || []).map((t) => t.replace(/^#/, "").replace(/\s+/g, "")), "businessnews", "success"])]
-    .slice(0, 5)
-    .map((t) => `#${t.toLowerCase()}`)
-    .join(" ");
+  // Up to 3 story tags from Claude, then the two page tags, with no duplicates.
+  const fixed = ["businessnews", "success"];
+  const own = [...new Set((post.hashtags || []).map((t) => t.replace(/^#/, "").replace(/\s+/g, "").toLowerCase()))]
+    .filter((t) => t && !fixed.includes(t))
+    .slice(0, 3);
+  const tags = [...own, ...fixed].map((t) => `#${t}`).join(" ");
   return [
     post.captionHook.trim(),
     post.captionBody.trim(),
