@@ -20,7 +20,9 @@
     "b3c54c3284c8": 1797110644295,
     "81bd4db3ff4f": 1797110644295,
     "c83db6fbb377": 1797110644295,
-    "79aca0282509": 1797110644295
+    "79aca0282509": 1797110644295,
+    "877b8d61dcb7": 1797145266256,
+    "dda466e341cf": 1797145266256
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -82,6 +84,18 @@
       "caption": "£90bn of water company debt could be counted as public debt 💧\n\nThe UK's statistics agency is considering whether more than £90bn of liabilities owed by English and Welsh water companies should count as public debt. Campaigners say this would remove a key reason for avoiding full nationalisation of the sector. The move could come before Andy Burnham sets out his plans for water.\n\nShould water companies be brought fully into public ownership? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#water #ukeconomy #publicfinance #businessnews #businessnews",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-0a0989.jpg",
       "messageId": 8
+    },
+    "20261213-dda466": {
+      "id": "20261213-dda466",
+      "status": "pending",
+      "createdAt": 1797145268321,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+      "storyTitle": "Can Europe create a rival to Elon Musk’s Starlink?",
+      "headline": "Can Europe build a rival to Elon Musk's Starlink?",
+      "caption": "Europe wants to take on Starlink in the space race 🛰️\n\nThe European Commission has proposed reserving part of a radio band for European players, so phones can connect directly to satellites. Brussels wants a 'sovereign' network for mobile services and military communications, but the story notes it faces numerous obstacles.\n\nShould Europe build its own rival to Starlink, or rely on what already exists? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#starlink #spacetech #europe #businessnews #businessnews",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-dda466.jpg",
+      "messageId": 9
     }
   },
   "draftLog": [
@@ -89,7 +103,8 @@
     1797060676519,
     1797066101449,
     1797110648448,
-    1797110648899
+    1797110648899,
+    1797145269132
   ],
   "telegramOffset": 959632742
 }
