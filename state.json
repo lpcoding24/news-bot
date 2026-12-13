@@ -28,7 +28,8 @@
     "3f130b7a62b4": 1797147943409,
     "975f11fe7a2a": 1797149743426,
     "b9155ca654d2": 1797149743426,
-    "1a3afbd1d058": 1797149743426
+    "1a3afbd1d058": 1797149743426,
+    "d50623654663": 1797153344208
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -114,14 +115,26 @@
       "caption": "Your child's game app might be a fake 📱\n\nFake apps made to look like Roblox, PayPal or Netflix are appearing in the Google Play Store, and children are often the ones targeted. One example in the story shows a child asking for card details to buy extra coins, with a $49.99 charge waiting to go through. Keep an eye on what gets installed and who is typing in card details.\n\nDo your kids ask to download games on your phone? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#onlinesafety #mobileapps #parentingtips #technews #businessnews",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-2f687e.jpg",
       "messageId": 10
+    },
+    "20261213-d50623": {
+      "id": "20261213-d50623",
+      "status": "pending",
+      "createdAt": 1797153346225,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+      "storyTitle": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+      "headline": "Young Britons may face study limits in Denmark after EU deal snub",
+      "caption": "Denmark left out of the UK-EU youth deal, so talks on a fix are under way 🇩🇰\n\nThe UK and Denmark are discussing a plan to let young people from each country travel, work or study in the other. Denmark was left out of the UK's recent reset with the EU, and a special opt-out it secured in 1992 means young Danes cannot join the new youth experience scheme as things stand.\n\nShould the UK and Denmark strike their own youth deal? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#brexit #ukpolitics #denmark #business #businessnews",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-d50623.jpg",
+      "messageId": 11
     }
   },
   "draftLog": [
-    1797066101449,
     1797110648448,
     1797110648899,
     1797145269132,
-    1797147946362
+    1797147946362,
+    1797153346809
   ],
   "telegramOffset": 959632742
 }
