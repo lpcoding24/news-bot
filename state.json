@@ -70,7 +70,9 @@
     "3c1b3e230f4a": 1797235266615,
     "c46c649515fd": 1797235266615,
     "d531d5532603": 1797240655103,
-    "352cb8e09eb2": 1797241543627
+    "352cb8e09eb2": 1797241543627,
+    "4f97bb760a71": 1797243345055,
+    "c7bd68ffc2d5": 1797243345055
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -228,13 +230,26 @@
       "caption": "BP is leaving the North Sea after 60 years 🛢️\n\nOil giant BP has announced it is exiting the North Sea, where it has operated for six decades. The move is one of the clearest signs yet of how the UK's energy sector is changing. It is one of several business stories in today's live coverage.\n\nDo you think the UK should rely more on oil and gas or switch faster to other energy? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bp #northsea #energynews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-3c1b3e.jpg",
       "messageId": 16
+    },
+    "20261214-4f97bb": {
+      "id": "20261214-4f97bb",
+      "status": "pending",
+      "createdAt": 1797243347114,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
+      "storyTitle": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
+      "headline": "Regulator blocks £2bn broadband takeover",
+      "caption": "A £2bn broadband deal has been blocked by the UK competition watchdog 📡\n\nThe CMA has stopped Nexfibre, owned by the owners of Virgin Media O2, from buying Netomnia, the UK's fourth largest broadband operator. The watchdog said the networks overlap so much that competition would be cut, and prices could rise. The deal would have created a rival to BT-owned Openreach.\n\nWould you pay more for broadband if there were fewer providers to choose from? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#broadband #ukbusiness #bigdeals #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-4f97bb.jpg",
+      "messageId": 17
     }
   },
   "draftLog": [
     1797197457163,
     1797197457675,
     1797232544958,
-    1797235269143
+    1797235269143,
+    1797243347697
   ],
   "telegramOffset": 959632742
 }
