@@ -66,7 +66,9 @@
     "7dc69c689f3e": 1797232542457,
     "3e1f79aeba78": 1797232542457,
     "26baa0d6191a": 1797232542457,
-    "b9749a0e7da7": 1797232542457
+    "b9749a0e7da7": 1797232542457,
+    "3c1b3e230f4a": 1797235266615,
+    "c46c649515fd": 1797235266615
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -212,15 +214,27 @@
       "caption": "BP is stepping away from the North Sea for a deal worth up to $3.6bn 🛢️\n\nBP has agreed to sell its final interests in the North Sea in a deal worth up to $3.6bn (£2.8bn). The oil giant says it wants to put its money into more lucrative opportunities elsewhere.\n\nWould a big oil company leaving the UK change how you feel about North Sea energy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#bp #oilandgas #deals #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-1c6c84.jpg",
       "messageId": 15
+    },
+    "20261214-3c1b3e": {
+      "id": "20261214-3c1b3e",
+      "status": "pending",
+      "createdAt": 1797235268616,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+      "storyTitle": "Facebook, Instagram and WhatsApp outages reported; BP exits North Sea after 60 years – business live",
+      "headline": "BP quits the North Sea after 60 years",
+      "caption": "BP is leaving the North Sea after 60 years 🛢️\n\nOil giant BP has announced it is exiting the North Sea, where it has operated for six decades. The move is one of the clearest signs yet of how the UK's energy sector is changing. It is one of several business stories in today's live coverage.\n\nDo you think the UK should rely more on oil and gas or switch faster to other energy? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bp #northsea #energynews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-3c1b3e.jpg",
+      "messageId": 16
     }
   },
   "draftLog": [
-    1797147946362,
     1797153346809,
     1797154265485,
     1797197457163,
     1797197457675,
-    1797232544958
+    1797232544958,
+    1797235269143
   ],
   "telegramOffset": 959632742
 }
