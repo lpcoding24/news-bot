@@ -73,7 +73,38 @@
     "352cb8e09eb2": 1797241543627,
     "4f97bb760a71": 1797243345055,
     "c7bd68ffc2d5": 1797243345055,
-    "b04081646ffa": 1797246947087
+    "b04081646ffa": 1797246947087,
+    "7174068dbb2c": 1797284743523,
+    "1e6aa52c2e93": 1797284743523,
+    "cd3a26c1c1f3": 1797284743523,
+    "4d85919c7de5": 1797284743523,
+    "3208c177b4ed": 1797284743523,
+    "7519bb8ffddb": 1797284743523,
+    "6e5c4c4dc9ef": 1797284743523,
+    "b340848fb019": 1797284743523,
+    "3afa392d118f": 1797284743523,
+    "875ae26537dd": 1797284743523,
+    "96a18fafdebb": 1797284743523,
+    "a646156c1682": 1797284743523,
+    "d014bbe81cc3": 1797284743523,
+    "a34d16e2cc58": 1797284743523,
+    "027e2941317a": 1797284743523,
+    "1ef15bc759ff": 1797284743523,
+    "005f5594065c": 1797284743523,
+    "0404b0b036ac": 1797284743523,
+    "922868d43357": 1797284743523,
+    "04dad0ad8c21": 1797284743523,
+    "c2e2ee0d5ad4": 1797284743523,
+    "1b656c1e8f4a": 1797284743523,
+    "d8774d465667": 1797284743523,
+    "7d27cf038e09": 1797284743523,
+    "f45654c719f0": 1797284743523,
+    "db0dfa4ed7de": 1797284743523,
+    "e03bacf0607c": 1797284743523,
+    "69d122c82fa1": 1797284743523,
+    "aaf765994fc4": 1797284743523,
+    "ddc7fd07b373": 1797284743523,
+    "2bdd0f173422": 1797284743523
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -255,15 +286,39 @@
       "caption": "BP is leaving the North Sea after more than six decades 🛢️\n\nBP has agreed to sell its remaining North Sea business to UK firm Serica Energy. The deal is worth up to $3.6bn, made up of an upfront $2.45bn plus up to $1.15bn in later payments tied to future production and project milestones. BP expects the deal to close by the end of next year.\n\nDo you think the UK should keep backing North Sea oil and gas? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bp #oilandgas #ukbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-b04081.jpg",
       "messageId": 18
+    },
+    "20261214-cd3a26": {
+      "id": "20261214-cd3a26",
+      "status": "pending",
+      "createdAt": 1797284746481,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+      "storyTitle": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+      "headline": "BP quits the North Sea after 60 years",
+      "caption": "BP is selling its North Sea business for $3.6bn after more than 60 years 🛢️\n\nBP has agreed a $3.6bn deal to exit the North Sea, where it has operated for more than 60 years. The chief executive said the business no longer competes for capital within the company's global portfolio. Other big oil firms have already left or moved their operations into joint ventures.\n\nWould you be surprised to see more oil giants leave the UK? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bp #northsea #energy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-cd3a26.jpg",
+      "messageId": 19
+    },
+    "20261214-1e6aa5": {
+      "id": "20261214-1e6aa5",
+      "status": "pending",
+      "createdAt": 1797284747585,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "storyTitle": "Boeing to cut more than 800 workers in Washington state",
+      "headline": "Boeing to cut more than 800 jobs in Washington state",
+      "caption": "Boeing is cutting more than 800 workers in Washington state ✈️\n\nBoeing plans to cut more than 800 workers in Washington state. The news follows its earlier announcement that it would cut 5% of its commercial airline workforce in November. It is another sign of the pressure facing one of the world's best-known plane makers.\n\nDo you think Boeing is on the right track after these cuts? Share your view 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#boeing #jobs #aviation #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-1e6aa5.jpg",
+      "messageId": 20
     }
   },
   "draftLog": [
-    1797197457163,
-    1797197457675,
     1797232544958,
     1797235269143,
     1797243347697,
-    1797246949825
+    1797246949825,
+    1797284747535,
+    1797284748153
   ],
   "telegramOffset": 959632742
 }
