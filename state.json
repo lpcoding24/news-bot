@@ -69,7 +69,8 @@
     "b9749a0e7da7": 1797232542457,
     "3c1b3e230f4a": 1797235266615,
     "c46c649515fd": 1797235266615,
-    "d531d5532603": 1797240655103
+    "d531d5532603": 1797240655103,
+    "352cb8e09eb2": 1797241543627
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -182,7 +183,7 @@
     },
     "20261213-50fe6a": {
       "id": "20261213-50fe6a",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797197456400,
       "source": "Sky News",
       "link": "https://news.sky.com/story/prize-draw-operator-winvia-hits-jackpot-with-romania-sale-13623366",
@@ -194,7 +195,7 @@
     },
     "20261213-8e5861": {
       "id": "20261213-8e5861",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797197457213,
       "source": "Sky News",
       "link": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
@@ -230,7 +231,6 @@
     }
   },
   "draftLog": [
-    1797154265485,
     1797197457163,
     1797197457675,
     1797232544958,
