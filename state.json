@@ -118,7 +118,9 @@
     "34c2e139dfb4": 1797319856308,
     "f138ada612fe": 1797319856308,
     "90c6cbf40ba5": 1797319856308,
-    "ca6de57d05df": 1797319856308
+    "ca6de57d05df": 1797319856308,
+    "211887fd6bfe": 1797322540169,
+    "e4a69efe5a24": 1797322540169
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -336,15 +338,27 @@
       "caption": "Warren Buffett's will has been made public 💰\n\nThe will of the late billionaire Warren Buffett has emerged. His wife is set to receive $100m (£78m), while each of his three children is due $20m (£16m). It gives a rare look at how one of the world's best-known investors plans to share his wealth with his family.\n\nWould you leave your money to family, or give it to good causes? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #warrenbuffett #billionaires #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-670c22.jpg",
       "messageId": 21
+    },
+    "20261215-211887": {
+      "id": "20261215-211887",
+      "status": "pending",
+      "createdAt": 1797322542071,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
+      "storyTitle": "UK motor finance compensation scheme abandoned after watchdog’s data errors – business live",
+      "headline": "Watchdog drops defence of £9.1bn motor finance payout",
+      "caption": "A £9.1bn car finance payout looks set to stall after a second error 🚗\n\nThe Financial Conduct Authority has stopped defending its £9.1bn scheme to compensate UK drivers hit by the motor finance scandal. It said a second error in its calculations meant it could not go ahead with the plan, and it is now facing legal challenges from lenders. The FCA says it is disappointed.\n\nHave you ever had a car finance deal you felt was unfair? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#motorfinance #moneyfacts #ukbusiness #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-211887.jpg",
+      "messageId": 22
     }
   },
   "draftLog": [
-    1797235269143,
     1797243347697,
     1797246949825,
     1797284747535,
     1797284748153,
-    1797319858812
+    1797319858812,
+    1797322542620
   ],
   "telegramOffset": 959632742
 }
