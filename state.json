@@ -104,7 +104,21 @@
     "69d122c82fa1": 1797284743523,
     "aaf765994fc4": 1797284743523,
     "ddc7fd07b373": 1797284743523,
-    "2bdd0f173422": 1797284743523
+    "2bdd0f173422": 1797284743523,
+    "2943d47ce35e": 1797319856308,
+    "f67929f94c1e": 1797319856308,
+    "93b45a0ad76f": 1797319856308,
+    "4f05b1b71cfc": 1797319856308,
+    "a04c1f2b9fa7": 1797319856308,
+    "43e6f8683fce": 1797319856308,
+    "460040e8334d": 1797319856308,
+    "670c2264bab5": 1797319856308,
+    "323af574d6e6": 1797319856308,
+    "077249413448": 1797319856308,
+    "34c2e139dfb4": 1797319856308,
+    "f138ada612fe": 1797319856308,
+    "90c6cbf40ba5": 1797319856308,
+    "ca6de57d05df": 1797319856308
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -310,15 +324,27 @@
       "caption": "Boeing is cutting more than 800 workers in Washington state ✈️\n\nBoeing plans to cut more than 800 workers in Washington state. The news follows its earlier announcement that it would cut 5% of its commercial airline workforce in November. It is another sign of the pressure facing one of the world's best-known plane makers.\n\nDo you think Boeing is on the right track after these cuts? Share your view 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#boeing #jobs #aviation #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-1e6aa5.jpg",
       "messageId": 20
+    },
+    "20261215-670c22": {
+      "id": "20261215-670c22",
+      "status": "pending",
+      "createdAt": 1797319858200,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/warren-buffetts-will-reveals-how-much-his-family-are-receiving-13623956",
+      "storyTitle": "Warren Buffett's will reveals how much his family are receiving",
+      "headline": "Warren Buffett's will shows how his fortune is being shared out",
+      "caption": "Warren Buffett's will has been made public 💰\n\nThe will of the late billionaire Warren Buffett has emerged. His wife is set to receive $100m (£78m), while each of his three children is due $20m (£16m). It gives a rare look at how one of the world's best-known investors plans to share his wealth with his family.\n\nWould you leave your money to family, or give it to good causes? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #warrenbuffett #billionaires #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-670c22.jpg",
+      "messageId": 21
     }
   },
   "draftLog": [
-    1797232544958,
     1797235269143,
     1797243347697,
     1797246949825,
     1797284747535,
-    1797284748153
+    1797284748153,
+    1797319858812
   ],
   "telegramOffset": 959632742
 }
