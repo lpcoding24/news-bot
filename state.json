@@ -305,7 +305,7 @@
     },
     "20261214-cd3a26": {
       "id": "20261214-cd3a26",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797284746481,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
@@ -317,7 +317,7 @@
     },
     "20261214-1e6aa5": {
       "id": "20261214-1e6aa5",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797284747585,
       "source": "CNBC",
       "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
