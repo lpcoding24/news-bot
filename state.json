@@ -120,7 +120,12 @@
     "90c6cbf40ba5": 1797319856308,
     "ca6de57d05df": 1797319856308,
     "211887fd6bfe": 1797322540169,
-    "e4a69efe5a24": 1797322540169
+    "e4a69efe5a24": 1797322540169,
+    "405e8a38c573": 1797331544347,
+    "78b91df6ca2e": 1797331544347,
+    "46b94c22f48f": 1797331544347,
+    "a0a9293c3daf": 1797331544347,
+    "f25c52d81c2b": 1797331544347
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -350,6 +355,18 @@
       "caption": "A £9.1bn car finance payout looks set to stall after a second error 🚗\n\nThe Financial Conduct Authority has stopped defending its £9.1bn scheme to compensate UK drivers hit by the motor finance scandal. It said a second error in its calculations meant it could not go ahead with the plan, and it is now facing legal challenges from lenders. The FCA says it is disappointed.\n\nHave you ever had a car finance deal you felt was unfair? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#motorfinance #moneyfacts #ukbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-211887.jpg",
       "messageId": 22
+    },
+    "20261215-a0a929": {
+      "id": "20261215-a0a929",
+      "status": "pending",
+      "createdAt": 1797331546610,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+      "storyTitle": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "headline": "AstraZeneca agrees $11.2bn deal to buy Rhythm Pharmaceuticals",
+      "caption": "AstraZeneca is splashing $11.2bn on a US biotech firm 💊\n\nUK drugmaker AstraZeneca has agreed to buy US biotech company Rhythm Pharmaceuticals for $11.2bn (about £8.7bn). Rhythm has developed a drug for people with rare conditions that cause extreme hunger and severe obesity. It is the largest deal chief executive Pascal Soriot has struck in his 14 years in charge, other than the $39bn Alexion purchase in 2020.\n\nWould you trust a new obesity-related drug if it came from a big name like AstraZeneca? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #pharma #deals #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-a0a929.jpg",
+      "messageId": 23
     }
   },
   "draftLog": [
@@ -357,7 +374,8 @@
     1797284747535,
     1797284748153,
     1797319858812,
-    1797322542620
+    1797322542620,
+    1797331547350
   ],
   "telegramOffset": 959632742
 }
