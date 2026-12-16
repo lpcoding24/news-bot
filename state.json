@@ -152,7 +152,10 @@
     "df471f10f1fa": 1797418872460,
     "8353dcf49c1f": 1797418872460,
     "582abeb584db": 1797418872460,
-    "a95665c6cec7": 1797418872460
+    "a95665c6cec7": 1797418872460,
+    "ff8dffefef9b": 1797421539259,
+    "a3838441ba7b": 1797421539259,
+    "fe2470f1f3c3": 1797421539259
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -466,15 +469,27 @@
       "caption": "Zilch is picking banks to lead a £2bn London stock market float 📈\n\nZilch, one of Britain's fastest-growing consumer finance platforms, is finalising which investment banks will lead a multibillion pound flotation in London. A stock market debut would let the public buy shares in the business for the first time. The company is still at the early stage of choosing its advisers.\n\nWould you buy shares in a buy-now-pay-later app like Zilch? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#zilch #stockmarket #london #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-cbf2ea.jpg",
       "messageId": 29
+    },
+    "20261216-ff8dff": {
+      "id": "20261216-ff8dff",
+      "status": "pending",
+      "createdAt": 1797421541002,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+      "storyTitle": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
+      "headline": "Kourtney Kardashian's gummy brand sold for about $1bn",
+      "caption": "A Kardashian vitamin brand just sold for a reported $1bn 🍬\n\nLemme, the gummy supplement brand Kourtney Kardashian Barker co-founded in 2022, has been bought by German rival The Quality Group. The price was not disclosed, but US trade publication Women's Wear Daily values the deal at about $1bn.\n\nWould a celebrity-backed vitamin brand make you more likely to try it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #celebritybusiness #startups #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-ff8dff.jpg",
+      "messageId": 30
     }
   },
   "draftLog": [
-    1797334260539,
     1797404472978,
     1797404473499,
     1797407143095,
     1797408948123,
-    1797418875232
+    1797418875232,
+    1797421541567
   ],
   "telegramOffset": 959632742
 }
