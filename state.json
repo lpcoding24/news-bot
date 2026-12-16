@@ -144,7 +144,8 @@
     "613014f16913": 1797407140811,
     "99c1edc4ec8b": 1797407140811,
     "0d466bb1eeba": 1797407140811,
-    "5ba4b0238f6b": 1797407140811
+    "5ba4b0238f6b": 1797407140811,
+    "3bd858028223": 1797408945714
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -434,15 +435,27 @@
       "caption": "UK inflation has held at 3.6% 🛒\n\nHeadline inflation stayed steady in November, but food inflation picked up, with fruit, vegetables and bread all costing more. The government says it has taken steps to ease bills, including a one-off energy payment and a fuel duty freeze, as the Bank of England's interest rate decision approaches.\n\nHas your weekly shop got noticeably more expensive lately? Tell us what you've noticed 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#inflation #economy #costofliving #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-61b106.jpg",
       "messageId": 27
+    },
+    "20261216-3bd858": {
+      "id": "20261216-3bd858",
+      "status": "pending",
+      "createdAt": 1797408947543,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "UK inflation rate remains at 3.6%",
+      "headline": "UK inflation holds at 3.6% as oil prices bite",
+      "caption": "UK inflation is staying put at 3.6% 📈\n\nThe UK inflation rate has stayed at 3.6%. Conflict in the Middle East has pushed up oil prices this year, which has added to the cost of many everyday goods and services.\n\nHave you noticed your everyday bills or shopping costs going up this year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #inflation #costofliving #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-3bd858.jpg",
+      "messageId": 28
     }
   },
   "draftLog": [
-    1797322542620,
     1797331547350,
     1797334260539,
     1797404472978,
     1797404473499,
-    1797407143095
+    1797407143095,
+    1797408948123
   ],
   "telegramOffset": 959632742
 }
