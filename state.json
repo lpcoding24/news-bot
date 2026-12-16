@@ -126,7 +126,18 @@
     "46b94c22f48f": 1797331544347,
     "a0a9293c3daf": 1797331544347,
     "f25c52d81c2b": 1797331544347,
-    "debc69edf0a0": 1797334258239
+    "debc69edf0a0": 1797334258239,
+    "370e043a4856": 1797404469134,
+    "075ac1a477db": 1797404469134,
+    "da1be899f6fc": 1797404469134,
+    "cc7dbc996d4f": 1797404469134,
+    "4ae1a2045a88": 1797404469134,
+    "16404d5833e1": 1797404469134,
+    "cdeb88d018e9": 1797404469134,
+    "09543a7a786f": 1797404469134,
+    "2201fc18ecf5": 1797404469134,
+    "e5aff658d090": 1797404469134,
+    "3e268951cce1": 1797404469134
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -380,13 +391,39 @@
       "caption": "Millions of drivers could be owed money over their car finance 🚗\n\nSome car finance deals included commission arrangements between lenders and dealers that buyers may not have known about. As a result, millions of people could be entitled to compensation. Check whether your car finance is affected.\n\nHave you ever financed a car? Did you know about the dealer commission? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#carfinance #money #consumerrights #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-debc69.jpg",
       "messageId": 24
+    },
+    "20261216-cc7dbc": {
+      "id": "20261216-cc7dbc",
+      "status": "pending",
+      "createdAt": 1797404472148,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "headline": "Kardashian-backed supplement brand sold in $1bn deal",
+      "caption": "A celebrity supplement brand reportedly sold for $1bn 💰\n\nLemme, the wellness and dietary supplement brand co-founded by Kourtney Kardashian Barker four years ago, has reportedly been sold in a deal worth $1bn. The brand makes products aimed at women, and the sale shows how far celebrity-led businesses can grow in a short time.\n\nWould you buy supplements from a celebrity-backed brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #celebritybrands #startups #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-cc7dbc.jpg",
+      "messageId": 25
+    },
+    "20261216-3e2689": {
+      "id": "20261216-3e2689",
+      "status": "pending",
+      "createdAt": 1797404473025,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+      "storyTitle": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "headline": "BP now expects oil and gas demand to keep rising until 2035",
+      "caption": "BP has pushed its forecast for falling oil and gas demand back to 2035 ⛽\n\nBP now predicts global demand for oil and gas will not start to fall until 2035, up from its earlier forecast of a peak in 2030. Under new chief executive Meg O'Neill, the firm plans bigger returns from fossil fuels, even when market prices are low, to cut its debt.\n\nDo you think the world will move away from oil faster or slower than expected? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bp #energy #oilandgas #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-3e2689.jpg",
+      "messageId": 26
     }
   },
   "draftLog": [
     1797319858812,
     1797322542620,
     1797331547350,
-    1797334260539
+    1797334260539,
+    1797404472978,
+    1797404473499
   ],
   "telegramOffset": 959632742
 }
