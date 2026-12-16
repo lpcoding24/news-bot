@@ -412,7 +412,7 @@
     },
     "20261216-cc7dbc": {
       "id": "20261216-cc7dbc",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797404472148,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
@@ -424,7 +424,7 @@
     },
     "20261216-3e2689": {
       "id": "20261216-3e2689",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797404473025,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
