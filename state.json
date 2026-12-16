@@ -145,7 +145,14 @@
     "99c1edc4ec8b": 1797407140811,
     "0d466bb1eeba": 1797407140811,
     "5ba4b0238f6b": 1797407140811,
-    "3bd858028223": 1797408945714
+    "3bd858028223": 1797408945714,
+    "e8d2d9c91bc7": 1797418872460,
+    "9632286c019d": 1797418872460,
+    "cbf2eaba968f": 1797418872460,
+    "df471f10f1fa": 1797418872460,
+    "8353dcf49c1f": 1797418872460,
+    "582abeb584db": 1797418872460,
+    "a95665c6cec7": 1797418872460
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -447,15 +454,27 @@
       "caption": "UK inflation is staying put at 3.6% 📈\n\nThe UK inflation rate has stayed at 3.6%. Conflict in the Middle East has pushed up oil prices this year, which has added to the cost of many everyday goods and services.\n\nHave you noticed your everyday bills or shopping costs going up this year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #inflation #costofliving #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-3bd858.jpg",
       "messageId": 28
+    },
+    "20261216-cbf2ea": {
+      "id": "20261216-cbf2ea",
+      "status": "pending",
+      "createdAt": 1797418874561,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/consumer-finance-platform-zilch-picks-banks-to-lead-2bn-london-float-13624372",
+      "storyTitle": "Consumer finance platform Zilch picks banks to lead £2bn London float",
+      "headline": "Zilch lines up banks for a £2bn London stock market float",
+      "caption": "Zilch is picking banks to lead a £2bn London stock market float 📈\n\nZilch, one of Britain's fastest-growing consumer finance platforms, is finalising which investment banks will lead a multibillion pound flotation in London. A stock market debut would let the public buy shares in the business for the first time. The company is still at the early stage of choosing its advisers.\n\nWould you buy shares in a buy-now-pay-later app like Zilch? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#zilch #stockmarket #london #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-cbf2ea.jpg",
+      "messageId": 29
     }
   },
   "draftLog": [
-    1797331547350,
     1797334260539,
     1797404472978,
     1797404473499,
     1797407143095,
-    1797408948123
+    1797408948123,
+    1797418875232
   ],
   "telegramOffset": 959632742
 }
