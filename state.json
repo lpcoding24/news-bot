@@ -155,7 +155,35 @@
     "a95665c6cec7": 1797418872460,
     "ff8dffefef9b": 1797421539259,
     "a3838441ba7b": 1797421539259,
-    "fe2470f1f3c3": 1797421539259
+    "fe2470f1f3c3": 1797421539259,
+    "f8e2a7f3d6ec": 1797491741187,
+    "41651449ea86": 1797491741187,
+    "3ea5e3469d9b": 1797491741187,
+    "df01494ce332": 1797491741187,
+    "7b7760a30d06": 1797491741187,
+    "aeafcc2dd914": 1797491741187,
+    "e2c80e89e15c": 1797491741187,
+    "559fc1607629": 1797491741187,
+    "d0451d770060": 1797491741187,
+    "29b4091a92a5": 1797491741187,
+    "16ac91f0e485": 1797491741187,
+    "01aa3e2845e2": 1797491741187,
+    "768486473b52": 1797491741187,
+    "a0b0c1629bdd": 1797491741187,
+    "ef8cf483ec2f": 1797491741187,
+    "64ac26e14518": 1797491741187,
+    "3a19eea32187": 1797491741187,
+    "4996875f37b8": 1797491741187,
+    "abe7b68d0594": 1797491741187,
+    "f1a43da13604": 1797491741187,
+    "63d8bac4552e": 1797491741187,
+    "b961a13ed710": 1797491741187,
+    "8a4e83d57d12": 1797491741187,
+    "439d15ba3f02": 1797491741187,
+    "7ce73689d9a0": 1797491741187,
+    "35fea88f35f8": 1797491741187,
+    "9ffb7e865d46": 1797491741187,
+    "c27cc511ef61": 1797491741187
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -481,15 +509,39 @@
       "caption": "A Kardashian vitamin brand just sold for a reported $1bn 🍬\n\nLemme, the gummy supplement brand Kourtney Kardashian Barker co-founded in 2022, has been bought by German rival The Quality Group. The price was not disclosed, but US trade publication Women's Wear Daily values the deal at about $1bn.\n\nWould a celebrity-backed vitamin brand make you more likely to try it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #celebritybusiness #startups #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-ff8dff.jpg",
       "messageId": 30
+    },
+    "20261217-439d15": {
+      "id": "20261217-439d15",
+      "status": "pending",
+      "createdAt": 1797491745258,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
+      "storyTitle": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
+      "headline": "UK to list up to £65bn of Central Asian state firms in London",
+      "caption": "Billions of pounds of state-owned firms could soon trade in London 📈\n\nBritain has agreed deals with Kazakhstan and Uzbekistan to list at least nine major state-owned companies on the London Stock Exchange. Together they are worth up to £65bn. It would be a major win for the London market if it goes ahead.\n\nWould you be interested in buying shares in companies from countries like these? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#londonstockexchange #investing #markets #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-439d15.jpg",
+      "messageId": 31
+    },
+    "20261217-3ea5e3": {
+      "id": "20261217-3ea5e3",
+      "status": "pending",
+      "createdAt": 1797491746057,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "headline": "India and EU sign a huge new trade deal",
+      "caption": "India and the EU have signed what has been called the mother of all deals 🌍\n\nIndia and the European Union have signed a landmark trade agreement. It is set to open up markets between the two sides. The deal comes as US tariff battles are reshaping global trade.\n\nDo you think more countries will sign deals like this instead of relying on the US? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#trade #globaleconomy #india #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-3ea5e3.jpg",
+      "messageId": 32
     }
   },
   "draftLog": [
-    1797404472978,
-    1797404473499,
     1797407143095,
     1797408948123,
     1797418875232,
-    1797421541567
+    1797421541567,
+    1797491745997,
+    1797491746419
   ],
   "telegramOffset": 959632742
 }
