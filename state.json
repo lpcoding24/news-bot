@@ -190,7 +190,12 @@
     "655ddd611efd": 1797494482383,
     "1f52e773f6a9": 1797494482383,
     "362530409060": 1797496261039,
-    "f45bcb021459": 1797496261039
+    "f45bcb021459": 1797496261039,
+    "08dca6f78e1d": 1797505277481,
+    "78f6d97dac8c": 1797505277481,
+    "a7f362a13c37": 1797505277481,
+    "e36e1dc61921": 1797505277481,
+    "f877cc29f260": 1797505277481
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -564,15 +569,27 @@
       "caption": "Poundland has been saved from the brink 🛍️\n\nBudget chain Poundland has been sold to Salim Patel, co-founder of property group Adhan, in a last-ditch rescue. He has bought all 600 stores in the UK and Ireland, including the Dealz chain, its distribution centres and head office. The deal is expected to protect more than 10,000 jobs.\n\nDo you shop at Poundland or Dealz, and has the chain been part of your everyday shopping? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#poundland #retail #jobs #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-362530.jpg",
       "messageId": 34
+    },
+    "20261217-a7f362": {
+      "id": "20261217-a7f362",
+      "status": "pending",
+      "createdAt": 1797505279392,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+      "storyTitle": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+      "headline": "Imperial Brands turns down £28.8bn takeover bid",
+      "caption": "A £28.8bn bid, and the target says it's not enough 🚬\n\nImperial Brands, the company behind Davidoff cigarettes and Blu vapes, has rejected a cash takeover offer from US rival Altria and Japan Tobacco. It says the bid significantly undervalues the business, and has turned down two earlier offers too. It has also said it is willing to hear any improved proposal.\n\nWould a big takeover like this change how you see a brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #takeovers #moneynews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-a7f362.jpg",
+      "messageId": 35
     }
   },
   "draftLog": [
-    1797418875232,
     1797421541567,
     1797491745997,
     1797491746419,
     1797494485864,
-    1797496263819
+    1797496263819,
+    1797505279904
   ],
   "telegramOffset": 959632742
 }
