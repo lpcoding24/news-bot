@@ -195,7 +195,11 @@
     "78f6d97dac8c": 1797505277481,
     "a7f362a13c37": 1797505277481,
     "e36e1dc61921": 1797505277481,
-    "f877cc29f260": 1797505277481
+    "f877cc29f260": 1797505277481,
+    "acdb091064ed": 1797507946847,
+    "dc4d4192a8d0": 1797507946847,
+    "3934f83fcce7": 1797507946847,
+    "67f797790c3a": 1797507946847
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -581,15 +585,27 @@
       "caption": "A £28.8bn bid, and the target says it's not enough 🚬\n\nImperial Brands, the company behind Davidoff cigarettes and Blu vapes, has rejected a cash takeover offer from US rival Altria and Japan Tobacco. It says the bid significantly undervalues the business, and has turned down two earlier offers too. It has also said it is willing to hear any improved proposal.\n\nWould a big takeover like this change how you see a brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #takeovers #moneynews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-a7f362.jpg",
       "messageId": 35
+    },
+    "20261217-acdb09": {
+      "id": "20261217-acdb09",
+      "status": "pending",
+      "createdAt": 1797507948875,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "headline": "TikTok hit with a €1.9bn fine over addictive features",
+      "caption": "TikTok has been fined €1.9bn and told to stop certain 'addictive' features 📱\n\nRegulators have ordered TikTok to pay a €1.9bn fine and to stop using features they say are addictive. TikTok says it strongly disagrees with the decision and plans to appeal.\n\nDo you think apps should be made less addictive, even if you use them every day? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#tiktok #technews #socialmedia #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-acdb09.jpg",
+      "messageId": 36
     }
   },
   "draftLog": [
-    1797421541567,
     1797491745997,
     1797491746419,
     1797494485864,
     1797496263819,
-    1797505279904
+    1797505279904,
+    1797507949474
   ],
   "telegramOffset": 959632742
 }
