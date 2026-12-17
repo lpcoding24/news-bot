@@ -188,7 +188,9 @@
     "72624d0f7314": 1797494482383,
     "de9294563c8f": 1797494482383,
     "655ddd611efd": 1797494482383,
-    "1f52e773f6a9": 1797494482383
+    "1f52e773f6a9": 1797494482383,
+    "362530409060": 1797496261039,
+    "f45bcb021459": 1797496261039
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -550,15 +552,27 @@
       "caption": "Poundland has been rescued at the last minute 🛒\n\nThe discount retailer has been saved from administration in a last-minute deal. Without it, more than 10,000 jobs were at risk. It is a reminder of how quickly a high-street name can end up on the edge.\n\nDo you still shop at Poundland or other discount stores? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#poundland #retailnews #moneyfacts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-9c1b53.jpg",
       "messageId": 33
+    },
+    "20261217-362530": {
+      "id": "20261217-362530",
+      "status": "pending",
+      "createdAt": 1797496263081,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+      "storyTitle": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
+      "headline": "Poundland rescued in last-ditch deal",
+      "caption": "Poundland has been saved from the brink 🛍️\n\nBudget chain Poundland has been sold to Salim Patel, co-founder of property group Adhan, in a last-ditch rescue. He has bought all 600 stores in the UK and Ireland, including the Dealz chain, its distribution centres and head office. The deal is expected to protect more than 10,000 jobs.\n\nDo you shop at Poundland or Dealz, and has the chain been part of your everyday shopping? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#poundland #retail #jobs #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-362530.jpg",
+      "messageId": 34
     }
   },
   "draftLog": [
-    1797408948123,
     1797418875232,
     1797421541567,
     1797491745997,
     1797491746419,
-    1797494485864
+    1797494485864,
+    1797496263819
   ],
   "telegramOffset": 959632742
 }
