@@ -528,7 +528,7 @@
     },
     "20261217-439d15": {
       "id": "20261217-439d15",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797491745258,
       "source": "Sky News",
       "link": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
@@ -540,7 +540,7 @@
     },
     "20261217-3ea5e3": {
       "id": "20261217-3ea5e3",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797491746057,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
