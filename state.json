@@ -210,7 +210,20 @@
     "60fb7ce81097": 1797578147697,
     "d3e07b54d94f": 1797578147697,
     "d0c530c55eca": 1797578147697,
-    "57c65e45ddf1": 1797578147697
+    "57c65e45ddf1": 1797578147697,
+    "95c1f868bf8e": 1797581756080,
+    "2073449e417c": 1797581756080,
+    "0d8a13b42e0e": 1797581756080,
+    "f3af22ff9ea8": 1797581756080,
+    "e1831b191a6e": 1797581756080,
+    "df042003b788": 1797581756080,
+    "9e98e21252de": 1797581756080,
+    "626e464bba83": 1797581756080,
+    "7a40243dd87e": 1797581756080,
+    "a44f159fe95b": 1797581756080,
+    "78832a8d6183": 1797581756080,
+    "2330afbf26d6": 1797581756080,
+    "736b0697b28d": 1797581756080
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -632,15 +645,27 @@
       "caption": "Congress has passed a bill banning Chinese vehicles in the US 🚗\n\nA bipartisan bill called the Connected Vehicle Security Act of 2026 has passed Congress and now goes to President Trump. It is a significant step to protect America's car industry. The move could reshape which cars can be sold in the US.\n\nWould you buy a car made by a Chinese brand if you could? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#cars #trade #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-57c65e.jpg",
       "messageId": 38
+    },
+    "20261218-2330af": {
+      "id": "20261218-2330af",
+      "status": "pending",
+      "createdAt": 1797581758103,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+      "storyTitle": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "headline": "New York moves to rein in Amazon's delivery empire",
+      "caption": "New York just became the first US city to regulate Amazon deliveries 📦\n\nThe New York City council passed the Delivery Protection Act by 41 votes to 8. The law limits Amazon's habit of relying on outside delivery firms and adds stronger protections for workers. Amazon has reportedly threatened new fees in response.\n\nWould you pay a little more for faster Amazon deliveries? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#amazon #retail #delivery #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-2330af.jpg",
+      "messageId": 39
     }
   },
   "draftLog": [
-    1797494485864,
     1797496263819,
     1797505279904,
     1797507949474,
     1797578152477,
-    1797578153053
+    1797578153053,
+    1797581758981
   ],
   "telegramOffset": 959632742
 }
