@@ -229,7 +229,11 @@
     "910c3f7d11ae": 1797592560667,
     "8a467c091df7": 1797592560667,
     "2b8be0f4a81c": 1797592560667,
-    "de4e20ecda84": 1797592560667
+    "de4e20ecda84": 1797592560667,
+    "9503aa1d986e": 1797595276847,
+    "1213be816dc1": 1797595276847,
+    "332df14a9e1a": 1797595276847,
+    "4e3913db34ff": 1797595276847
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -687,15 +691,27 @@
       "caption": "Big game launch helps UK retail sales beat expectations 🎮\n\nUK retail sales unexpectedly rose in November, with the volume of goods sold up 0.3% month on month. A rush to buy Grand Theft Auto VI more than made up for a drop in food sales as a government stockpiling campaign faded. Economists had expected a fall instead.\n\nDid you pick up GTA VI on launch, or are you waiting? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retailsales #gtavi #ukeconomy #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-910c3f.jpg",
       "messageId": 41
+    },
+    "20261218-1213be": {
+      "id": "20261218-1213be",
+      "status": "pending",
+      "createdAt": 1797595279001,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
+      "storyTitle": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
+      "headline": "Banks want Apple Pay's grip on UK wallets challenged",
+      "caption": "Who should control how Brits pay with their phones? 📱\n\nA group led by the UK's biggest banks is asking the competition regulator to step up efforts against Apple's dominance of digital wallets. The push is about making sure more providers can compete for British shoppers using their phones to pay.\n\nDo you use Apple Pay or another phone wallet to pay? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#applepay #fintech #ukbusiness #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1213be.jpg",
+      "messageId": 42
     }
   },
   "draftLog": [
-    1797507949474,
     1797578152477,
     1797578153053,
     1797581758981,
     1797582674921,
-    1797592563949
+    1797592563949,
+    1797595282163
   ],
   "telegramOffset": 959632742
 }
