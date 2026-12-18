@@ -224,7 +224,12 @@
     "78832a8d6183": 1797581756080,
     "2330afbf26d6": 1797581756080,
     "736b0697b28d": 1797581756080,
-    "1f264d526059": 1797582672153
+    "1f264d526059": 1797582672153,
+    "774d274ed451": 1797592560667,
+    "910c3f7d11ae": 1797592560667,
+    "8a467c091df7": 1797592560667,
+    "2b8be0f4a81c": 1797592560667,
+    "de4e20ecda84": 1797592560667
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -670,15 +675,27 @@
       "caption": "One video game release and Black Friday deals helped lift UK retail sales 🎮\n\nUK retail sales volumes rose 0.3% in November compared with October. The boost came from the release of Grand Theft Auto VI and Black Friday discounts, which encouraged people to spend more in shops.\n\nAre you planning to buy Grand Theft Auto VI when it comes out? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #retailnews #blackfriday #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1f264d.jpg",
       "messageId": 40
+    },
+    "20261218-910c3f": {
+      "id": "20261218-910c3f",
+      "status": "pending",
+      "createdAt": 1797592562677,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+      "storyTitle": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+      "headline": "Brits queue up for GTA VI and retail sales still rise",
+      "caption": "Big game launch helps UK retail sales beat expectations 🎮\n\nUK retail sales unexpectedly rose in November, with the volume of goods sold up 0.3% month on month. A rush to buy Grand Theft Auto VI more than made up for a drop in food sales as a government stockpiling campaign faded. Economists had expected a fall instead.\n\nDid you pick up GTA VI on launch, or are you waiting? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retailsales #gtavi #ukeconomy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-910c3f.jpg",
+      "messageId": 41
     }
   },
   "draftLog": [
-    1797505279904,
     1797507949474,
     1797578152477,
     1797578153053,
     1797581758981,
-    1797582674921
+    1797582674921,
+    1797592563949
   ],
   "telegramOffset": 959632742
 }
