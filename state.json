@@ -634,7 +634,7 @@
     },
     "20261218-ff5711": {
       "id": "20261218-ff5711",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797578151435,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
@@ -646,7 +646,7 @@
     },
     "20261218-57c65e": {
       "id": "20261218-57c65e",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797578152540,
       "source": "CNBC",
       "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
