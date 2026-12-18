@@ -199,7 +199,18 @@
     "acdb091064ed": 1797507946847,
     "dc4d4192a8d0": 1797507946847,
     "3934f83fcce7": 1797507946847,
-    "67f797790c3a": 1797507946847
+    "67f797790c3a": 1797507946847,
+    "b0b45b17dd23": 1797578147697,
+    "2a0bb927c18c": 1797578147697,
+    "9fc29909f54c": 1797578147697,
+    "ff571113b532": 1797578147697,
+    "d4aa8418630a": 1797578147697,
+    "7fe7e95ad941": 1797578147697,
+    "4b0f1c4771a3": 1797578147697,
+    "60fb7ce81097": 1797578147697,
+    "d3e07b54d94f": 1797578147697,
+    "d0c530c55eca": 1797578147697,
+    "57c65e45ddf1": 1797578147697
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -597,15 +608,39 @@
       "caption": "TikTok has been fined €1.9bn and told to stop certain 'addictive' features 📱\n\nRegulators have ordered TikTok to pay a €1.9bn fine and to stop using features they say are addictive. TikTok says it strongly disagrees with the decision and plans to appeal.\n\nDo you think apps should be made less addictive, even if you use them every day? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#tiktok #technews #socialmedia #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-acdb09.jpg",
       "messageId": 36
+    },
+    "20261218-ff5711": {
+      "id": "20261218-ff5711",
+      "status": "pending",
+      "createdAt": 1797578151435,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Crypto thefts soar past $9bn to new high, researchers say",
+      "headline": "Crypto thefts hit a record high in a single year",
+      "caption": "Crypto thefts have passed $9bn, a new record 🔒\n\nResearchers say stolen crypto now totals more than $9bn, the highest level yet. A big share came from one unprecedented $6.3bn theft on the Binance exchange. It is a reminder of how much is at stake when digital assets are targeted.\n\nWould you trust a crypto exchange with your money after this? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#crypto #cybersecurity #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-ff5711.jpg",
+      "messageId": 37
+    },
+    "20261218-57c65e": {
+      "id": "20261218-57c65e",
+      "status": "pending",
+      "createdAt": 1797578152540,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "storyTitle": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "headline": "US Congress passes ban on Chinese connected vehicles",
+      "caption": "Congress has passed a bill banning Chinese vehicles in the US 🚗\n\nA bipartisan bill called the Connected Vehicle Security Act of 2026 has passed Congress and now goes to President Trump. It is a significant step to protect America's car industry. The move could reshape which cars can be sold in the US.\n\nWould you buy a car made by a Chinese brand if you could? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#cars #trade #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-57c65e.jpg",
+      "messageId": 38
     }
   },
   "draftLog": [
-    1797491745997,
-    1797491746419,
     1797494485864,
     1797496263819,
     1797505279904,
-    1797507949474
+    1797507949474,
+    1797578152477,
+    1797578153053
   ],
   "telegramOffset": 959632742
 }
