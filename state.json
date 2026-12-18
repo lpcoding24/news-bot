@@ -223,7 +223,8 @@
     "a44f159fe95b": 1797581756080,
     "78832a8d6183": 1797581756080,
     "2330afbf26d6": 1797581756080,
-    "736b0697b28d": 1797581756080
+    "736b0697b28d": 1797581756080,
+    "1f264d526059": 1797582672153
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -657,15 +658,27 @@
       "caption": "New York just became the first US city to regulate Amazon deliveries 📦\n\nThe New York City council passed the Delivery Protection Act by 41 votes to 8. The law limits Amazon's habit of relying on outside delivery firms and adds stronger protections for workers. Amazon has reportedly threatened new fees in response.\n\nWould you pay a little more for faster Amazon deliveries? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#amazon #retail #delivery #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-2330af.jpg",
       "messageId": 39
+    },
+    "20261218-1f264d": {
+      "id": "20261218-1f264d",
+      "status": "pending",
+      "createdAt": 1797582674104,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Grand Theft Auto VI release boosts UK retail sales",
+      "headline": "A video game helped lift UK shop sales",
+      "caption": "One video game release and Black Friday deals helped lift UK retail sales 🎮\n\nUK retail sales volumes rose 0.3% in November compared with October. The boost came from the release of Grand Theft Auto VI and Black Friday discounts, which encouraged people to spend more in shops.\n\nAre you planning to buy Grand Theft Auto VI when it comes out? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #retailnews #blackfriday #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1f264d.jpg",
+      "messageId": 40
     }
   },
   "draftLog": [
-    1797496263819,
     1797505279904,
     1797507949474,
     1797578152477,
     1797578153053,
-    1797581758981
+    1797581758981,
+    1797582674921
   ],
   "telegramOffset": 959632742
 }
