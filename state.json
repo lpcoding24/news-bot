@@ -1,7 +1,5 @@
 {
   "seen": {
-    "4d04e022317c": 1797066098777,
-    "9093427bec49": 1797066098777,
     "3555d94bab06": 1797110644295,
     "9ca54d68d6bd": 1797110644295,
     "0a09898cf0b4": 1797110644295,
@@ -238,18 +236,6 @@
     "901671b88bb1": 1797669061099
   },
   "drafts": {
-    "20261212-909342": {
-      "id": "20261212-909342",
-      "status": "expired",
-      "createdAt": 1797066100635,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/12/weight-loss-drugs-glp-1-uk-festive-food-drinks-sales",
-      "storyTitle": "Weight-loss drugs could trim £100m from UK festive food and drinks sales",
-      "headline": "Weight-loss jabs could cut £100m from Christmas food sales",
-      "caption": "Weight-loss jabs may be taking the fun out of the Christmas shop 🎄\n\nA consultancy report suggests people taking GLP-1 weight-loss medication could trim £100m from UK festive food and drink sales. Buyers are cutting back on items like alcohol, chocolate and meat. As many as 6.75 million adults could be using these drugs over the festive period.\n\nWould you change your Christmas shop if you were on weight-loss medication? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #consumerspending #business #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-909342.jpg",
-      "messageId": 6
-    },
     "20261212-b4c4c7": {
       "id": "20261212-b4c4c7",
       "status": "expired",
