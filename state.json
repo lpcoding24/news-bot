@@ -1,13 +1,5 @@
 {
   "seen": {
-    "4760c2dfb908": 1797060672520,
-    "9181b05b853e": 1797060672520,
-    "7effa06701fc": 1797060672520,
-    "124f8ea983a4": 1797060672520,
-    "a08ff37a94b4": 1797060672520,
-    "bf9d2cbee274": 1797060672520,
-    "6df5b5266473": 1797060672520,
-    "124234434a7d": 1797060672520,
     "4d04e022317c": 1797066098777,
     "9093427bec49": 1797066098777,
     "3555d94bab06": 1797110644295,
@@ -245,30 +237,6 @@
     "1f345144a9e4": 1797665462649
   },
   "drafts": {
-    "20261212-bf9d2c": {
-      "id": "20261212-bf9d2c",
-      "status": "expired",
-      "createdAt": 1797060675304,
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "storyTitle": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "headline": "Eli Lilly's weight pill now approved for type 2 diabetes",
-      "caption": "A weight-loss pill is now approved for type 2 diabetes too 💊\n\nThe US Food and Drug Administration has approved Eli Lilly's Foundayo pill for type 2 diabetes. The drug was first cleared for weight management back in April, so this is a bigger range of use.\n\nWould you trust a pill like this for diabetes care? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#elililly #pharma #health #businessnews #businessnews",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-bf9d2c.jpg",
-      "messageId": 4
-    },
-    "20261212-4760c2": {
-      "id": "20261212-4760c2",
-      "status": "expired",
-      "createdAt": 1797060676083,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "headline": "Ryanair and Jet2 hit by data breach affecting 575,000 passengers",
-      "caption": "Data breach hits Ryanair and Jet2 customers 🔐\n\nA data breach has affected 575,000 passengers of Ryanair and Jet2. Separately, UK sales platform Gumtree reported a cyber-security incident that involved private customer information. Cyber attacks are becoming a regular threat for big consumer brands.\n\nHave you ever had to change your details after a data breach? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#databreach #cybersecurity #ryanair #businessnews #businessnews",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261212-4760c2.jpg",
-      "messageId": 5
-    },
     "20261212-909342": {
       "id": "20261212-909342",
       "status": "expired",
