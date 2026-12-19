@@ -233,7 +233,8 @@
     "a5b05d7ef0e6": 1797665462649,
     "b932eca5cb12": 1797665462649,
     "1f345144a9e4": 1797665462649,
-    "901671b88bb1": 1797669061099
+    "901671b88bb1": 1797669061099,
+    "558a867e1203": 1797672656897
   },
   "drafts": {
     "20261212-b4c4c7": {
@@ -703,6 +704,18 @@
       "caption": "Fried chicken is everywhere right now, but what's behind the hype? 🍗\n\nFried chicken has become a pop culture favourite in the UK, with viral online shows and rappers championing it. Behind the fun, though, the story points to cramped sheds and an industry that offers little transparency about how the birds are raised.\n\nHas this changed how often you order fried chicken? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#friedchicken #foodindustry #consumernews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-901671.jpg",
       "messageId": 45
+    },
+    "20261219-558a86": {
+      "id": "20261219-558a86",
+      "status": "pending",
+      "createdAt": 1797672658588,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
+      "storyTitle": "Channel 4 in talks to offload stable of start-up stakes",
+      "headline": "Channel 4 in talks to sell dozens of start-up stakes",
+      "caption": "TV broadcaster Channel 4 is in talks to sell a big bundle of start-up stakes 📈\n\nChannel 4, the state-owned broadcaster, is reportedly in talks to sell a portfolio of dozens of stakes in leading start-up companies. The move is part of a wider shake-up aimed at raising cash.\n\nWould you trust a TV broadcaster to pick good start-up investments? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #startups #investing #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-558a86.jpg",
+      "messageId": 46
     }
   },
   "draftLog": [
@@ -710,7 +723,8 @@
     1797595282163,
     1797665466989,
     1797665467524,
-    1797669063999
+    1797669063999,
+    1797672659399
   ],
   "telegramOffset": 959632742
 }
