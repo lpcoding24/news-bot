@@ -676,7 +676,7 @@
     },
     "20261219-a5b05d": {
       "id": "20261219-a5b05d",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797665466007,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
@@ -688,7 +688,7 @@
     },
     "20261219-b932ec": {
       "id": "20261219-b932ec",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797665467056,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
