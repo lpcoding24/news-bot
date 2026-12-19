@@ -233,7 +233,16 @@
     "9503aa1d986e": 1797595276847,
     "1213be816dc1": 1797595276847,
     "332df14a9e1a": 1797595276847,
-    "4e3913db34ff": 1797595276847
+    "4e3913db34ff": 1797595276847,
+    "d7c763341820": 1797665462649,
+    "f775ee012b32": 1797665462649,
+    "a0625ec4e49a": 1797665462649,
+    "674c7886ccd9": 1797665462649,
+    "e00bdc328faa": 1797665462649,
+    "598361abb7b4": 1797665462649,
+    "a5b05d7ef0e6": 1797665462649,
+    "b932eca5cb12": 1797665462649,
+    "1f345144a9e4": 1797665462649
   },
   "drafts": {
     "20261212-bf9d2c": {
@@ -703,15 +712,39 @@
       "caption": "Who should control how Brits pay with their phones? 📱\n\nA group led by the UK's biggest banks is asking the competition regulator to step up efforts against Apple's dominance of digital wallets. The push is about making sure more providers can compete for British shoppers using their phones to pay.\n\nDo you use Apple Pay or another phone wallet to pay? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#applepay #fintech #ukbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1213be.jpg",
       "messageId": 42
+    },
+    "20261219-a5b05d": {
+      "id": "20261219-a5b05d",
+      "status": "pending",
+      "createdAt": 1797665466007,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Gas bills to rise by £237 a year from January",
+      "headline": "Isle of Man gas bills set to jump in the new year",
+      "caption": "Gas bills are heading up on the Isle of Man from January 📈\n\nIsle of Man Energy tariffs are due to rise by 26.5% in the new year. For many households, that works out at an extra £237 a year on gas bills. It is a reminder of how quickly energy costs can change.\n\nHow are you planning to cut your energy bills this winter? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#energybills #costofliving #money #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-a5b05d.jpg",
+      "messageId": 43
+    },
+    "20261219-b932ec": {
+      "id": "20261219-b932ec",
+      "status": "pending",
+      "createdAt": 1797665467056,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "storyTitle": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+      "headline": "Google DeepMind's top AI researcher quits, warning of 'AI Chernobyl'",
+      "caption": "A leading Google AI researcher has resigned, calling for a slowdown 🤖\n\nNeel Nanda, who led the interpretability team at Google DeepMind, has left the company. He believes AI development is advancing too fast and risks losing the ability to monitor how AI models work. He has warned of an 'AI Chernobyl' and called for a slowdown.\n\nDo you think AI is moving too fast for its own good? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ai #googledeepmind #tech #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-b932ec.jpg",
+      "messageId": 44
     }
   },
   "draftLog": [
-    1797578152477,
-    1797578153053,
     1797581758981,
     1797582674921,
     1797592563949,
-    1797595282163
+    1797595282163,
+    1797665466989,
+    1797665467524
   ],
   "telegramOffset": 959632742
 }
