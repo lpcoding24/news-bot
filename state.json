@@ -1,6 +1,5 @@
 {
   "seen": {
-    "d50623654663": 1797153344208,
     "584b9e6e6998": 1797154262525,
     "fd2a1dcc2351": 1797154262525,
     "83025392c7f4": 1797197453323,
@@ -226,7 +225,8 @@
     "b142962a7b29": 1797752760402,
     "b8f373a278d4": 1797757270809,
     "13954d7159e7": 1797757270809,
-    "cce8a56b30b0": 1797757270809
+    "cce8a56b30b0": 1797757270809,
+    "dc934142b763": 1797758146076
   },
   "drafts": {
     "20261213-d50623": {
@@ -708,6 +708,18 @@
       "caption": "Some Christmas flights are being cancelled over a pilot pay dispute ✈️\n\nQantas is cancelling some flights over the Christmas break because of a long-running dispute with some of its pilots. Only the QantasLink fleet of 18 Airbus A220 jets is affected, and those planes cover about 12% of the airline's domestic flights.\n\nIf your Christmas flight got cancelled, would you rebook with the same airline? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#qantas #airtravel #aviation #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-cce8a5.jpg",
       "messageId": 50
+    },
+    "20261220-dc9341": {
+      "id": "20261220-dc9341",
+      "status": "pending",
+      "createdAt": 1797758147983,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "I asked an AI bot to make my phone calls. Here's what happened",
+      "headline": "AI bots are now making phone calls for people",
+      "caption": "Your next phone call might be made by a bot 📞\n\nAI bots are now making phone calls on behalf of humans, and the number is already in the millions. A BBC reporter tried it out, and the story comes with a warning worth knowing about.\n\nWould you let an AI bot make a phone call for you? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ai #technews #futureofwork #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-dc9341.jpg",
+      "messageId": 51
     }
   },
   "draftLog": [
@@ -715,7 +727,8 @@
     1797679865385,
     1797686153186,
     1797757274381,
-    1797757274802
+    1797757274802,
+    1797758148508
   ],
   "telegramOffset": 959632742
 }
