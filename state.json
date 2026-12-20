@@ -1,25 +1,5 @@
 {
   "seen": {
-    "83025392c7f4": 1797197453323,
-    "f8b6790da116": 1797197453323,
-    "8e5861356761": 1797197453323,
-    "bfe10ec91354": 1797197453323,
-    "8f61d1f0af93": 1797197453323,
-    "892a9c7ca9af": 1797197453323,
-    "821e2172e086": 1797197453323,
-    "50fe6ac039dd": 1797197453323,
-    "834bf7488613": 1797197453323,
-    "c33e033bbd96": 1797197453323,
-    "872af457e154": 1797197453323,
-    "a8e3b7bf59b2": 1797197453323,
-    "59d0e1edd95d": 1797197453323,
-    "566deda66f7e": 1797197453323,
-    "a3019030bebd": 1797197453323,
-    "ab1acf6ff106": 1797197453323,
-    "49b13284a3a2": 1797197453323,
-    "9d7ef0d2d1e1": 1797197453323,
-    "224124106811": 1797197453323,
-    "2c933dbea734": 1797197453323,
     "b3df49464b51": 1797232542457,
     "2a8078b1f2e3": 1797232542457,
     "3dd170508259": 1797232542457,
@@ -234,18 +214,6 @@
     "0472c5380cdf": 1797773465259
   },
   "drafts": {
-    "20261213-50fe6a": {
-      "id": "20261213-50fe6a",
-      "status": "expired",
-      "createdAt": 1797197456400,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/prize-draw-operator-winvia-hits-jackpot-with-romania-sale-13623366",
-      "storyTitle": "Prize draw operator Winvia hits jackpot with Romania sale",
-      "headline": "Prize draw firm sells Romanian arm for half its value",
-      "caption": "A London-listed prize draw firm is set for a big pre-Christmas boost 🎯\n\nWinvia Entertainment, a prize draw operator listed in London, is selling its online gaming arm in Romania for more than £150m. That sum is equal to half the company's current market value. It would give the business a useful lift just before the Christmas period.\n\nDo you ever buy prize draw tickets, or do you prefer other ways to win? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #deals #moneyfacts #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-50fe6a.jpg",
-      "messageId": 13
-    },
     "20261213-8e5861": {
       "id": "20261213-8e5861",
       "status": "expired",
@@ -692,7 +660,7 @@
     },
     "20261220-dc9341": {
       "id": "20261220-dc9341",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797758147983,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
