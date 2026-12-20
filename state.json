@@ -214,18 +214,6 @@
     "0472c5380cdf": 1797773465259
   },
   "drafts": {
-    "20261213-8e5861": {
-      "id": "20261213-8e5861",
-      "status": "expired",
-      "createdAt": 1797197457213,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
-      "storyTitle": "BP close to offloading historic North Sea operations",
-      "headline": "BP nears sale of its historic North Sea business",
-      "caption": "BP is close to selling off its historic North Sea operations 🛢️\n\nBP is close to offloading its long-standing North Sea business. The move comes months after the company started a sale process, which shone a light on how challenging the economics of UK oil production have become. It is a sign of how the energy giant is reshaping its portfolio.\n\nShould the UK keep producing North Sea oil, or move faster to other energy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#energy #bp #oilandgas #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-8e5861.jpg",
-      "messageId": 14
-    },
     "20261214-1c6c84": {
       "id": "20261214-1c6c84",
       "status": "expired",
@@ -672,7 +660,7 @@
     },
     "20261220-6b5de8": {
       "id": "20261220-6b5de8",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797759951650,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
