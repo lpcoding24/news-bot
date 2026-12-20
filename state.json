@@ -227,7 +227,11 @@
     "dc934142b763": 1797758146076,
     "6b5de847032c": 1797759949416,
     "93612c214075": 1797767148407,
-    "a12a9a4c7d2b": 1797767148407
+    "a12a9a4c7d2b": 1797767148407,
+    "a05a1ef88b34": 1797773465259,
+    "117c3f94599d": 1797773465259,
+    "3dc30d7d96c3": 1797773465259,
+    "0472c5380cdf": 1797773465259
   },
   "drafts": {
     "20261213-50fe6a": {
@@ -721,15 +725,27 @@
       "caption": "Trains are off this Christmas, so coaches are stepping into the spotlight 🎄\n\nEngineering work means trains will stop across Britain over the holidays. Coaches will be the only long-distance public transport on 25 and 26 December, and the only choice in some places for the whole festive period. New operators and routes are appearing as travellers are drawn by low prices, comfort and convenience.\n\nWould you take a coach instead of a train over Christmas? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#travel #business #coaches #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-a12a9a.jpg",
       "messageId": 53
+    },
+    "20261220-117c3f": {
+      "id": "20261220-117c3f",
+      "status": "pending",
+      "createdAt": 1797773467094,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "storyTitle": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "headline": "Government asks for $50.1bn to rebuild America's airspace",
+      "caption": "A huge bill to fix air travel could be on its way ✈️\n\nThe Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system. The goal is to make flights faster, safer and more resilient when things go wrong.\n\nWould you pay more for a flight if it meant fewer delays? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#airtravel #aviation #travel #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-117c3f.jpg",
+      "messageId": 54
     }
   },
   "draftLog": [
-    1797686153186,
     1797757274381,
     1797757274802,
     1797758148508,
     1797759952399,
-    1797767151184
+    1797767151184,
+    1797773467678
   ],
   "telegramOffset": 959632742
 }
