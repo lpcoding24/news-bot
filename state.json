@@ -224,7 +224,8 @@
     "b8f373a278d4": 1797757270809,
     "13954d7159e7": 1797757270809,
     "cce8a56b30b0": 1797757270809,
-    "dc934142b763": 1797758146076
+    "dc934142b763": 1797758146076,
+    "6b5de847032c": 1797759949416
   },
   "drafts": {
     "20261213-50fe6a": {
@@ -694,6 +695,18 @@
       "caption": "Your next phone call might be made by a bot 📞\n\nAI bots are now making phone calls on behalf of humans, and the number is already in the millions. A BBC reporter tried it out, and the story comes with a warning worth knowing about.\n\nWould you let an AI bot make a phone call for you? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ai #technews #futureofwork #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-dc9341.jpg",
       "messageId": 51
+    },
+    "20261220-6b5de8": {
+      "id": "20261220-6b5de8",
+      "status": "pending",
+      "createdAt": 1797759951650,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Iran bans sale of GTA 6 over violence and nudity",
+      "headline": "Iran bans sales of GTA 6 over violence and nudity",
+      "caption": "Iran has banked GTA 6 from sale, citing violence and nudity 🎮\n\nIran's gaming regulator has barred the sale of Grand Theft Auto 6. It says the game contains violence, nudity and what it calls unconventional relationships, which it considers unsuitable for children. The decision shows how games can run into different rules depending on the country.\n\nWould a game being banked in one country put you off buying it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#gta6 #gamingnews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-6b5de8.jpg",
+      "messageId": 52
     }
   },
   "draftLog": [
@@ -701,7 +714,8 @@
     1797686153186,
     1797757274381,
     1797757274802,
-    1797758148508
+    1797758148508,
+    1797759952399
   ],
   "telegramOffset": 959632742
 }
