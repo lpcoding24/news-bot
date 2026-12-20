@@ -223,7 +223,10 @@
     "cd24f801044d": 1797686150668,
     "e0e798cfbe67": 1797752760402,
     "f19e92938c7d": 1797752760402,
-    "b142962a7b29": 1797752760402
+    "b142962a7b29": 1797752760402,
+    "b8f373a278d4": 1797757270809,
+    "13954d7159e7": 1797757270809,
+    "cce8a56b30b0": 1797757270809
   },
   "drafts": {
     "20261213-d50623": {
@@ -681,12 +684,38 @@
       "caption": "A crypto mogul's plan for a private Caribbean enclave is causing outrage 🏝️\n\nOlivier Janssens wants to build a luxury development on Nevis for 30,000 people, on an island of just 13,500. Residents worry the Destiny project would operate as a state within a state, with its own rules and private security.\n\nWould you want to live in a private, gated island community? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #crypto #property #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-cd24f8.jpg",
       "messageId": 48
+    },
+    "20261220-13954d": {
+      "id": "20261220-13954d",
+      "status": "pending",
+      "createdAt": 1797757273821,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "storyTitle": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "headline": "Sellafield clean-up bill jumps £40bn in just one year",
+      "caption": "A nuclear clean-up bill that grew by £40bn in a single year 💷\n\nThe cost of decommissioning Sellafield, the nuclear waste site in Cumbria, has risen by £40bn in one year, according to financial accounts. The bill is now forecast at £190.7bn, and the work is expected to finish in 2145 rather than 2120.\n\nDo you think big public projects like this usually come in over budget? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#sellafield #publicmoney #ukeconomy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-13954d.jpg",
+      "messageId": 49
+    },
+    "20261220-cce8a5": {
+      "id": "20261220-cce8a5",
+      "status": "pending",
+      "createdAt": 1797757274444,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "storyTitle": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "headline": "Christmas flights cancelled in a pilot pay dispute",
+      "caption": "Some Christmas flights are being cancelled over a pilot pay dispute ✈️\n\nQantas is cancelling some flights over the Christmas break because of a long-running dispute with some of its pilots. Only the QantasLink fleet of 18 Airbus A220 jets is affected, and those planes cover about 12% of the airline's domestic flights.\n\nIf your Christmas flight got cancelled, would you rebook with the same airline? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#qantas #airtravel #aviation #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-cce8a5.jpg",
+      "messageId": 50
     }
   },
   "draftLog": [
     1797672659399,
     1797679865385,
-    1797686153186
+    1797686153186,
+    1797757274381,
+    1797757274802
   ],
   "telegramOffset": 959632742
 }
