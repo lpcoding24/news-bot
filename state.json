@@ -1,7 +1,5 @@
 {
   "seen": {
-    "877b8d61dcb7": 1797145266256,
-    "dda466e341cf": 1797145266256,
     "57f4913e9a1a": 1797147943409,
     "2f687e343875": 1797147943409,
     "3f130b7a62b4": 1797147943409,
@@ -231,18 +229,6 @@
     "cd24f801044d": 1797686150668
   },
   "drafts": {
-    "20261213-dda466": {
-      "id": "20261213-dda466",
-      "status": "expired",
-      "createdAt": 1797145268321,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
-      "storyTitle": "Can Europe create a rival to Elon Musk’s Starlink?",
-      "headline": "Can Europe build a rival to Elon Musk's Starlink?",
-      "caption": "Europe wants to take on Starlink in the space race 🛰️\n\nThe European Commission has proposed reserving part of a radio band for European players, so phones can connect directly to satellites. Brussels wants a 'sovereign' network for mobile services and military communications, but the story notes it faces numerous obstacles.\n\nShould Europe build its own rival to Starlink, or rely on what already exists? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#starlink #spacetech #europe #businessnews #businessnews",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-dda466.jpg",
-      "messageId": 9
-    },
     "20261213-2f687e": {
       "id": "20261213-2f687e",
       "status": "expired",
