@@ -225,7 +225,9 @@
     "13954d7159e7": 1797757270809,
     "cce8a56b30b0": 1797757270809,
     "dc934142b763": 1797758146076,
-    "6b5de847032c": 1797759949416
+    "6b5de847032c": 1797759949416,
+    "93612c214075": 1797767148407,
+    "a12a9a4c7d2b": 1797767148407
   },
   "drafts": {
     "20261213-50fe6a": {
@@ -707,15 +709,27 @@
       "caption": "Iran has banked GTA 6 from sale, citing violence and nudity 🎮\n\nIran's gaming regulator has barred the sale of Grand Theft Auto 6. It says the game contains violence, nudity and what it calls unconventional relationships, which it considers unsuitable for children. The decision shows how games can run into different rules depending on the country.\n\nWould a game being banked in one country put you off buying it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#gta6 #gamingnews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-6b5de8.jpg",
       "messageId": 52
+    },
+    "20261220-a12a9a": {
+      "id": "20261220-a12a9a",
+      "status": "pending",
+      "createdAt": 1797767150476,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+      "storyTitle": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+      "headline": "Coach travel is booming as trains shut down this Christmas",
+      "caption": "Trains are off this Christmas, so coaches are stepping into the spotlight 🎄\n\nEngineering work means trains will stop across Britain over the holidays. Coaches will be the only long-distance public transport on 25 and 26 December, and the only choice in some places for the whole festive period. New operators and routes are appearing as travellers are drawn by low prices, comfort and convenience.\n\nWould you take a coach instead of a train over Christmas? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#travel #business #coaches #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-a12a9a.jpg",
+      "messageId": 53
     }
   },
   "draftLog": [
-    1797679865385,
     1797686153186,
     1797757274381,
     1797757274802,
     1797758148508,
-    1797759952399
+    1797759952399,
+    1797767151184
   ],
   "telegramOffset": 959632742
 }
