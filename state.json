@@ -668,7 +668,7 @@
     },
     "20261220-13954d": {
       "id": "20261220-13954d",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797757273821,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
@@ -680,7 +680,7 @@
     },
     "20261220-cce8a5": {
       "id": "20261220-cce8a5",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797757274444,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
