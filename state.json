@@ -1,8 +1,5 @@
 {
   "seen": {
-    "57f4913e9a1a": 1797147943409,
-    "2f687e343875": 1797147943409,
-    "3f130b7a62b4": 1797147943409,
     "975f11fe7a2a": 1797149743426,
     "b9155ca654d2": 1797149743426,
     "1a3afbd1d058": 1797149743426,
@@ -226,21 +223,12 @@
     "c52e07bc5f5c": 1797682549077,
     "2c0deb85597d": 1797682549077,
     "41b0c2c2109b": 1797682549077,
-    "cd24f801044d": 1797686150668
+    "cd24f801044d": 1797686150668,
+    "e0e798cfbe67": 1797752760402,
+    "f19e92938c7d": 1797752760402,
+    "b142962a7b29": 1797752760402
   },
   "drafts": {
-    "20261213-2f687e": {
-      "id": "20261213-2f687e",
-      "status": "expired",
-      "createdAt": 1797147945712,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
-      "storyTitle": "Download with care: fake mobile apps can cost you dear",
-      "headline": "Fake app icons are tricking kids into spending money",
-      "caption": "Your child's game app might be a fake 📱\n\nFake apps made to look like Roblox, PayPal or Netflix are appearing in the Google Play Store, and children are often the ones targeted. One example in the story shows a child asking for card details to buy extra coins, with a $49.99 charge waiting to go through. Keep an eye on what gets installed and who is typing in card details.\n\nDo your kids ask to download games on your phone? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#onlinesafety #mobileapps #parentingtips #technews #businessnews",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261213-2f687e.jpg",
-      "messageId": 10
-    },
     "20261213-d50623": {
       "id": "20261213-d50623",
       "status": "expired",
@@ -699,8 +687,6 @@
     }
   },
   "draftLog": [
-    1797665466989,
-    1797665467524,
     1797669063999,
     1797672659399,
     1797679865385,
