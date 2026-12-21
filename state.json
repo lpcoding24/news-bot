@@ -194,7 +194,18 @@
     "a05a1ef88b34": 1797773465259,
     "117c3f94599d": 1797773465259,
     "3dc30d7d96c3": 1797773465259,
-    "0472c5380cdf": 1797773465259
+    "0472c5380cdf": 1797773465259,
+    "1951d39eb66e": 1797844561104,
+    "c5b9c64c528f": 1797844561104,
+    "77eb41a0a938": 1797844561104,
+    "dee85004bd7f": 1797844561104,
+    "1bd4853d2ef4": 1797844561104,
+    "25686f83b98a": 1797844561104,
+    "ea251fc96c70": 1797844561104,
+    "24c9c6131b08": 1797844561104,
+    "3cc56719c211": 1797844561104,
+    "89392a7c5181": 1797844561104,
+    "f127968251be": 1797844561104
   },
   "drafts": {
     "20261214-4f97bb": {
@@ -652,15 +663,38 @@
       "caption": "A huge bill to fix air travel could be on its way ✈️\n\nThe Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system. The goal is to make flights faster, safer and more resilient when things go wrong.\n\nWould you pay more for a flight if it meant fewer delays? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#airtravel #aviation #travel #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-117c3f.jpg",
       "messageId": 54
+    },
+    "20261221-c5b9c6": {
+      "id": "20261221-c5b9c6",
+      "status": "pending",
+      "createdAt": 1797844564132,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "storyTitle": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "headline": "Eurostar hit by cyber-attack days before Christmas",
+      "caption": "Eurostar has been hit by a cyber-attack just before Christmas 🚆\n\nEurostar says its systems detected unauthorised activity, and customer travel details may have been stolen. It is the second hack of a major European rail operator in recent weeks. Passengers are being told to be wary of unexpected emails, texts or calls.\n\nWould a data leak change how you book your travel? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#eurostar #cybersecurity #travelnews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-c5b9c6.jpg",
+      "messageId": 55
+    },
+    "20261221-77eb41": {
+      "id": "20261221-77eb41",
+      "status": "pending",
+      "createdAt": 1797844564711,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+      "storyTitle": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+      "headline": "Thames Water creditors spend £100k on social media ads",
+      "caption": "Thames Water's creditors are paying for adverts to win over the public 💧\n\nThames Water's creditors have paid more than £100,000 for adverts on Facebook and Instagram. They are trying to show they would be responsible owners as the company, which serves 16 million customers, struggles under £20bn of debt. The group is trying to avoid temporary nationalisation.\n\nShould bill payers have a say in how Thames Water is run? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#thameswater #utilitynews #debt #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-77eb41.jpg",
+      "messageId": 56
     }
   },
   "draftLog": [
-    1797757274381,
-    1797757274802,
-    1797758148508,
     1797759952399,
     1797767151184,
-    1797773467678
+    1797773467678,
+    1797844564663,
+    1797844565027
   ],
   "telegramOffset": 959632742
 }
