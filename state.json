@@ -1,7 +1,5 @@
 {
   "seen": {
-    "4f97bb760a71": 1797243345055,
-    "c7bd68ffc2d5": 1797243345055,
     "b04081646ffa": 1797246947087,
     "7174068dbb2c": 1797284743523,
     "1e6aa52c2e93": 1797284743523,
@@ -208,18 +206,6 @@
     "594fabae367d": 1797845467209
   },
   "drafts": {
-    "20261214-4f97bb": {
-      "id": "20261214-4f97bb",
-      "status": "expired",
-      "createdAt": 1797243347114,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma",
-      "storyTitle": "Virgin Media O2 owners’ £2bn bid for broadband firm Netomnia blocked by CMA",
-      "headline": "Regulator blocks £2bn broadband takeover",
-      "caption": "A £2bn broadband deal has been blocked by the UK competition watchdog 📡\n\nThe CMA has stopped Nexfibre, owned by the owners of Virgin Media O2, from buying Netomnia, the UK's fourth largest broadband operator. The watchdog said the networks overlap so much that competition would be cut, and prices could rise. The deal would have created a rival to BT-owned Openreach.\n\nWould you pay more for broadband if there were fewer providers to choose from? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#broadband #ukbusiness #bigdeals #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-4f97bb.jpg",
-      "messageId": 17
-    },
     "20261214-b04081": {
       "id": "20261214-b04081",
       "status": "expired",
