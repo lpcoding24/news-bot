@@ -204,7 +204,9 @@
     "8ca2d782b490": 1797845467209,
     "594fabae367d": 1797845467209,
     "d607407b8c13": 1797849963616,
-    "19cda3284b1d": 1797849963616
+    "19cda3284b1d": 1797849963616,
+    "226f52cfe644": 1797853560042,
+    "c31c86532338": 1797853560042
   },
   "drafts": {
     "20261214-cd3a26": {
@@ -686,15 +688,27 @@
       "caption": "An investor behind Waterstones is weighing a £1.5bn bid for Vue 🎬\n\nElliott, the investor behind Waterstones, is reportedly considering a £1.5bn offer for Vue, Europe's biggest cinema operator. The move comes during a busy stretch for major film releases. Nothing is agreed yet, so it is one to watch.\n\nDo you still go to the cinema, or do you prefer watching films at home? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #cinema #dealmaking #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-d60740.jpg",
       "messageId": 58
+    },
+    "20261221-c31c86": {
+      "id": "20261221-c31c86",
+      "status": "pending",
+      "createdAt": 1797853561988,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "South East Water shareholders exploring possible sale",
+      "headline": "Owners of South East Water explore a possible sale",
+      "caption": "The owners of South East Water are looking at selling up 💧\n\nSouth East Water says its shareholders are exploring their options, but it stresses that talks are at an early stage. No deal has been agreed, so nothing is certain yet. Any sale would be worth watching, since it could change who controls a major water company.\n\nWould you want your water company to be owned by the public or by private investors? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #moneynews #uknews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-c31c86.jpg",
+      "messageId": 59
     }
   },
   "draftLog": [
-    1797767151184,
     1797773467678,
     1797844564663,
     1797844565027,
     1797845470061,
-    1797849966659
+    1797849966659,
+    1797853562955
   ],
   "telegramOffset": 959632742
 }
