@@ -1,6 +1,5 @@
 {
   "seen": {
-    "d531d5532603": 1797240655103,
     "352cb8e09eb2": 1797241543627,
     "4f97bb760a71": 1797243345055,
     "c7bd68ffc2d5": 1797243345055,
@@ -205,7 +204,9 @@
     "24c9c6131b08": 1797844561104,
     "3cc56719c211": 1797844561104,
     "89392a7c5181": 1797844561104,
-    "f127968251be": 1797844561104
+    "f127968251be": 1797844561104,
+    "8ca2d782b490": 1797845467209,
+    "594fabae367d": 1797845467209
   },
   "drafts": {
     "20261214-4f97bb": {
@@ -687,6 +688,18 @@
       "caption": "Thames Water's creditors are paying for adverts to win over the public 💧\n\nThames Water's creditors have paid more than £100,000 for adverts on Facebook and Instagram. They are trying to show they would be responsible owners as the company, which serves 16 million customers, struggles under £20bn of debt. The group is trying to avoid temporary nationalisation.\n\nShould bill payers have a say in how Thames Water is run? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#thameswater #utilitynews #debt #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-77eb41.jpg",
       "messageId": 56
+    },
+    "20261221-8ca2d7": {
+      "id": "20261221-8ca2d7",
+      "status": "pending",
+      "createdAt": 1797845469417,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+      "storyTitle": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
+      "headline": "Tobacco giant rejects fourth takeover bid from US and Japanese rivals",
+      "caption": "A FTSE 100 tobacco firm has turned down yet another takeover offer 📈\n\nImperial Brands, which owns Davidoff cigarettes and Blu vapes, has received a fourth offer from Altria and Japan Tobacco. The bid values the company at about £29bn, and it has already rejected three earlier offers from the same two rivals.\n\nWould a big takeover change how you see a brand you already buy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#takeovers #stockmarket #ftse100 #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-8ca2d7.jpg",
+      "messageId": 57
     }
   },
   "draftLog": [
@@ -694,7 +707,8 @@
     1797767151184,
     1797773467678,
     1797844564663,
-    1797844565027
+    1797844565027,
+    1797845470061
   ],
   "telegramOffset": 959632742
 }
