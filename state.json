@@ -206,7 +206,8 @@
     "d607407b8c13": 1797849963616,
     "19cda3284b1d": 1797849963616,
     "226f52cfe644": 1797853560042,
-    "c31c86532338": 1797853560042
+    "c31c86532338": 1797853560042,
+    "6c6f93832c24": 1797862548453
   },
   "drafts": {
     "20261214-cd3a26": {
@@ -700,6 +701,18 @@
       "caption": "The owners of South East Water are looking at selling up 💧\n\nSouth East Water says its shareholders are exploring their options, but it stresses that talks are at an early stage. No deal has been agreed, so nothing is certain yet. Any sale would be worth watching, since it could change who controls a major water company.\n\nWould you want your water company to be owned by the public or by private investors? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #moneynews #uknews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-c31c86.jpg",
       "messageId": 59
+    },
+    "20261221-6c6f93": {
+      "id": "20261221-6c6f93",
+      "status": "pending",
+      "createdAt": 1797862550342,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
+      "storyTitle": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
+      "headline": "Britons may be drinking less this Christmas than ever",
+      "caption": "Could this be the least boozy Christmas on record? 🍾\n\nMarks & Spencer says alcohol-free sales rose 31%, and the Guardian reports 2026 is tipped to be the least boozy festive season yet. More Britons are choosing not to drink over the Christmas period, and shops are noticing.\n\nAre you cutting back on booze this Christmas, or sticking to the classics? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#christmas #retailnews #alcoholfree #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-6c6f93.jpg",
+      "messageId": 60
     }
   },
   "draftLog": [
@@ -707,7 +720,8 @@
     1797844565027,
     1797845470061,
     1797849966659,
-    1797853562955
+    1797853562955,
+    1797862550952
   ],
   "telegramOffset": 959632742
 }
