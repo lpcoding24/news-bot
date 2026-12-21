@@ -1,20 +1,5 @@
 {
   "seen": {
-    "b3df49464b51": 1797232542457,
-    "2a8078b1f2e3": 1797232542457,
-    "3dd170508259": 1797232542457,
-    "374d58106e93": 1797232542457,
-    "6656e09e42fe": 1797232542457,
-    "1c9e86c16091": 1797232542457,
-    "5be1c39669eb": 1797232542457,
-    "1c6c8448c905": 1797232542457,
-    "aace06ef95fc": 1797232542457,
-    "fd52573bf432": 1797232542457,
-    "29bedf6ea455": 1797232542457,
-    "7dc69c689f3e": 1797232542457,
-    "3e1f79aeba78": 1797232542457,
-    "26baa0d6191a": 1797232542457,
-    "b9749a0e7da7": 1797232542457,
     "3c1b3e230f4a": 1797235266615,
     "c46c649515fd": 1797235266615,
     "d531d5532603": 1797240655103,
@@ -214,18 +199,6 @@
     "0472c5380cdf": 1797773465259
   },
   "drafts": {
-    "20261214-1c6c84": {
-      "id": "20261214-1c6c84",
-      "status": "expired",
-      "createdAt": 1797232544208,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589",
-      "storyTitle": "BP strikes deal worth up to $3.6bn to exit North Sea",
-      "headline": "BP agrees deal worth up to $3.6bn to exit North Sea",
-      "caption": "BP is stepping away from the North Sea for a deal worth up to $3.6bn 🛢️\n\nBP has agreed to sell its final interests in the North Sea in a deal worth up to $3.6bn (£2.8bn). The oil giant says it wants to put its money into more lucrative opportunities elsewhere.\n\nWould a big oil company leaving the UK change how you feel about North Sea energy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#bp #oilandgas #deals #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261214-1c6c84.jpg",
-      "messageId": 15
-    },
     "20261214-3c1b3e": {
       "id": "20261214-3c1b3e",
       "status": "expired",
