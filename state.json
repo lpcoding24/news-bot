@@ -203,7 +203,9 @@
     "89392a7c5181": 1797844561104,
     "f127968251be": 1797844561104,
     "8ca2d782b490": 1797845467209,
-    "594fabae367d": 1797845467209
+    "594fabae367d": 1797845467209,
+    "d607407b8c13": 1797849963616,
+    "19cda3284b1d": 1797849963616
   },
   "drafts": {
     "20261214-b04081": {
@@ -685,6 +687,18 @@
       "caption": "A FTSE 100 tobacco firm has turned down yet another takeover offer 📈\n\nImperial Brands, which owns Davidoff cigarettes and Blu vapes, has received a fourth offer from Altria and Japan Tobacco. The bid values the company at about £29bn, and it has already rejected three earlier offers from the same two rivals.\n\nWould a big takeover change how you see a brand you already buy? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#takeovers #stockmarket #ftse100 #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-8ca2d7.jpg",
       "messageId": 57
+    },
+    "20261221-d60740": {
+      "id": "20261221-d60740",
+      "status": "pending",
+      "createdAt": 1797849965782,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/waterstones-owner-elliott-weighs-15bn-bid-for-cinema-chain-vue-13626438",
+      "storyTitle": "Waterstones-owner Elliott weighs £1.5bn bid for cinema chain Vue",
+      "headline": "Waterstones owner eyes £1.5bn bid for Vue cinemas",
+      "caption": "An investor behind Waterstones is weighing a £1.5bn bid for Vue 🎬\n\nElliott, the investor behind Waterstones, is reportedly considering a £1.5bn offer for Vue, Europe's biggest cinema operator. The move comes during a busy stretch for major film releases. Nothing is agreed yet, so it is one to watch.\n\nDo you still go to the cinema, or do you prefer watching films at home? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #cinema #dealmaking #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-d60740.jpg",
+      "messageId": 58
     }
   },
   "draftLog": [
@@ -692,7 +706,8 @@
     1797773467678,
     1797844564663,
     1797844565027,
-    1797845470061
+    1797845470061,
+    1797849966659
   ],
   "telegramOffset": 959632742
 }
