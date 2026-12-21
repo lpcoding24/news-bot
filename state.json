@@ -644,7 +644,7 @@
     },
     "20261221-c5b9c6": {
       "id": "20261221-c5b9c6",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797844564132,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
@@ -656,7 +656,7 @@
     },
     "20261221-77eb41": {
       "id": "20261221-77eb41",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797844564711,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
