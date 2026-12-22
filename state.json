@@ -181,7 +181,8 @@
     "68477a569b66": 1797931868501,
     "75843422d30c": 1797931868501,
     "0212fc8afda1": 1797931868501,
-    "2f68478a3eb2": 1797931868501
+    "2f68478a3eb2": 1797931868501,
+    "9a31daa188e8": 1797933678101
   },
   "drafts": {
     "20261215-a0a929": {
@@ -663,6 +664,18 @@
       "caption": "SpaceX shares are heading into children's accounts in the US 🚀\n\nElon Musk and SpaceX have donated shares worth billions of dollars to Trump accounts for US children, Donald Trump announced. Each account holder got two SpaceX shares on Monday, and Musk has pledged to personally match each one.\n\nWould you want your child to own shares in a company like SpaceX from an early age? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#spacex #elonmusk #investing #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-2f6847.jpg",
       "messageId": 62
+    },
+    "20261222-9a31da": {
+      "id": "20261222-9a31da",
+      "status": "pending",
+      "createdAt": 1797933680276,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "headline": "SpaceX gives shares to kids worth billions",
+      "caption": "Elon Musk's SpaceX is handing shares to children, and the total is huge 🚀\n\nSpaceX has given millions of its shares to kids through special accounts for under-18s. With the gift from CEO Elon Musk and his rocket company, around $13 billion has now been put into these accounts.\n\nWould you want shares in a company like SpaceX for your kids? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#spacex #elonmusk #investing #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-9a31da.jpg",
+      "messageId": 63
     }
   },
   "draftLog": [
@@ -670,7 +683,8 @@
     1797853562955,
     1797862550952,
     1797931872609,
-    1797931873116
+    1797931873116,
+    1797933680875
   ],
   "telegramOffset": 959632742
 }
