@@ -176,7 +176,10 @@
     "75843422d30c": 1797931868501,
     "0212fc8afda1": 1797931868501,
     "2f68478a3eb2": 1797931868501,
-    "9a31daa188e8": 1797933678101
+    "9a31daa188e8": 1797933678101,
+    "d160e99b128a": 1797940887025,
+    "3c97123c3a55": 1797940887025,
+    "0132885c0a4e": 1797940887025
   },
   "drafts": {
     "20261216-cc7dbc": {
@@ -646,13 +649,39 @@
       "caption": "Elon Musk's SpaceX is handing shares to children, and the total is huge 🚀\n\nSpaceX has given millions of its shares to kids through special accounts for under-18s. With the gift from CEO Elon Musk and his rocket company, around $13 billion has now been put into these accounts.\n\nWould you want shares in a company like SpaceX for your kids? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#spacex #elonmusk #investing #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-9a31da.jpg",
       "messageId": 63
+    },
+    "20261222-013288": {
+      "id": "20261222-013288",
+      "status": "pending",
+      "createdAt": 1797940890122,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "headline": "SpaceX gives shares to kids in Trump Accounts",
+      "caption": "Elon Musk's SpaceX is giving shares to children through Trump Accounts 🚀\n\nSpaceX, run by Elon Musk, has given millions of its shares to children under 18 through special accounts called Trump Accounts. Around $13 billion has now been deposited into these accounts in total.\n\nWould you open a savings account for a child if you could? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#spacex #elonmusk #kidsmoney #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-013288.jpg",
+      "messageId": 64
+    },
+    "20261222-d160e9": {
+      "id": "20261222-d160e9",
+      "status": "pending",
+      "createdAt": 1797940890968,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "headline": "US regulator sues Roblox and its CEO over child safety",
+      "caption": "The FTC is suing Roblox and its CEO over child safety claims\n\nThe US Federal Trade Commission is taking legal action against gaming platform Roblox and its chief executive. It accuses the company of making empty promises about child safety and putting revenue first.\n\nDo you think gaming platforms do enough to protect young players? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#roblox #bigtech #gamingnews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-d160e9.jpg",
+      "messageId": 65
     }
   },
   "draftLog": [
     1797862550952,
     1797931872609,
     1797931873116,
-    1797933680875
+    1797933680875,
+    1797940890921,
+    1797940891289
   ],
   "telegramOffset": 959632742
 }
