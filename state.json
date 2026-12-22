@@ -179,7 +179,12 @@
     "9a31daa188e8": 1797933678101,
     "d160e99b128a": 1797940887025,
     "3c97123c3a55": 1797940887025,
-    "0132885c0a4e": 1797940887025
+    "0132885c0a4e": 1797940887025,
+    "ad9e2d65b028": 1797948952780,
+    "fe1a49390fe4": 1797948952780,
+    "6eeca42a92ec": 1797948952780,
+    "fe5c7dad17d5": 1797948952780,
+    "3973eeff51df": 1797948952780
   },
   "drafts": {
     "20261216-cc7dbc": {
@@ -673,15 +678,27 @@
       "caption": "The FTC is suing Roblox and its CEO over child safety claims\n\nThe US Federal Trade Commission is taking legal action against gaming platform Roblox and its chief executive. It accuses the company of making empty promises about child safety and putting revenue first.\n\nDo you think gaming platforms do enough to protect young players? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#roblox #bigtech #gamingnews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-d160e9.jpg",
       "messageId": 65
+    },
+    "20261222-ad9e2d": {
+      "id": "20261222-ad9e2d",
+      "status": "pending",
+      "createdAt": 1797948954841,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+      "storyTitle": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+      "headline": "Waterstones owner eyes £1.5bn bid for Vue cinemas",
+      "caption": "Could the Waterstones owner be about to buy Vue cinemas? 🎬\n\nUS investor Elliott Advisors, the firm behind Waterstones, is reportedly weighing a £1.5bn bid for cinema chain Vue. It has reportedly lined up financial advisers to look at a possible sale or stock market flotation. Nothing has been agreed yet.\n\nWould you still go to the cinema more often if Vue changed hands? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #cinema #deals #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-ad9e2d.jpg",
+      "messageId": 66
     }
   },
   "draftLog": [
-    1797862550952,
     1797931872609,
     1797931873116,
     1797933680875,
     1797940890921,
-    1797940891289
+    1797940891289,
+    1797948955376
   ],
   "telegramOffset": 959632742
 }
