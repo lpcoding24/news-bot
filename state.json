@@ -621,7 +621,7 @@
     },
     "20261222-f16c74": {
       "id": "20261222-f16c74",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797931871893,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
@@ -633,7 +633,7 @@
     },
     "20261222-2f6847": {
       "id": "20261222-2f6847",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797931872674,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
