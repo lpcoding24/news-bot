@@ -1,6 +1,5 @@
 {
   "seen": {
-    "debc69edf0a0": 1797334258239,
     "370e043a4856": 1797404469134,
     "075ac1a477db": 1797404469134,
     "da1be899f6fc": 1797404469134,
@@ -180,18 +179,6 @@
     "9a31daa188e8": 1797933678101
   },
   "drafts": {
-    "20261215-debc69": {
-      "id": "20261215-debc69",
-      "status": "expired",
-      "createdAt": 1797334260002,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Car finance compensation payments explained",
-      "headline": "Millions may be owed car finance compensation",
-      "caption": "Millions of drivers could be owed money over their car finance 🚗\n\nSome car finance deals included commission arrangements between lenders and dealers that buyers may not have known about. As a result, millions of people could be entitled to compensation. Check whether your car finance is affected.\n\nHave you ever financed a car? Did you know about the dealer commission? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#carfinance #money #consumerrights #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-debc69.jpg",
-      "messageId": 24
-    },
     "20261216-cc7dbc": {
       "id": "20261216-cc7dbc",
       "status": "expired",
