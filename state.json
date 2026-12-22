@@ -1,10 +1,5 @@
 {
   "seen": {
-    "405e8a38c573": 1797331544347,
-    "78b91df6ca2e": 1797331544347,
-    "46b94c22f48f": 1797331544347,
-    "a0a9293c3daf": 1797331544347,
-    "f25c52d81c2b": 1797331544347,
     "debc69edf0a0": 1797334258239,
     "370e043a4856": 1797404469134,
     "075ac1a477db": 1797404469134,
@@ -185,18 +180,6 @@
     "9a31daa188e8": 1797933678101
   },
   "drafts": {
-    "20261215-a0a929": {
-      "id": "20261215-a0a929",
-      "status": "expired",
-      "createdAt": 1797331546610,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
-      "storyTitle": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
-      "headline": "AstraZeneca agrees $11.2bn deal to buy Rhythm Pharmaceuticals",
-      "caption": "AstraZeneca is splashing $11.2bn on a US biotech firm 💊\n\nUK drugmaker AstraZeneca has agreed to buy US biotech company Rhythm Pharmaceuticals for $11.2bn (about £8.7bn). Rhythm has developed a drug for people with rare conditions that cause extreme hunger and severe obesity. It is the largest deal chief executive Pascal Soriot has struck in his 14 years in charge, other than the $39bn Alexion purchase in 2020.\n\nWould you trust a new obesity-related drug if it came from a big name like AstraZeneca? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #pharma #deals #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261215-a0a929.jpg",
-      "messageId": 23
-    },
     "20261215-debc69": {
       "id": "20261215-debc69",
       "status": "expired",
