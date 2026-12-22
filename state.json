@@ -160,7 +160,28 @@
     "19cda3284b1d": 1797849963616,
     "226f52cfe644": 1797853560042,
     "c31c86532338": 1797853560042,
-    "6c6f93832c24": 1797862548453
+    "6c6f93832c24": 1797862548453,
+    "e9be1f872018": 1797931868501,
+    "93666ea0104f": 1797931868501,
+    "8fd32df75cb3": 1797931868501,
+    "f8583bed32a6": 1797931868501,
+    "ae934ddb9087": 1797931868501,
+    "b1382dab85bf": 1797931868501,
+    "3e68d41d5300": 1797931868501,
+    "de1112c6575d": 1797931868501,
+    "804e4a6d2649": 1797931868501,
+    "9d2511f64a2a": 1797931868501,
+    "ed7f6af3d40b": 1797931868501,
+    "15020bee3be1": 1797931868501,
+    "f16c748b05a3": 1797931868501,
+    "f75d721b8f21": 1797931868501,
+    "63b6755d220e": 1797931868501,
+    "cfd4435eead9": 1797931868501,
+    "2755cdf956c3": 1797931868501,
+    "68477a569b66": 1797931868501,
+    "75843422d30c": 1797931868501,
+    "0212fc8afda1": 1797931868501,
+    "2f68478a3eb2": 1797931868501
   },
   "drafts": {
     "20261215-a0a929": {
@@ -618,15 +639,39 @@
       "caption": "Could this be the least boozy Christmas on record? 🍾\n\nMarks & Spencer says alcohol-free sales rose 31%, and the Guardian reports 2026 is tipped to be the least boozy festive season yet. More Britons are choosing not to drink over the Christmas period, and shops are noticing.\n\nAre you cutting back on booze this Christmas, or sticking to the classics? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#christmas #retailnews #alcoholfree #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-6c6f93.jpg",
       "messageId": 60
+    },
+    "20261222-f16c74": {
+      "id": "20261222-f16c74",
+      "status": "pending",
+      "createdAt": 1797931871893,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+      "storyTitle": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+      "headline": "Big UK firms are leaving the stock market at record pace",
+      "caption": "Takeovers of UK-listed firms are surging, and analysts are worried 📉\n\nDealogic counted 19 takeovers of London-listed companies worth at least $1bn this year, up 58% on last year. City analysts warn the UK could lose a meaningful stock market if this exodus of its biggest companies continues into 2027.\n\nWould you feel differently about a brand you love if it stopped being listed on the UK stock market? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#stockmarket #takeovers #ukeconomy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-f16c74.jpg",
+      "messageId": 61
+    },
+    "20261222-2f6847": {
+      "id": "20261222-2f6847",
+      "status": "pending",
+      "createdAt": 1797931872674,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+      "storyTitle": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+      "headline": "Musk and SpaceX give shares worth billions to US children",
+      "caption": "SpaceX shares are heading into children's accounts in the US 🚀\n\nElon Musk and SpaceX have donated shares worth billions of dollars to Trump accounts for US children, Donald Trump announced. Each account holder got two SpaceX shares on Monday, and Musk has pledged to personally match each one.\n\nWould you want your child to own shares in a company like SpaceX from an early age? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#spacex #elonmusk #investing #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-2f6847.jpg",
+      "messageId": 62
     }
   },
   "draftLog": [
-    1797844564663,
-    1797844565027,
     1797845470061,
     1797849966659,
     1797853562955,
-    1797862550952
+    1797862550952,
+    1797931872609,
+    1797931873116
   ],
   "telegramOffset": 959632742
 }
