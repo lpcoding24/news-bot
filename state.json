@@ -657,7 +657,7 @@
     },
     "20261222-013288": {
       "id": "20261222-013288",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797940890122,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
@@ -669,7 +669,7 @@
     },
     "20261222-d160e9": {
       "id": "20261222-d160e9",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1797940890968,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
