@@ -1,12 +1,5 @@
 {
   "seen": {
-    "61b106baac85": 1797407140811,
-    "8b91ade0867a": 1797407140811,
-    "37c70dd36a14": 1797407140811,
-    "613014f16913": 1797407140811,
-    "99c1edc4ec8b": 1797407140811,
-    "0d466bb1eeba": 1797407140811,
-    "5ba4b0238f6b": 1797407140811,
     "3bd858028223": 1797408945714,
     "e8d2d9c91bc7": 1797418872460,
     "9632286c019d": 1797418872460,
@@ -176,18 +169,6 @@
     "3973eeff51df": 1797948952780
   },
   "drafts": {
-    "20261216-61b106": {
-      "id": "20261216-61b106",
-      "status": "expired",
-      "createdAt": 1797407142601,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-      "storyTitle": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-      "headline": "UK inflation holds at 3.6% as food prices climb",
-      "caption": "UK inflation has held at 3.6% 🛒\n\nHeadline inflation stayed steady in November, but food inflation picked up, with fruit, vegetables and bread all costing more. The government says it has taken steps to ease bills, including a one-off energy payment and a fuel duty freeze, as the Bank of England's interest rate decision approaches.\n\nHas your weekly shop got noticeably more expensive lately? Tell us what you've noticed 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#inflation #economy #costofliving #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-61b106.jpg",
-      "messageId": 27
-    },
     "20261216-3bd858": {
       "id": "20261216-3bd858",
       "status": "expired",
