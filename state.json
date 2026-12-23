@@ -169,7 +169,10 @@
     "0b6385d33575": 1798019149420,
     "5a5dadb93a1a": 1798019149420,
     "74977b7a528d": 1798020953238,
-    "5508b6ff0a48": 1798020953238
+    "5508b6ff0a48": 1798020953238,
+    "164894418d41": 1798028153946,
+    "15041f906935": 1798028153946,
+    "add5e7e925a1": 1798028153946
   },
   "drafts": {
     "20261217-439d15": {
@@ -639,15 +642,39 @@
       "caption": "New US chip controls on China could have a big problem: enforcement 🔌\n\nExperts warn that existing loopholes and customs checks could make it very hard to stop chip sales to China. Chips power everything from phones to AI, so the outcome could affect companies and prices worldwide.\n\nDo you think tech gadgets will get more expensive because of chip rules? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#tech #business #chips #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-5508b6.jpg",
       "messageId": 69
+    },
+    "20261223-164894": {
+      "id": "20261223-164894",
+      "status": "pending",
+      "createdAt": 1798028156752,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "storyTitle": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "headline": "A new type of cancer drug is racing towards late-stage trials",
+      "caption": "A new class of cancer drug is moving closer to patients 💊\n\nJohnson & Johnson's experimental drug, ramantamig, is the first trispecific drug to enter late-stage development for multiple myeloma, a common blood cancer. Trispecific drugs are a new class of treatment that could reshape how this disease is handled.\n\nWould you want to hear more about new cancer treatments coming through? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#johnsonandjohnson #pharma #innovation #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-164894.jpg",
+      "messageId": 70
+    },
+    "20261223-add5e7": {
+      "id": "20261223-add5e7",
+      "status": "pending",
+      "createdAt": 1798028157329,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Pet owners given more information on vet costs as reforms kick in",
+      "headline": "Vet bills are about to get clearer for pet owners",
+      "caption": "Big UK vets must now show their prices up front 🐶\n\nNew reforms mean large vet practices in the UK have to publish price lists for common treatments. They must also give clearer breakdowns of pet care plans, so owners can compare costs more easily.\n\nHave you ever been surprised by a vet bill? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#petcare #consumernews #ukbusiness #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-add5e7.jpg",
+      "messageId": 71
     }
   },
   "draftLog": [
-    1797940890921,
-    1797940891289,
     1797948955376,
     1798019153851,
     1798019154331,
-    1798020956140
+    1798020956140,
+    1798028157264,
+    1798028157700
   ],
   "telegramOffset": 959632742
 }
