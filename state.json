@@ -1,6 +1,5 @@
 {
   "seen": {
-    "3bd858028223": 1797408945714,
     "e8d2d9c91bc7": 1797418872460,
     "9632286c019d": 1797418872460,
     "cbf2eaba968f": 1797418872460,
@@ -169,18 +168,6 @@
     "3973eeff51df": 1797948952780
   },
   "drafts": {
-    "20261216-3bd858": {
-      "id": "20261216-3bd858",
-      "status": "expired",
-      "createdAt": 1797408947543,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "UK inflation rate remains at 3.6%",
-      "headline": "UK inflation holds at 3.6% as oil prices bite",
-      "caption": "UK inflation is staying put at 3.6% 📈\n\nThe UK inflation rate has stayed at 3.6%. Conflict in the Middle East has pushed up oil prices this year, which has added to the cost of many everyday goods and services.\n\nHave you noticed your everyday bills or shopping costs going up this year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #inflation #costofliving #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-3bd858.jpg",
-      "messageId": 28
-    },
     "20261216-cbf2ea": {
       "id": "20261216-cbf2ea",
       "status": "expired",
