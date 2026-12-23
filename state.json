@@ -172,7 +172,14 @@
     "5508b6ff0a48": 1798020953238,
     "164894418d41": 1798028153946,
     "15041f906935": 1798028153946,
-    "add5e7e925a1": 1798028153946
+    "add5e7e925a1": 1798028153946,
+    "4d3b0d7ad4c0": 1798036262244,
+    "f855f21ff1ec": 1798036262244,
+    "858f24eb9bae": 1798036262244,
+    "b0346a7a72f0": 1798036262244,
+    "e0dd490a9cc3": 1798036262244,
+    "00ca08df7627": 1798036262244,
+    "cb8529f90c9a": 1798036262244
   },
   "drafts": {
     "20261217-439d15": {
@@ -666,15 +673,27 @@
       "caption": "Big UK vets must now show their prices up front 🐶\n\nNew reforms mean large vet practices in the UK have to publish price lists for common treatments. They must also give clearer breakdowns of pet care plans, so owners can compare costs more easily.\n\nHave you ever been surprised by a vet bill? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#petcare #consumernews #ukbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-add5e7.jpg",
       "messageId": 71
+    },
+    "20261223-4d3b0d": {
+      "id": "20261223-4d3b0d",
+      "status": "pending",
+      "createdAt": 1798036264328,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "storyTitle": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
+      "headline": "Budget chain pays out near £60m to one family",
+      "caption": "A bargain store paid nearly £60m to its founder's family 💷\n\nHome Bargains, the Liverpool-based budget retailer, has paid out a near £60m dividend. Most of the £58m went to founder Tom Morris, who controls more than 90% of the company. The business has done well while rival Poundland has struggled.\n\nDo you shop at Home Bargains or other budget stores? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #budgetshopping #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-4d3b0d.jpg",
+      "messageId": 72
     }
   },
   "draftLog": [
-    1797948955376,
     1798019153851,
     1798019154331,
     1798020956140,
     1798028157264,
-    1798028157700
+    1798028157700,
+    1798036264878
   ],
   "telegramOffset": 959632742
 }
