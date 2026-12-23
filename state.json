@@ -1,8 +1,5 @@
 {
   "seen": {
-    "ff8dffefef9b": 1797421539259,
-    "a3838441ba7b": 1797421539259,
-    "fe2470f1f3c3": 1797421539259,
     "f8e2a7f3d6ec": 1797491741187,
     "41651449ea86": 1797491741187,
     "3ea5e3469d9b": 1797491741187,
@@ -175,18 +172,6 @@
     "5508b6ff0a48": 1798020953238
   },
   "drafts": {
-    "20261216-ff8dff": {
-      "id": "20261216-ff8dff",
-      "status": "expired",
-      "createdAt": 1797421541002,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-      "storyTitle": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-      "headline": "Kourtney Kardashian's gummy brand sold for about $1bn",
-      "caption": "A Kardashian vitamin brand just sold for a reported $1bn 🍬\n\nLemme, the gummy supplement brand Kourtney Kardashian Barker co-founded in 2022, has been bought by German rival The Quality Group. The price was not disclosed, but US trade publication Women's Wear Daily values the deal at about $1bn.\n\nWould a celebrity-backed vitamin brand make you more likely to try it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #celebritybusiness #startups #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261216-ff8dff.jpg",
-      "messageId": 30
-    },
     "20261217-439d15": {
       "id": "20261217-439d15",
       "status": "expired",
