@@ -177,7 +177,9 @@
     "6442a71b5293": 1798019149420,
     "e31852d10bf7": 1798019149420,
     "0b6385d33575": 1798019149420,
-    "5a5dadb93a1a": 1798019149420
+    "5a5dadb93a1a": 1798019149420,
+    "74977b7a528d": 1798020953238,
+    "5508b6ff0a48": 1798020953238
   },
   "drafts": {
     "20261216-cbf2ea": {
@@ -659,15 +661,27 @@
       "caption": "Chile has filed criminal charges against two Anglo American executives over a mine spill ⛏️\n\nChile has charged two executives at Anglo American's local unit and summoned the company's chief executive after a copper mine spill threatened the capital's drinking water. The company blames unusually heavy snow in the Andes followed by a sudden thaw. The firm's response will be closely watched by investors and the mining industry.\n\nShould mining firms face criminal charges when things go wrong abroad? Tell us your view 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#mining #business #chile #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-0b6385.jpg",
       "messageId": 68
+    },
+    "20261223-5508b6": {
+      "id": "20261223-5508b6",
+      "status": "pending",
+      "createdAt": 1798020955314,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Why new US chip controls will be all but impossible to enforce",
+      "headline": "Why new US chip rules may be hard to enforce",
+      "caption": "New US chip controls on China could have a big problem: enforcement 🔌\n\nExperts warn that existing loopholes and customs checks could make it very hard to stop chip sales to China. Chips power everything from phones to AI, so the outcome could affect companies and prices worldwide.\n\nDo you think tech gadgets will get more expensive because of chip rules? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#tech #business #chips #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-5508b6.jpg",
+      "messageId": 69
     }
   },
   "draftLog": [
-    1797933680875,
     1797940890921,
     1797940891289,
     1797948955376,
     1798019153851,
-    1798019154331
+    1798019154331,
+    1798020956140
   ],
   "telegramOffset": 959632742
 }
