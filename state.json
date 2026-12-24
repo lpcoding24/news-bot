@@ -652,7 +652,7 @@
     },
     "20261223-164894": {
       "id": "20261223-164894",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798028156752,
       "source": "CNBC",
       "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
@@ -664,7 +664,7 @@
     },
     "20261223-add5e7": {
       "id": "20261223-add5e7",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798028157329,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
