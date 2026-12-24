@@ -144,7 +144,21 @@
     "b0346a7a72f0": 1798036262244,
     "e0dd490a9cc3": 1798036262244,
     "00ca08df7627": 1798036262244,
-    "cb8529f90c9a": 1798036262244
+    "cb8529f90c9a": 1798036262244,
+    "5b63c72a4d06": 1798106470321,
+    "28e63d10cffc": 1798106470321,
+    "4323ac039cb4": 1798106470321,
+    "5371601402ce": 1798106470321,
+    "b9f025166d5c": 1798106470321,
+    "f83892e8bd21": 1798106470321,
+    "6c557b9d716a": 1798106470321,
+    "205f7832037b": 1798106470321,
+    "67767ef200e5": 1798106470321,
+    "4d8aba9154c3": 1798106470321,
+    "cdd0c91531f2": 1798106470321,
+    "78de70c30b4f": 1798106470321,
+    "7cb98bbcb729": 1798106470321,
+    "626b3a9dde12": 1798106470321
   },
   "drafts": {
     "20261217-a7f362": {
@@ -602,15 +616,39 @@
       "caption": "A bargain store paid nearly £60m to its founder's family 💷\n\nHome Bargains, the Liverpool-based budget retailer, has paid out a near £60m dividend. Most of the £58m went to founder Tom Morris, who controls more than 90% of the company. The business has done well while rival Poundland has struggled.\n\nDo you shop at Home Bargains or other budget stores? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #budgetshopping #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-4d3b0d.jpg",
       "messageId": 72
+    },
+    "20261224-537160": {
+      "id": "20261224-537160",
+      "status": "pending",
+      "createdAt": 1798106473651,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "storyTitle": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "headline": "Oil giants on track for a $200bn profit year",
+      "caption": "Big oil is set for a huge year as prices surge 🛢️\n\nEight listed oil companies, including Shell and ExxonMobil, are expected to report profits of around $218bn for 2026. That is more than double the $104bn they made in 2025, when oil prices fell sharply. The jump comes after oil and gas prices rose sharply, linked to the war involving Iran.\n\nDoes higher fuel pricing change how you think about your own energy bills? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#oilprices #energy #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-537160.jpg",
+      "messageId": 73
+    },
+    "20261224-626b3a": {
+      "id": "20261224-626b3a",
+      "status": "pending",
+      "createdAt": 1798106474252,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "headline": "South Korea's 'divorce of the century' ends with $700m deal",
+      "caption": "A nine-year divorce battle finally reaches a $700m settlement 💼\n\nA South Korean court has confirmed a $700m settlement, ending a long legal fight between the SK Group chairman and his ex-wife. The case was dubbed the 'divorce of the century' in South Korea. The ruling closes a battle that lasted nine years.\n\nWould you ever want a financial deal this public to be settled in court? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#skgroup #southkorea #settlements #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-626b3a.jpg",
+      "messageId": 74
     }
   },
   "draftLog": [
-    1798019153851,
-    1798019154331,
     1798020956140,
     1798028157264,
     1798028157700,
-    1798036264878
+    1798036264878,
+    1798106474203,
+    1798106474599
   ],
   "telegramOffset": 959632742
 }
