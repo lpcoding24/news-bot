@@ -157,7 +157,14 @@
     "3d18ecb4e81b": 1798115467751,
     "bc60a7464f67": 1798115467751,
     "b860e2d42f00": 1798115467751,
-    "e3b7f6ab2a3e": 1798115467751
+    "e3b7f6ab2a3e": 1798115467751,
+    "f72a8236485d": 1798122676828,
+    "ea15278299d8": 1798122676828,
+    "83184e8ddcb2": 1798122676828,
+    "d7fd03b18ee5": 1798122676828,
+    "fa4845bbad8e": 1798122676828,
+    "d19130667d36": 1798122676828,
+    "921729e9e2fa": 1798122676828
   },
   "drafts": {
     "20261218-ff5711": {
@@ -651,15 +658,27 @@
       "caption": "Goldman Sachs is set to become an investor in the agency behind Messi's drinks ads 🤝\n\nVCCP, the advertising agency that created marketing campaigns for Lionel Messi's drinks brand, is set to be sold to a new investment vehicle backed by Goldman Sachs. The deal shows how big investors are keen to back creative businesses that work with famous names.\n\nWould a famous face make you more likely to try a drinks brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #marketing #investing #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-e3b7f6.jpg",
       "messageId": 77
+    },
+    "20261224-ea1527": {
+      "id": "20261224-ea1527",
+      "status": "pending",
+      "createdAt": 1798122679073,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
+      "storyTitle": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
+      "headline": "Imperial Brands agrees to fifth takeover bid after four rejections",
+      "caption": "A British tobacco giant has finally said yes to a takeover bid 🚬\n\nImperial Brands has said it is minded to recommend a fifth joint takeover offer from Altria and Japan Tobacco, after rejecting four earlier bids from the same pair. A takeover means a company is bought by another, often at a premium to its share price. The deal would hand control of the Golden Virginia maker to overseas owners.\n\nDo you think big British brands should stay in UK hands? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#takeovers #britishbusiness #stockmarket #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-ea1527.jpg",
+      "messageId": 78
     }
   },
   "draftLog": [
-    1798036264878,
     1798106474203,
     1798106474599,
     1798108265757,
     1798115471891,
-    1798115472450
+    1798115472450,
+    1798122679898
   ],
   "telegramOffset": 959632742
 }
