@@ -601,7 +601,7 @@
     },
     "20261224-537160": {
       "id": "20261224-537160",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798106473651,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
@@ -613,7 +613,7 @@
     },
     "20261224-626b3a": {
       "id": "20261224-626b3a",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798106474252,
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
