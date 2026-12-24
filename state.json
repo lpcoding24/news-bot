@@ -1,10 +1,5 @@
 {
   "seen": {
-    "08dca6f78e1d": 1797505277481,
-    "78f6d97dac8c": 1797505277481,
-    "a7f362a13c37": 1797505277481,
-    "e36e1dc61921": 1797505277481,
-    "f877cc29f260": 1797505277481,
     "acdb091064ed": 1797507946847,
     "dc4d4192a8d0": 1797507946847,
     "3934f83fcce7": 1797507946847,
@@ -164,18 +159,6 @@
     "c36cd6002c5c": 1798108262356
   },
   "drafts": {
-    "20261217-a7f362": {
-      "id": "20261217-a7f362",
-      "status": "expired",
-      "createdAt": 1797505279392,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-      "storyTitle": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
-      "headline": "Imperial Brands turns down £28.8bn takeover bid",
-      "caption": "A £28.8bn bid, and the target says it's not enough 🚬\n\nImperial Brands, the company behind Davidoff cigarettes and Blu vapes, has rejected a cash takeover offer from US rival Altria and Japan Tobacco. It says the bid significantly undervalues the business, and has turned down two earlier offers too. It has also said it is willing to hear any improved proposal.\n\nWould a big takeover like this change how you see a brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #takeovers #moneynews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261217-a7f362.jpg",
-      "messageId": 35
-    },
     "20261217-acdb09": {
       "id": "20261217-acdb09",
       "status": "expired",
