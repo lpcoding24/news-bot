@@ -158,7 +158,10 @@
     "cdd0c91531f2": 1798106470321,
     "78de70c30b4f": 1798106470321,
     "7cb98bbcb729": 1798106470321,
-    "626b3a9dde12": 1798106470321
+    "626b3a9dde12": 1798106470321,
+    "b269b8eb2ef1": 1798108262356,
+    "7e1fff70d576": 1798108262356,
+    "c36cd6002c5c": 1798108262356
   },
   "drafts": {
     "20261217-a7f362": {
@@ -640,15 +643,27 @@
       "caption": "A nine-year divorce battle finally reaches a $700m settlement 💼\n\nA South Korean court has confirmed a $700m settlement, ending a long legal fight between the SK Group chairman and his ex-wife. The case was dubbed the 'divorce of the century' in South Korea. The ruling closes a battle that lasted nine years.\n\nWould you ever want a financial deal this public to be settled in court? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#skgroup #southkorea #settlements #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-626b3a.jpg",
       "messageId": 74
+    },
+    "20261224-7e1fff": {
+      "id": "20261224-7e1fff",
+      "status": "pending",
+      "createdAt": 1798108264467,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+      "storyTitle": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+      "headline": "The UK department store that is thriving while others close",
+      "caption": "While department stores close across the UK, one is bucking the trend 🏬\n\nJarrolds in Norwich is still run by its founding family and works with local businesses to showcase their products and services. Its restaurants, coffee shops and local food and drink gifts are drawing busy crowds, even as similar stores elsewhere in the country shut their doors.\n\nDo you still shop in department stores, or has online taken over for you? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #smallbusiness #highstreet #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-7e1fff.jpg",
+      "messageId": 75
     }
   },
   "draftLog": [
-    1798020956140,
     1798028157264,
     1798028157700,
     1798036264878,
     1798106474203,
-    1798106474599
+    1798106474599,
+    1798108265757
   ],
   "telegramOffset": 959632742
 }
