@@ -136,7 +136,8 @@
     "32170e86948b": 1798193765248,
     "7daaf9d37756": 1798193765248,
     "f3f703be8340": 1798193765248,
-    "a6231a97974c": 1798193765248
+    "a6231a97974c": 1798193765248,
+    "e5f599b959a1": 1798206351964
   },
   "drafts": {
     "20261219-a5b05d": {
@@ -594,12 +595,25 @@
       "caption": "The US is set to tighten rules on AI chip exports to China 🖥️\n\nDonald Trump said he will approve a crackdown on Chinese access to sensitive American chip technology and sign into law new limits on exporting AI chips and chipmaking equipment. Congress had unanimously approved the restrictions, which followed a scandal involving Nvidia's chief executive.\n\nDo you think AI chips will be the next big battleground for tech companies? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ai #nvidia #technews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261225-a6231a.jpg",
       "messageId": 80
+    },
+    "20261225-e5f599": {
+      "id": "20261225-e5f599",
+      "status": "pending",
+      "createdAt": 1798206354028,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "storyTitle": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+      "headline": "UK house prices split in two as mortgages bite",
+      "caption": "Britain's property market is splitting in two 🏠\n\nForecasts suggest the north of England and Scotland will keep seeing prices rise into 2027, while parts of southern England, including London, face talk of a quiet crash. Inflation and a Bank of England base rate rise to 4% have pushed mortgage costs up and slowed sales.\n\nAre you seeing this split where you live, or is your area different? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukproperty #housingmarket #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261225-e5f599.jpg",
+      "messageId": 81
     }
   },
   "draftLog": [
     1798122679898,
     1798193772169,
-    1798193778786
+    1798193778786,
+    1798206354644
   ],
   "telegramOffset": 959632742
 }
