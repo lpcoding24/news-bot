@@ -1,9 +1,5 @@
 {
   "seen": {
-    "9503aa1d986e": 1797595276847,
-    "1213be816dc1": 1797595276847,
-    "332df14a9e1a": 1797595276847,
-    "4e3913db34ff": 1797595276847,
     "d7c763341820": 1797665462649,
     "f775ee012b32": 1797665462649,
     "a0625ec4e49a": 1797665462649,
@@ -143,18 +139,6 @@
     "a6231a97974c": 1798193765248
   },
   "drafts": {
-    "20261218-1213be": {
-      "id": "20261218-1213be",
-      "status": "expired",
-      "createdAt": 1797595279001,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
-      "storyTitle": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
-      "headline": "Banks want Apple Pay's grip on UK wallets challenged",
-      "caption": "Who should control how Brits pay with their phones? 📱\n\nA group led by the UK's biggest banks is asking the competition regulator to step up efforts against Apple's dominance of digital wallets. The push is about making sure more providers can compete for British shoppers using their phones to pay.\n\nDo you use Apple Pay or another phone wallet to pay? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#applepay #fintech #ukbusiness #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1213be.jpg",
-      "messageId": 42
-    },
     "20261219-a5b05d": {
       "id": "20261219-a5b05d",
       "status": "expired",
