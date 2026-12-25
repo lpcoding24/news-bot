@@ -575,7 +575,7 @@
     },
     "20261225-d42a1d": {
       "id": "20261225-d42a1d",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798193768222,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
@@ -587,7 +587,7 @@
     },
     "20261225-a6231a": {
       "id": "20261225-a6231a",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798193772216,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
