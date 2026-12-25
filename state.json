@@ -1,6 +1,5 @@
 {
   "seen": {
-    "1f264d526059": 1797582672153,
     "774d274ed451": 1797592560667,
     "910c3f7d11ae": 1797592560667,
     "8a467c091df7": 1797592560667,
@@ -143,18 +142,6 @@
     "921729e9e2fa": 1798122676828
   },
   "drafts": {
-    "20261218-1f264d": {
-      "id": "20261218-1f264d",
-      "status": "expired",
-      "createdAt": 1797582674104,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Grand Theft Auto VI release boosts UK retail sales",
-      "headline": "A video game helped lift UK shop sales",
-      "caption": "One video game release and Black Friday deals helped lift UK retail sales 🎮\n\nUK retail sales volumes rose 0.3% in November compared with October. The boost came from the release of Grand Theft Auto VI and Black Friday discounts, which encouraged people to spend more in shops.\n\nAre you planning to buy Grand Theft Auto VI when it comes out? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ukeconomy #retailnews #blackfriday #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261218-1f264d.jpg",
-      "messageId": 40
-    },
     "20261218-910c3f": {
       "id": "20261218-910c3f",
       "status": "expired",
