@@ -131,7 +131,9 @@
     "835f4cf0d5d9": 1798234222045,
     "6489b7e643eb": 1798268471495,
     "6e113b940a4e": 1798269345224,
-    "543db0b3224c": 1798269345224
+    "543db0b3224c": 1798269345224,
+    "052a2f33638f": 1798275678645,
+    "09874ea839f6": 1798275678645
   },
   "drafts": {
     "20261219-558a86": {
@@ -577,13 +579,39 @@
       "caption": "Experts warn of a big rise in cyber attacks on individuals 🔐\n\nA tech expert says a sharp increase in cyber attacks aimed at individuals is on the way. It comes as a wave of data breaches and hacks is sweeping the UK. Staying alert to suspicious messages and calls could help you stay one step ahead.\n\nHave you received a scam message recently? Tell us what it looked like 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#cybersecurity #scams #uknews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-6489b7.jpg",
       "messageId": 82
+    },
+    "20261226-09874e": {
+      "id": "20261226-09874e",
+      "status": "pending",
+      "createdAt": 1798275681733,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+      "storyTitle": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+      "headline": "Boxing Day shoppers are spending less on the high street",
+      "caption": "Fewer people are heading to the shops for Boxing Day sales this year 🛍️\n\nShoppers are still expected to spend £3.7bn in the post-Christmas sales, but that is 2% down on last year. Cost of living pressures and a longer festive break are cutting into one of the biggest shopping days of the year, while more people are buying online instead.\n\nDid you go out for Boxing Day sales this year, or stay on the sofa? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#boxingday #ukeconomy #retailnews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-09874e.jpg",
+      "messageId": 83
+    },
+    "20261226-052a2f": {
+      "id": "20261226-052a2f",
+      "status": "pending",
+      "createdAt": 1798275682535,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "storyTitle": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "headline": "Five threats that could hit the global economy in 2027",
+      "caption": "The global economy surprised many in 2026. Can it keep it up? 🌍\n\nThe economy weathered a turbulent 2026 better than feared, helped by the boom in AI investment. The Guardian looks at the key questions that will decide whether that strength carries on into the new year, including the risk of an AI crash and the impact of El Niño.\n\nDo you think the AI boom will keep the economy strong next year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#globaleconomy #ai #moneynews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-052a2f.jpg",
+      "messageId": 84
     }
   },
   "draftLog": [
     1798193772169,
     1798193778786,
     1798206354644,
-    1798268474228
+    1798268474228,
+    1798275682486,
+    1798275683061
   ],
   "telegramOffset": 959632742
 }
