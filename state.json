@@ -138,7 +138,8 @@
     "f3f703be8340": 1798193765248,
     "a6231a97974c": 1798193765248,
     "e5f599b959a1": 1798206351964,
-    "835f4cf0d5d9": 1798234222045
+    "835f4cf0d5d9": 1798234222045,
+    "6489b7e643eb": 1798268471495
   },
   "drafts": {
     "20261219-a5b05d": {
@@ -608,12 +609,25 @@
       "caption": "Britain's property market is splitting in two 🏠\n\nForecasts suggest the north of England and Scotland will keep seeing prices rise into 2027, while parts of southern England, including London, face talk of a quiet crash. Inflation and a Bank of England base rate rise to 4% have pushed mortgage costs up and slowed sales.\n\nAre you seeing this split where you live, or is your area different? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukproperty #housingmarket #moneyfacts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261225-e5f599.jpg",
       "messageId": 81
+    },
+    "20261226-6489b7": {
+      "id": "20261226-6489b7",
+      "status": "pending",
+      "createdAt": 1798268473534,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377",
+      "storyTitle": "'Huge uptick' in scams to come as cyber attacks could get worse, experts say",
+      "headline": "Scams and cyber attacks on everyday people set to rise",
+      "caption": "Experts warn of a big rise in cyber attacks on individuals 🔐\n\nA tech expert says a sharp increase in cyber attacks aimed at individuals is on the way. It comes as a wave of data breaches and hacks is sweeping the UK. Staying alert to suspicious messages and calls could help you stay one step ahead.\n\nHave you received a scam message recently? Tell us what it looked like 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#cybersecurity #scams #uknews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-6489b7.jpg",
+      "messageId": 82
     }
   },
   "draftLog": [
     1798193772169,
     1798193778786,
-    1798206354644
+    1798206354644,
+    1798268474228
   ],
   "telegramOffset": 959632742
 }
