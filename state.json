@@ -1,6 +1,5 @@
 {
   "seen": {
-    "901671b88bb1": 1797669061099,
     "558a867e1203": 1797672656897,
     "49f979ea2f36": 1797679862354,
     "c52e07bc5f5c": 1797682549077,
@@ -135,18 +134,6 @@
     "543db0b3224c": 1798269345224
   },
   "drafts": {
-    "20261219-901671": {
-      "id": "20261219-901671",
-      "status": "expired",
-      "createdAt": 1797669062976,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/food/2026/dec/19/fried-chicken-farming-conditions-fastfood",
-      "storyTitle": "Fowl play: the grim reality behind fried chicken’s pop culture boom",
-      "headline": "Fried chicken's pop culture boom has a darker side",
-      "caption": "Fried chicken is everywhere right now, but what's behind the hype? 🍗\n\nFried chicken has become a pop culture favourite in the UK, with viral online shows and rappers championing it. Behind the fun, though, the story points to cramped sheds and an industry that offers little transparency about how the birds are raised.\n\nHas this changed how often you order fried chicken? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#friedchicken #foodindustry #consumernews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-901671.jpg",
-      "messageId": 45
-    },
     "20261219-558a86": {
       "id": "20261219-558a86",
       "status": "expired",
