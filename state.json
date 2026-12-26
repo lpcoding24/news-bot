@@ -1,6 +1,5 @@
 {
   "seen": {
-    "558a867e1203": 1797672656897,
     "49f979ea2f36": 1797679862354,
     "c52e07bc5f5c": 1797682549077,
     "2c0deb85597d": 1797682549077,
@@ -136,18 +135,6 @@
     "09874ea839f6": 1798275678645
   },
   "drafts": {
-    "20261219-558a86": {
-      "id": "20261219-558a86",
-      "status": "expired",
-      "createdAt": 1797672658588,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
-      "storyTitle": "Channel 4 in talks to offload stable of start-up stakes",
-      "headline": "Channel 4 in talks to sell dozens of start-up stakes",
-      "caption": "TV broadcaster Channel 4 is in talks to sell a big bundle of start-up stakes 📈\n\nChannel 4, the state-owned broadcaster, is reportedly in talks to sell a portfolio of dozens of stakes in leading start-up companies. The move is part of a wider shake-up aimed at raising cash.\n\nWould you trust a TV broadcaster to pick good start-up investments? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #startups #investing #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261219-558a86.jpg",
-      "messageId": 46
-    },
     "20261219-49f979": {
       "id": "20261219-49f979",
       "status": "expired",
