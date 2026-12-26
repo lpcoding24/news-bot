@@ -132,7 +132,16 @@
     "bf08db98ae50": 1798281077614,
     "6c7c9d769820": 1798281077614,
     "530df3dfa38a": 1798281077614,
-    "6795f32abb82": 1798281077614
+    "6795f32abb82": 1798281077614,
+    "ef4fd2ff37ed": 1798293674833,
+    "fa43945cfa22": 1798293674833,
+    "496dd7e42247": 1798293674833,
+    "fe6c1946694a": 1798293674833,
+    "dbf991f6e4b9": 1798293674833,
+    "b25644cea310": 1798293674833,
+    "39c34cfe90e8": 1798293674833,
+    "a98f0b290c93": 1798293674833,
+    "29bd2cfa96e6": 1798293674833
   },
   "drafts": {
     "20261220-13954d": {
@@ -590,15 +599,27 @@
       "caption": "China's birthrate has hit a record low, and Beijing is betting on childcare 👶\n\nChina's birthrate has halved to a record low, raising fears of a demographic crisis. The government hopes better childcare, such as the nursery run by a Shenzhen maternity hospital, will persuade more couples to have children. Such centres are still fairly rare.\n\nWhat would make you more likely to start a family, cheaper childcare or more time off? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#china #economy #childcare #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-6389b7.jpg",
       "messageId": 86
+    },
+    "20261226-fa4394": {
+      "id": "20261226-fa4394",
+      "status": "pending",
+      "createdAt": 1798293676794,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+      "storyTitle": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+      "headline": "Ford to end 100 years of car making in Cologne",
+      "caption": "A 100-year run of car making in Germany is coming to an end 🚗\n\nFord is set to stop all vehicle production at its Cologne-Niehl plant in June 2028, with 2,300 jobs lost and costs of €2bn (£1.7bn). The move reflects a tough time for the German car industry as it faces fierce competition from China.\n\nWould you still buy a car from a brand that has pulled out of making cars in Europe? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ford #carindustry #jobs #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-fa4394.jpg",
+      "messageId": 87
     }
   },
   "draftLog": [
-    1798206354644,
     1798268474228,
     1798275682486,
     1798275683061,
     1798281081587,
-    1798281082324
+    1798281082324,
+    1798293677403
   ],
   "telegramOffset": 959632742
 }
