@@ -132,7 +132,12 @@
     "6e113b940a4e": 1798269345224,
     "543db0b3224c": 1798269345224,
     "052a2f33638f": 1798275678645,
-    "09874ea839f6": 1798275678645
+    "09874ea839f6": 1798275678645,
+    "6389b7c951fa": 1798281077614,
+    "bf08db98ae50": 1798281077614,
+    "6c7c9d769820": 1798281077614,
+    "530df3dfa38a": 1798281077614,
+    "6795f32abb82": 1798281077614
   },
   "drafts": {
     "20261219-49f979": {
@@ -590,15 +595,39 @@
       "caption": "The global economy surprised many in 2026. Can it keep it up? 🌍\n\nThe economy weathered a turbulent 2026 better than feared, helped by the boom in AI investment. The Guardian looks at the key questions that will decide whether that strength carries on into the new year, including the risk of an AI crash and the impact of El Niño.\n\nDo you think the AI boom will keep the economy strong next year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#globaleconomy #ai #moneynews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-052a2f.jpg",
       "messageId": 84
+    },
+    "20261226-6c7c9d": {
+      "id": "20261226-6c7c9d",
+      "status": "pending",
+      "createdAt": 1798281080774,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "storyTitle": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "headline": "Unregulated gambling firms banned from Premier League sponsorship",
+      "caption": "No more betting logos from unlicensed firms on Premier League clubs 🏟️\n\nThe UK government is closing a loophole that let companies with no UK licence sponsor top-flight clubs. From August 2027, these firms will be blocked from shirt deals, stadium branding, pitch-side adverts and naming rights for stadiums or training grounds.\n\nDo you think football shirts should be free of betting logos? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#premierleague #gambling #football #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-6c7c9d.jpg",
+      "messageId": 85
+    },
+    "20261226-6389b7": {
+      "id": "20261226-6389b7",
+      "status": "pending",
+      "createdAt": 1798281081664,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "storyTitle": "China hopes boosting childcare will address looming demographic crisis",
+      "headline": "China's birthrate has halved to a record low",
+      "caption": "China's birthrate has hit a record low, and Beijing is betting on childcare 👶\n\nChina's birthrate has halved to a record low, raising fears of a demographic crisis. The government hopes better childcare, such as the nursery run by a Shenzhen maternity hospital, will persuade more couples to have children. Such centres are still fairly rare.\n\nWhat would make you more likely to start a family, cheaper childcare or more time off? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#china #economy #childcare #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-6389b7.jpg",
+      "messageId": 86
     }
   },
   "draftLog": [
-    1798193772169,
-    1798193778786,
     1798206354644,
     1798268474228,
     1798275682486,
-    1798275683061
+    1798275683061,
+    1798281081587,
+    1798281082324
   ],
   "telegramOffset": 959632742
 }
