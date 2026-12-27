@@ -1,7 +1,5 @@
 {
   "seen": {
-    "93612c214075": 1797767148407,
-    "a12a9a4c7d2b": 1797767148407,
     "a05a1ef88b34": 1797773465259,
     "117c3f94599d": 1797773465259,
     "3dc30d7d96c3": 1797773465259,
@@ -139,21 +137,10 @@
     "a1eeda6c5ad4": 1798356657677,
     "0be1a47d04f4": 1798356657677,
     "d97cc7d1787e": 1798362948166,
-    "78ed97a0bcf2": 1798362948166
+    "78ed97a0bcf2": 1798362948166,
+    "41b1644e57cf": 1798372883298
   },
   "drafts": {
-    "20261220-a12a9a": {
-      "id": "20261220-a12a9a",
-      "status": "expired",
-      "createdAt": 1797767150476,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
-      "storyTitle": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-      "headline": "Coach travel is booming as trains shut down this Christmas",
-      "caption": "Trains are off this Christmas, so coaches are stepping into the spotlight 🎄\n\nEngineering work means trains will stop across Britain over the holidays. Coaches will be the only long-distance public transport on 25 and 26 December, and the only choice in some places for the whole festive period. New operators and routes are appearing as travellers are drawn by low prices, comfort and convenience.\n\nWould you take a coach instead of a train over Christmas? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#travel #business #coaches #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-a12a9a.jpg",
-      "messageId": 53
-    },
     "20261220-117c3f": {
       "id": "20261220-117c3f",
       "status": "expired",
@@ -597,13 +584,26 @@
       "caption": "Eurostar has had no rivals for decades. That's about to change 🚆\n\nEurostar has long run without competition on routes between London and Europe. Now Virgin is coming in, forcing the rail firm to share its London depot and plan new routes to compete. It's a shift that could change how travellers choose their trains.\n\nWould you switch to a different operator for a cheaper or better Eurostar-style trip? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#eurostar #rail #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-78ed97.jpg",
       "messageId": 90
+    },
+    "20261227-41b164": {
+      "id": "20261227-41b164",
+      "status": "pending",
+      "createdAt": 1798372885508,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+      "storyTitle": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+      "headline": "Rail passengers told to avoid Sunday travel in the north",
+      "caption": "Thinking of catching a train up north this Sunday? Think again 🚆\n\nNational Rail has advised people to avoid travelling on Sunday across northern England and on routes into Scotland. Strike action and a shortage of train crew are expected to cause significant disruption, with the east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh hit hardest.\n\nWould you change your travel plans if your train was cancelled? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#trains #ukrail #travel #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-41b164.jpg",
+      "messageId": 91
     }
   },
   "draftLog": [
     1798293677403,
     1798356660229,
     1798362952331,
-    1798362952715
+    1798362952715,
+    1798372886281
   ],
   "telegramOffset": 959632742
 }
