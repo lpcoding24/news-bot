@@ -69,6 +69,21 @@ If you skip this step, you'll need to repeat step 4 every ~50 days.
 
 ---
 
+## Daily Reels
+
+Every afternoon the bot also makes one animated Reel from `reels/queue.json` and sends it to your Telegram as a playable video.
+
+- **2pm:** the next Reel whose date has arrived is rendered (about 20 seconds on GitHub) and sent with **✅ Post at 8pm** / **⏭ Not today**.
+- **8pm:** if you tapped ✅, it posts as a Reel with its caption and the bot replies with the link. Without Instagram keys it sends you the video file and caption to post yourself.
+- **No tap:** nothing posts. The next afternoon you get a reminder instead of a new Reel, so nothing is skipped.
+- **⏭ Not today:** the same Reel comes back the next afternoon.
+
+To add Reels, ask Claude for the next fact-checked batch: each one is a spec file in `reels/specs/` plus an entry at the end of `reels/queue.json` (`notBefore` is the earliest date it can go out). To run it by hand: **Actions → Daily Reel → Run workflow** and pick `prepare` or `post`.
+
+Times are UTC, so in British Summer Time the Reel arrives at 3pm and posts at 9pm. Change the two `cron` lines in `.github/workflows/reels.yml` if you want other times.
+
+---
+
 ## Day to day
 
 - **Approve or skip from your phone.** Posts go out on the next run after you tap, usually within 15 minutes. GitHub's timer can run a few minutes late at busy times.

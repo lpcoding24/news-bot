@@ -34,6 +34,10 @@ async function handleApprovals(state, env) {
     // Only you can approve: ignore taps from any other chat.
     if (String(cq.message?.chat?.id) !== String(tgEnv.chatId)) continue;
     const [action, id] = cq.data.split(":");
+    if (action === "rpost" || action === "rlater") {
+      await handleReelTap(state, tgEnv, cq, action, id, env.manual);
+      continue;
+    }
     const draft = state.drafts[id];
     if (!draft || draft.status !== "pending") {
       await tg.answerCallback(tgEnv.token, cq.id, "This draft has already been handled or has expired.");
@@ -83,6 +87,26 @@ async function handleApprovals(state, env) {
         await tg.sendMessage(tgEnv.token, tgEnv.chatId, `⚠️ Couldn't post this one: ${err.message}\nTap Post again to retry.`, draft.messageId);
       }
     }
+  }
+}
+
+// Reel taps only change the Reel's status; the Reels workflow renders and posts at 8pm.
+async function handleReelTap(state, tgEnv, cq, action, id, manual) {
+  const reel = state.reels[id];
+  if (!reel || reel.status !== "pending") {
+    await tg.answerCallback(tgEnv.token, cq.id, "This Reel has already been handled.");
+    return;
+  }
+  if (action === "rpost") {
+    reel.status = "approved";
+    reel.approvedAt = Date.now();
+    await tg.answerCallback(tgEnv.token, cq.id, manual ? "Approved. I'll send you the file at 8pm." : "Approved. It posts at 8pm.");
+    await tg.clearButtons(tgEnv.token, tgEnv.chatId, reel.messageId);
+    await tg.sendMessage(tgEnv.token, tgEnv.chatId, manual ? "👍 You'll get the video file at 8pm." : "👍 Scheduled for 8pm tonight.", reel.messageId);
+  } else {
+    reel.status = "later";
+    await tg.answerCallback(tgEnv.token, cq.id, "OK, I'll send it again tomorrow.");
+    await tg.clearButtons(tgEnv.token, tgEnv.chatId, reel.messageId);
   }
 }
 

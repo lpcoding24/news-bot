@@ -13,6 +13,7 @@ export function loadState() {
   s.drafts ??= {}; // draftId -> draft record
   s.draftLog ??= []; // timestamps of drafts created (for the daily cap)
   s.telegramOffset ??= 0;
+  s.reels ??= {}; // reelId -> { status: pending | approved | posted | later, ... } (kept for good, so a Reel is never posted twice)
   // Forget old stories and finished drafts after a week.
   const weekAgo = Date.now() - 7 * DAY;
   for (const [k, t] of Object.entries(s.seen)) if (t < weekAgo) delete s.seen[k];

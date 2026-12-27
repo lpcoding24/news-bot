@@ -35,6 +35,39 @@ export async function sendDraft({ token, chatId }, draft, jpg, manual = false) {
   return msg.message_id;
 }
 
+// Sends a finished Reel as a playable video with Post / Not today buttons.
+export async function sendReel({ token, chatId }, reel, mp4, manual = false) {
+  const form = new FormData();
+  form.append("chat_id", chatId);
+  form.append("video", new Blob([mp4], { type: "video/mp4" }), `${reel.id}.mp4`);
+  form.append("supports_streaming", "true");
+  form.append("width", "1080");
+  form.append("height", "1920");
+  form.append("caption", `🎬 Today's Reel\n\n${reel.caption}`.slice(0, 1020));
+  form.append(
+    "reply_markup",
+    JSON.stringify({
+      inline_keyboard: [
+        [
+          { text: manual ? "✅ Send me the file at 8pm" : "✅ Post at 8pm", callback_data: `rpost:${reel.id}` },
+          { text: "⏭ Not today", callback_data: `rlater:${reel.id}` },
+        ],
+      ],
+    })
+  );
+  const msg = await api(token, "sendVideo", form);
+  return msg.message_id;
+}
+
+export async function sendVideoFile(token, chatId, bytes, filename, caption, replyTo) {
+  const form = new FormData();
+  form.append("chat_id", chatId);
+  form.append("document", new Blob([bytes], { type: "video/mp4" }), filename);
+  if (caption) form.append("caption", caption);
+  if (replyTo) form.append("reply_to_message_id", String(replyTo));
+  return api(token, "sendDocument", form);
+}
+
 export const getUpdates = (token, offset) =>
   api(token, "getUpdates", { offset, timeout: 0, allowed_updates: ["callback_query"] });
 
