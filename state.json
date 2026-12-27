@@ -1,8 +1,5 @@
 {
   "seen": {
-    "b8f373a278d4": 1797757270809,
-    "13954d7159e7": 1797757270809,
-    "cce8a56b30b0": 1797757270809,
     "dc934142b763": 1797758146076,
     "6b5de847032c": 1797759949416,
     "93612c214075": 1797767148407,
@@ -145,30 +142,6 @@
     "0be1a47d04f4": 1798356657677
   },
   "drafts": {
-    "20261220-13954d": {
-      "id": "20261220-13954d",
-      "status": "expired",
-      "createdAt": 1797757273821,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-      "storyTitle": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-      "headline": "Sellafield clean-up bill jumps £40bn in just one year",
-      "caption": "A nuclear clean-up bill that grew by £40bn in a single year 💷\n\nThe cost of decommissioning Sellafield, the nuclear waste site in Cumbria, has risen by £40bn in one year, according to financial accounts. The bill is now forecast at £190.7bn, and the work is expected to finish in 2145 rather than 2120.\n\nDo you think big public projects like this usually come in over budget? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#sellafield #publicmoney #ukeconomy #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-13954d.jpg",
-      "messageId": 49
-    },
-    "20261220-cce8a5": {
-      "id": "20261220-cce8a5",
-      "status": "expired",
-      "createdAt": 1797757274444,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "storyTitle": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "headline": "Christmas flights cancelled in a pilot pay dispute",
-      "caption": "Some Christmas flights are being cancelled over a pilot pay dispute ✈️\n\nQantas is cancelling some flights over the Christmas break because of a long-running dispute with some of its pilots. Only the QantasLink fleet of 18 Airbus A220 jets is affected, and those planes cover about 12% of the airline's domestic flights.\n\nIf your Christmas flight got cancelled, would you rebook with the same airline? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#qantas #airtravel #aviation #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-cce8a5.jpg",
-      "messageId": 50
-    },
     "20261220-dc9341": {
       "id": "20261220-dc9341",
       "status": "expired",
