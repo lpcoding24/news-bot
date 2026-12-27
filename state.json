@@ -136,7 +136,10 @@
     "78ed97a0bcf2": 1798362948166,
     "41b1644e57cf": 1798372883298,
     "c6c5400cf5e9": 1798373755256,
-    "8a637c500557": 1798373755256
+    "8a637c500557": 1798373755256,
+    "c5317c5d2486": 1798380084010,
+    "be1ae3ed7f75": 1798380084010,
+    "8abadba118ac": 1798380084010
   },
   "drafts": {
     "20261221-c5b9c6": {
@@ -594,15 +597,27 @@
       "caption": "Who will build Britain? The sector needs a huge wave of new workers 🏗️\n\nAbout a third of UK construction workers are over 50, and many are set to retire in the next decade. Data suggests nearly 1.1 million new workers will be needed by 2035. Young people learning on site from experienced workers may be key to filling the gap.\n\nWould you consider a career in the building trade? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#construction #ukjobs #workforce #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-8a637c.jpg",
       "messageId": 92
+    },
+    "20261227-be1ae3": {
+      "id": "20261227-be1ae3",
+      "status": "pending",
+      "createdAt": 1798380086298,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "storyTitle": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+      "headline": "Boxing Day shoppers stayed home in big numbers this year",
+      "caption": "Fewer shoppers hit the shops on Boxing Day this year 🛍️\n\nFootfall on Boxing Day was down 9.4% on last year, according to MRI Software. Tight household budgets and worsening weather kept many people away, and high streets saw a 13% drop. It is a useful sign of how cautious shoppers are feeling right now.\n\nDid you go shopping on Boxing Day this year, or stay in? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #consumerspending #ukeconomy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-be1ae3.jpg",
+      "messageId": 93
     }
   },
   "draftLog": [
-    1798293677403,
     1798356660229,
     1798362952331,
     1798362952715,
     1798372886281,
-    1798373757896
+    1798373757896,
+    1798380086928
   ],
   "telegramOffset": 959632742
 }
