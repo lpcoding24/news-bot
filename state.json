@@ -1,6 +1,5 @@
 {
   "seen": {
-    "dc934142b763": 1797758146076,
     "6b5de847032c": 1797759949416,
     "93612c214075": 1797767148407,
     "a12a9a4c7d2b": 1797767148407,
@@ -139,7 +138,9 @@
     "4683e6a1c208": 1798356657677,
     "5a22362cc547": 1798356657677,
     "a1eeda6c5ad4": 1798356657677,
-    "0be1a47d04f4": 1798356657677
+    "0be1a47d04f4": 1798356657677,
+    "d97cc7d1787e": 1798362948166,
+    "78ed97a0bcf2": 1798362948166
   },
   "drafts": {
     "20261220-dc9341": {
@@ -597,15 +598,39 @@
       "caption": "Going bust didn't stop her from helping others with money 💷\n\nJoy Edwards, from Huddersfield, went through bankruptcy and her own cash struggles. Now she wants to help others in the same position, which she describes as paying it forward. It's a reminder that money problems are more common than many people admit.\n\nHave you ever had to ask for help with money? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#personalstories #moneymatters #bankruptcy #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-4683e6.jpg",
       "messageId": 88
+    },
+    "20261227-d97cc7": {
+      "id": "20261227-d97cc7",
+      "status": "pending",
+      "createdAt": 1798362951536,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "storyTitle": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "headline": "Vinyl is on track to overtake CDs for the first time since the 1980s",
+      "caption": "Vinyl's comeback keeps going, and CDs could be next to fall behind 💿\n\nUK record sales are set for almost two decades of yearly growth, with volumes on track to hit about 8.3m this year. That could push vinyl past CDs as the biggest-selling physical music format for the first time since the 1980s. Final figures are due in the new year.\n\nDo you still buy physical music, or is streaming all you use? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#vinyl #music #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-d97cc7.jpg",
+      "messageId": 89
+    },
+    "20261227-78ed97": {
+      "id": "20261227-78ed97",
+      "status": "pending",
+      "createdAt": 1798362952388,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "storyTitle": "Fast track: Eurostar gears up for new future with rival Virgin",
+      "headline": "Eurostar faces its first real rival as Virgin moves in",
+      "caption": "Eurostar has had no rivals for decades. That's about to change 🚆\n\nEurostar has long run without competition on routes between London and Europe. Now Virgin is coming in, forcing the rail firm to share its London depot and plan new routes to compete. It's a shift that could change how travellers choose their trains.\n\nWould you switch to a different operator for a cheaper or better Eurostar-style trip? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#eurostar #rail #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-78ed97.jpg",
+      "messageId": 90
     }
   },
   "draftLog": [
-    1798275682486,
-    1798275683061,
     1798281081587,
     1798281082324,
     1798293677403,
-    1798356660229
+    1798356660229,
+    1798362952331,
+    1798362952715
   ],
   "telegramOffset": 959632742
 }
