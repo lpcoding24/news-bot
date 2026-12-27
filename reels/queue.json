@@ -1,0 +1,143 @@
+{
+  "_readme": "One Reel per item. The bot sends the next item whose date has arrived to Telegram each afternoon, and posts it at 8pm after you tap Post. Add new items at the end; spec is a file in reels/specs/.",
+  "items": [
+    {
+      "id": "lamborghini",
+      "notBefore": "2026-12-28",
+      "spec": "w24_lamborghini.py",
+      "caption": "Lamborghini made tractors first 🚜\n\nIn 1948, Ferruccio Lamborghini started building tractors from old military parts. After his Ferrari kept breaking down, he founded his own car company in 1963.\n\nTractor or supercar? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Automotive Hall of Fame\n\n#lamborghini #ferrari #cars #reels #success"
+    },
+    {
+      "id": "lego",
+      "notBefore": "2026-12-29",
+      "spec": "w25_lego.py",
+      "caption": "LEGO started with wooden ducks 🦆\n\nIn 1932, Danish carpenter Ole Kirk Kristiansen began making wooden toys. The name LEGO comes from \"leg godt\", Danish for \"play well\". The plastic bricks came later.\n\nBest LEGO set you ever had? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: The LEGO Group\n\n#lego #toys #beforetheywerefamous #reels #success"
+    },
+    {
+      "id": "cocacola",
+      "notBefore": "2026-12-30",
+      "spec": "w26_cocacola.py",
+      "caption": "Coca-Cola sold 9 drinks a day 🥤\n\nIn 1886, an Atlanta pharmacist sold the first glasses for 5 cents each. In its first year it averaged about nine drinks a day. Today the company serves about 2.2 billion drinks a day across all its brands.\n\nFull fat or Zero? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: The Coca-Cola Company\n\n#cocacola #businessfacts #startsmall #reels #success"
+    },
+    {
+      "id": "dyson",
+      "notBefore": "2026-12-31",
+      "spec": "w27_dyson.py",
+      "caption": "5,127 tries for one vacuum 🌀\n\nJames Dyson was fed up with vacuums losing suction. Over five years he built 5,127 prototypes before landing on the first bagless cyclone vacuum.\n\nNew year, new attempt. How many tries would you give it? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Dyson\n\n#dyson #neverquit #ukbusiness #reels #success"
+    },
+    {
+      "id": "youtube",
+      "notBefore": "2027-01-01",
+      "spec": "w28_youtube.py",
+      "caption": "YouTube started as a dating site 💘\n\nThe site went live on Valentine's Day 2005 with the slogan \"Tune in, Hook up\". The founders offered $20 for dating videos and got no takers, so they let people upload anything.\n\nWhat do you watch most on YouTube? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: VICE\n\n#youtube #startup #pivot #reels #success"
+    },
+    {
+      "id": "netflix",
+      "notBefore": "2027-01-02",
+      "spec": "w29_netflix.py",
+      "caption": "Netflix was for sale for $50m 📼\n\nIn 2000, Netflix was mailing DVDs and losing money, so its founders offered to sell it to Blockbuster for $50 million. Blockbuster said no. Today there's just one Blockbuster left, in Bend, Oregon.\n\nWould you have bought it? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: Fortune\n\n#netflix #blockbuster #businessfacts #reels #success"
+    },
+    {
+      "id": "rolex",
+      "notBefore": "2027-01-03",
+      "spec": "w30_rolex.py",
+      "caption": "Rolex was founded in London ⌚\n\nHans Wilsdorf and Alfred Davis started the company in London in 1905, and the Rolex name was registered in 1908. High post-war taxes pushed it to Geneva in 1919.\n\nWould you buy a Rolex? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Watches of Switzerland\n\n#rolex #watches #ukbusiness #reels #success"
+    },
+    {
+      "id": "greggs",
+      "notBefore": "2027-01-04",
+      "spec": "w31_greggs.py",
+      "caption": "Greggs started on a pushbike 🚲\n\nIn 1939, John Gregg delivered eggs and yeast door to door around Newcastle on his bike. His first shop opened on Gosforth High Street in 1951.\n\nBest thing at Greggs? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Greggs\n\n#greggs #ukbusiness #newcastle #reels #success"
+    },
+    {
+      "id": "nintendo",
+      "notBefore": "2027-01-07",
+      "spec": "w06_nintendo.py",
+      "caption": "Nintendo dates back to 1889 🎴\n\nIt started making playing cards in Kyoto. Before video games, it tried taxis, instant rice and, reportedly, even love hotels.\n\nFavourite Nintendo game? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Inc.\n\n#nintendo #gaming #businesshistory #reels #success"
+    },
+    {
+      "id": "mcdonalds",
+      "notBefore": "2027-01-08",
+      "spec": "w07_mcdonalds.py",
+      "caption": "McDonald's real money? Property. 🍔\n\nIt often owns or leases the land under its restaurants, and franchisees pay it rent plus a cut of sales. Burgers bring the customers. Property brings the profit.\n\nSend this to someone who thinks it's a burger company 👇\n\nFollow @successbehindit to learn how big companies really make money.\n\nSource: The Motley Fool\n\n#mcdonalds #realestate #businessmodel #reels #success"
+    },
+    {
+      "id": "apple",
+      "notBefore": "2027-01-09",
+      "spec": "w09_apple.py",
+      "caption": "Apple was funded by selling a van 🍏\n\nIn 1976, Jobs sold his VW van and Wozniak sold his HP calculator to fund their first computer. A local shop ordered 50, and Apple was born.\n\nWhat would you sell to start your business? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Computer History Museum\n\n#apple #stevejobs #startup #reels #success"
+    },
+    {
+      "id": "wayne",
+      "notBefore": "2027-01-10",
+      "spec": "w10_wayne.py",
+      "caption": "He sold 10% of Apple for $800 💸\n\nRonald Wayne co-founded Apple and owned 10%. He left after 12 days and sold his stake for $800.\n\nWould you have stayed? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: Fortune\n\n#apple #businessfacts #investing #reels #success"
+    },
+    {
+      "id": "kroc",
+      "notBefore": "2027-01-11",
+      "spec": "w11_kroc.py",
+      "caption": "Ray Kroc joined McDonald's at 52 🍟\n\nHe was a milkshake-mixer salesman when he opened his first McDonald's franchise. He went on to buy out the McDonald brothers.\n\nIs it ever too late to start? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: TIME\n\n#mcdonalds #raykroc #latebloomer #reels #success"
+    },
+    {
+      "id": "printer",
+      "notBefore": "2027-01-12",
+      "spec": "w13_printer.py",
+      "caption": "Printers are often sold at a loss 🖨️\n\nPrinter makers often sell the printer itself at cost or even at a loss. The real money comes from the ink cartridges you keep buying. It's called the razor and blades model.\n\nWhat's the most annoying refill you have to buy? 👇\n\nFollow @successbehindit to learn how big companies really make money.\n\nSource: NPR\n\n#businessmodel #printers #money #reels #success"
+    },
+    {
+      "id": "nike-boot",
+      "notBefore": "2027-01-13",
+      "spec": "w12_nike_boot.py",
+      "caption": "Nike started in a car boot 👟\n\nIn 1964, Phil Knight and his old coach Bill Bowerman put in $500 each to import Japanese running shoes. Knight sold them from his car at track meets. In 1972, they launched their own brand: Nike.\n\nWhat was your first pair of Nikes? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: Entrepreneur\n\n#nike #philknight #startup #reels #success"
+    },
+    {
+      "id": "whatsapp",
+      "notBefore": "2027-01-14",
+      "spec": "w14_whatsapp.py",
+      "caption": "55 employees. $19 billion. 💬\n\nIn 2014, Facebook bought WhatsApp for $19 billion in cash and stock. The company had just 55 employees.\n\nBest tech deal ever, or overpaid? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: CBS News\n\n#whatsapp #facebook #tech #reels #success"
+    },
+    {
+      "id": "ford",
+      "notBefore": "2027-01-15",
+      "spec": "w16_ford.py",
+      "caption": "Henry Ford failed twice first 🚗\n\nHis first car company was dissolved in 1901. His second was later renamed Cadillac. On his third try, aged 39, he founded Ford Motor Company in 1903.\n\nHow many tries would you give it? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: The Henry Ford\n\n#ford #henryford #neverquit #reels #success"
+    },
+    {
+      "id": "hotdog",
+      "notBefore": "2027-01-16",
+      "spec": "w18_hotdog.py",
+      "caption": "$1.50 since 1985 🌭\n\nCostco's hot dog and drink combo hasn't changed price in 40 years. Its CEO says it won't change as long as he's around.\n\nWould you pay more for it? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: Fortune\n\n#costco #hotdog #businessfacts #reels #success"
+    },
+    {
+      "id": "starbucks",
+      "notBefore": "2027-01-17",
+      "spec": "w17_starbucks.py",
+      "caption": "Starbucks didn't sell coffee drinks ☕\n\nFrom 1971, it sold coffee beans and brewing kit. After a trip to Milan in 1983, Howard Schultz pushed for espresso bars, and in 1987 he bought the company.\n\nWhat's your Starbucks order? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: HistoryLink\n\n#starbucks #coffee #businessstories #reels #success"
+    },
+    {
+      "id": "spotify",
+      "notBefore": "2027-01-18",
+      "spec": "w19_spotify.py",
+      "caption": "Spotify gives most of its money away 🎧\n\nRoughly two-thirds of its music revenue goes to rights holders like labels and publishers. And its free tier is a funnel: Spotify says most Premium subscribers started out free.\n\nFree or Premium? 👇\n\nFollow @successbehindit to learn how big companies really make money.\n\nSource: Spotify\n\n#spotify #music #businessmodel #reels #success"
+    },
+    {
+      "id": "disney",
+      "notBefore": "2027-01-19",
+      "spec": "w22_disney.py",
+      "caption": "Disney's first studio went bankrupt 🎬\n\nIn 1923, Walt Disney's Kansas City studio, Laugh-O-Gram, went under after a distributor failed to pay. He sold his camera, moved to Hollywood and started again with his brother Roy.\n\nFavourite Disney film? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: UMKC Special Collections\n\n#disney #waltdisney #neverquit #reels #success"
+    },
+    {
+      "id": "google",
+      "notBefore": "2027-01-20",
+      "spec": "w21_google.py",
+      "caption": "Google is a typo 🔎\n\nThe founders were going for \"googol\", the number 1 followed by 100 zeros, to show how much information they wanted to organise.\n\nGoogol or Google, which sounds better? 👇\n\nFollow @successbehindit for daily business facts.\n\nSource: Britannica\n\n#google #tech #businessfacts #reels #success"
+    },
+    {
+      "id": "slack",
+      "notBefore": "2027-01-21",
+      "spec": "w23_slack.py",
+      "caption": "Slack was a failed video game 🎮\n\nStewart Butterfield's team built an online game called Glitch. It shut down in 2012, but the chat tool they'd built to work together became Slack. Salesforce later bought it for $27.7 billion.\n\nSlack or Teams? 👇\n\nFollow @successbehindit for a new business story every day.\n\nSource: TechCrunch\n\n#slack #startup #pivot #reels #success"
+    }
+  ]
+}
