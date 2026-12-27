@@ -138,7 +138,9 @@
     "0be1a47d04f4": 1798356657677,
     "d97cc7d1787e": 1798362948166,
     "78ed97a0bcf2": 1798362948166,
-    "41b1644e57cf": 1798372883298
+    "41b1644e57cf": 1798372883298,
+    "c6c5400cf5e9": 1798373755256,
+    "8a637c500557": 1798373755256
   },
   "drafts": {
     "20261220-117c3f": {
@@ -596,6 +598,18 @@
       "caption": "Thinking of catching a train up north this Sunday? Think again 🚆\n\nNational Rail has advised people to avoid travelling on Sunday across northern England and on routes into Scotland. Strike action and a shortage of train crew are expected to cause significant disruption, with the east coast mainline between Doncaster, York, Darlington, Newcastle and Edinburgh hit hardest.\n\nWould you change your travel plans if your train was cancelled? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#trains #ukrail #travel #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-41b164.jpg",
       "messageId": 91
+    },
+    "20261227-8a637c": {
+      "id": "20261227-8a637c",
+      "status": "pending",
+      "createdAt": 1798373757280,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+      "storyTitle": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
+      "headline": "UK construction faces a workforce gap as veterans near retirement",
+      "caption": "Who will build Britain? The sector needs a huge wave of new workers 🏗️\n\nAbout a third of UK construction workers are over 50, and many are set to retire in the next decade. Data suggests nearly 1.1 million new workers will be needed by 2035. Young people learning on site from experienced workers may be key to filling the gap.\n\nWould you consider a career in the building trade? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#construction #ukjobs #workforce #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-8a637c.jpg",
+      "messageId": 92
     }
   },
   "draftLog": [
@@ -603,7 +617,8 @@
     1798356660229,
     1798362952331,
     1798362952715,
-    1798372886281
+    1798372886281,
+    1798373757896
   ],
   "telegramOffset": 959632742
 }
