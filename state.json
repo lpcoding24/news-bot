@@ -141,7 +141,11 @@
     "b25644cea310": 1798293674833,
     "39c34cfe90e8": 1798293674833,
     "a98f0b290c93": 1798293674833,
-    "29bd2cfa96e6": 1798293674833
+    "29bd2cfa96e6": 1798293674833,
+    "4683e6a1c208": 1798356657677,
+    "5a22362cc547": 1798356657677,
+    "a1eeda6c5ad4": 1798356657677,
+    "0be1a47d04f4": 1798356657677
   },
   "drafts": {
     "20261220-13954d": {
@@ -611,6 +615,18 @@
       "caption": "A 100-year run of car making in Germany is coming to an end 🚗\n\nFord is set to stop all vehicle production at its Cologne-Niehl plant in June 2028, with 2,300 jobs lost and costs of €2bn (£1.7bn). The move reflects a tough time for the German car industry as it faces fierce competition from China.\n\nWould you still buy a car from a brand that has pulled out of making cars in Europe? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ford #carindustry #jobs #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-fa4394.jpg",
       "messageId": 87
+    },
+    "20261227-4683e6": {
+      "id": "20261227-4683e6",
+      "status": "pending",
+      "createdAt": 1798356659571,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "The woman who went from bankruptcy to helping others with money woes",
+      "headline": "From bankruptcy to helping others with money woes",
+      "caption": "Going bust didn't stop her from helping others with money 💷\n\nJoy Edwards, from Huddersfield, went through bankruptcy and her own cash struggles. Now she wants to help others in the same position, which she describes as paying it forward. It's a reminder that money problems are more common than many people admit.\n\nHave you ever had to ask for help with money? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#personalstories #moneymatters #bankruptcy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-4683e6.jpg",
+      "messageId": 88
     }
   },
   "draftLog": [
@@ -618,7 +634,8 @@
     1798275683061,
     1798281081587,
     1798281082324,
-    1798293677403
+    1798293677403,
+    1798356660229
   ],
   "telegramOffset": 959632742
 }
