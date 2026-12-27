@@ -552,7 +552,7 @@
     },
     "20261227-d97cc7": {
       "id": "20261227-d97cc7",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798362951536,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
@@ -564,7 +564,7 @@
     },
     "20261227-78ed97": {
       "id": "20261227-78ed97",
-      "status": "pending",
+      "status": "expired",
       "createdAt": 1798362952388,
       "source": "The Guardian",
       "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
