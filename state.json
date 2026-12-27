@@ -1,6 +1,5 @@
 {
   "seen": {
-    "6b5de847032c": 1797759949416,
     "93612c214075": 1797767148407,
     "a12a9a4c7d2b": 1797767148407,
     "a05a1ef88b34": 1797773465259,
@@ -143,18 +142,6 @@
     "78ed97a0bcf2": 1798362948166
   },
   "drafts": {
-    "20261220-6b5de8": {
-      "id": "20261220-6b5de8",
-      "status": "expired",
-      "createdAt": 1797759951650,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Iran bans sale of GTA 6 over violence and nudity",
-      "headline": "Iran bans sales of GTA 6 over violence and nudity",
-      "caption": "Iran has banked GTA 6 from sale, citing violence and nudity 🎮\n\nIran's gaming regulator has barred the sale of Grand Theft Auto 6. It says the game contains violence, nudity and what it calls unconventional relationships, which it considers unsuitable for children. The decision shows how games can run into different rules depending on the country.\n\nWould a game being banked in one country put you off buying it? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#gta6 #gamingnews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261220-6b5de8.jpg",
-      "messageId": 52
-    },
     "20261220-a12a9a": {
       "id": "20261220-a12a9a",
       "status": "expired",
