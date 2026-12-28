@@ -132,7 +132,9 @@
     "4b4c8db75143": 1798443062869,
     "cc4213fe75c6": 1798443062869,
     "c0ec55b083cf": 1798443062869,
-    "3a473c1b9869": 1798443062869
+    "3a473c1b9869": 1798443062869,
+    "6888ba84126b": 1798452962271,
+    "63cbbad5d670": 1798452962271
   },
   "drafts": {
     "20261221-d60740": {
@@ -578,13 +580,26 @@
       "caption": "A US bill on AI chip exports is moving ahead, without the president's signature\n\nDonald Trump has said he will not sign a bill that sets tight limits on AI chip exports, arguing it would harm US relations with China. He will still let it move forward without his signature, so it can continue through the process.\n\nDo you think AI chips should be easier or harder to sell abroad? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ai #tech #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-0f5731.jpg",
       "messageId": 94
+    },
+    "20261228-63cbba": {
+      "id": "20261228-63cbba",
+      "status": "pending",
+      "createdAt": 1798452964231,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+      "storyTitle": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+      "headline": "Pubs could soon pour more beers of their own choice",
+      "caption": "Tied pubs could soon get to choose more of their own beer 🍺\n\nScotland's new 'guest beer' rule could change what's on tap. Tied pubs have often been limited to whatever their pub owner wants them to sell. The plan is now backed by the chancellor, and it could spread to pubs in England and Wales too.\n\nDo you pick your pub by its beer list? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#pubs #beer #smallbusiness #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-63cbba.jpg",
+      "messageId": 95
     }
   },
   "draftLog": [
     1798372886281,
     1798373757896,
     1798380086928,
-    1798443065431
+    1798443065431,
+    1798452965071
   ],
   "telegramOffset": 959632742
 }
