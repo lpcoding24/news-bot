@@ -139,7 +139,13 @@
     "8a637c500557": 1798373755256,
     "c5317c5d2486": 1798380084010,
     "be1ae3ed7f75": 1798380084010,
-    "8abadba118ac": 1798380084010
+    "8abadba118ac": 1798380084010,
+    "0f57310f75cb": 1798443062869,
+    "bf35bced9295": 1798443062869,
+    "4b4c8db75143": 1798443062869,
+    "cc4213fe75c6": 1798443062869,
+    "c0ec55b083cf": 1798443062869,
+    "3a473c1b9869": 1798443062869
   },
   "drafts": {
     "20261221-c5b9c6": {
@@ -609,15 +615,27 @@
       "caption": "Fewer shoppers hit the shops on Boxing Day this year 🛍️\n\nFootfall on Boxing Day was down 9.4% on last year, according to MRI Software. Tight household budgets and worsening weather kept many people away, and high streets saw a 13% drop. It is a useful sign of how cautious shoppers are feeling right now.\n\nDid you go shopping on Boxing Day this year, or stay in? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #consumerspending #ukeconomy #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261227-be1ae3.jpg",
       "messageId": 93
+    },
+    "20261228-0f5731": {
+      "id": "20261228-0f5731",
+      "status": "pending",
+      "createdAt": 1798443064879,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "headline": "Trump lets AI chip export limits bill move forward unsigned",
+      "caption": "A US bill on AI chip exports is moving ahead, without the president's signature\n\nDonald Trump has said he will not sign a bill that sets tight limits on AI chip exports, arguing it would harm US relations with China. He will still let it move forward without his signature, so it can continue through the process.\n\nDo you think AI chips should be easier or harder to sell abroad? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#ai #tech #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-0f5731.jpg",
+      "messageId": 94
     }
   },
   "draftLog": [
-    1798356660229,
     1798362952331,
     1798362952715,
     1798372886281,
     1798373757896,
-    1798380086928
+    1798380086928,
+    1798443065431
   ],
   "telegramOffset": 959632742
 }
