@@ -1,7 +1,5 @@
 {
   "seen": {
-    "226f52cfe644": 1797853560042,
-    "c31c86532338": 1797853560042,
     "6c6f93832c24": 1797862548453,
     "e9be1f872018": 1797931868501,
     "93666ea0104f": 1797931868501,
@@ -137,18 +135,6 @@
     "eb8adc93e3c0": 1798453868492
   },
   "drafts": {
-    "20261221-c31c86": {
-      "id": "20261221-c31c86",
-      "status": "expired",
-      "createdAt": 1797853561988,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "South East Water shareholders exploring possible sale",
-      "headline": "Owners of South East Water explore a possible sale",
-      "caption": "The owners of South East Water are looking at selling up 💧\n\nSouth East Water says its shareholders are exploring their options, but it stresses that talks are at an early stage. No deal has been agreed, so nothing is certain yet. Any sale would be worth watching, since it could change who controls a major water company.\n\nWould you want your water company to be owned by the public or by private investors? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #moneynews #uknews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-c31c86.jpg",
-      "messageId": 59
-    },
     "20261221-6c6f93": {
       "id": "20261221-6c6f93",
       "status": "expired",
