@@ -132,7 +132,9 @@
     "6888ba84126b": 1798452962271,
     "63cbbad5d670": 1798452962271,
     "fa5be08e58d7": 1798453868492,
-    "eb8adc93e3c0": 1798453868492
+    "eb8adc93e3c0": 1798453868492,
+    "43032bdcb96c": 1798460151630,
+    "fa502ca499fe": 1798460151630
   },
   "drafts": {
     "20261221-6c6f93": {
@@ -578,15 +580,27 @@
       "caption": "Anime is no longer a niche hobby for British teens 📺\n\nExperts say anime and manga have gone from a niche subculture to mainstream entertainment. Streaming service Crunchyroll says 41% of UK teenagers are fans, ahead of millennials. Video platforms are seeing more young fans too.\n\nAre you a fan of anime or manga, or has it passed you by? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#anime #manga #entertainment #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-fa5be0.jpg",
       "messageId": 96
+    },
+    "20261228-43032b": {
+      "id": "20261228-43032b",
+      "status": "pending",
+      "createdAt": 1798460153919,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056",
+      "storyTitle": "Thousands of high street jobs at risk as Poundstretcher nears collapse",
+      "headline": "Thousands of high street jobs at risk as chain nears collapse",
+      "caption": "Thousands of high street jobs are on the line as a well-known discount chain nears collapse 🏬\n\nPoundstretcher, one of Britain's biggest discount chains, is reportedly bracing for collapse, and thousands of jobs are at risk. It's a reminder of how tough the high street has become for shops that rely on everyday shoppers. Watch this space for what happens next.\n\nDo you still shop at discount chains like this, or have your habits changed? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #highstreet #retail #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-43032b.jpg",
+      "messageId": 97
     }
   },
   "draftLog": [
-    1798372886281,
     1798373757896,
     1798380086928,
     1798443065431,
     1798452965071,
-    1798453871220
+    1798453871220,
+    1798460154670
   ],
   "telegramOffset": 959632742
 }
