@@ -134,7 +134,9 @@
     "c0ec55b083cf": 1798443062869,
     "3a473c1b9869": 1798443062869,
     "6888ba84126b": 1798452962271,
-    "63cbbad5d670": 1798452962271
+    "63cbbad5d670": 1798452962271,
+    "fa5be08e58d7": 1798453868492,
+    "eb8adc93e3c0": 1798453868492
   },
   "drafts": {
     "20261221-d60740": {
@@ -592,6 +594,18 @@
       "caption": "Tied pubs could soon get to choose more of their own beer 🍺\n\nScotland's new 'guest beer' rule could change what's on tap. Tied pubs have often been limited to whatever their pub owner wants them to sell. The plan is now backed by the chancellor, and it could spread to pubs in England and Wales too.\n\nDo you pick your pub by its beer list? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#pubs #beer #smallbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-63cbba.jpg",
       "messageId": 95
+    },
+    "20261228-fa5be0": {
+      "id": "20261228-fa5be0",
+      "status": "pending",
+      "createdAt": 1798453870499,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+      "storyTitle": "Popularity of Japanese anime and manga surges among British teenagers",
+      "headline": "41% of UK teens are now anime fans",
+      "caption": "Anime is no longer a niche hobby for British teens 📺\n\nExperts say anime and manga have gone from a niche subculture to mainstream entertainment. Streaming service Crunchyroll says 41% of UK teenagers are fans, ahead of millennials. Video platforms are seeing more young fans too.\n\nAre you a fan of anime or manga, or has it passed you by? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#anime #manga #entertainment #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-fa5be0.jpg",
+      "messageId": 96
     }
   },
   "draftLog": [
@@ -599,7 +613,8 @@
     1798373757896,
     1798380086928,
     1798443065431,
-    1798452965071
+    1798452965071,
+    1798453871220
   ],
   "telegramOffset": 959632742
 }
