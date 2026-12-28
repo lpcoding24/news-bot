@@ -1,6 +1,5 @@
 {
   "seen": {
-    "6c6f93832c24": 1797862548453,
     "e9be1f872018": 1797931868501,
     "93666ea0104f": 1797931868501,
     "8fd32df75cb3": 1797931868501,
@@ -137,21 +136,10 @@
     "fa502ca499fe": 1798460151630,
     "98597b4ba4c4": 1798463752086,
     "c0cfd1b4173c": 1798463752086,
-    "0ff12610642e": 1798463752086
+    "0ff12610642e": 1798463752086,
+    "06299d0f7d17": 1798467351978
   },
   "drafts": {
-    "20261221-6c6f93": {
-      "id": "20261221-6c6f93",
-      "status": "expired",
-      "createdAt": 1797862550342,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
-      "storyTitle": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-      "headline": "Britons may be drinking less this Christmas than ever",
-      "caption": "Could this be the least boozy Christmas on record? 🍾\n\nMarks & Spencer says alcohol-free sales rose 31%, and the Guardian reports 2026 is tipped to be the least boozy festive season yet. More Britons are choosing not to drink over the Christmas period, and shops are noticing.\n\nAre you cutting back on booze this Christmas, or sticking to the classics? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#christmas #retailnews #alcoholfree #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-6c6f93.jpg",
-      "messageId": 60
-    },
     "20261222-f16c74": {
       "id": "20261222-f16c74",
       "status": "expired",
@@ -607,15 +595,27 @@
       "caption": "A £2.5bn pledge for UK steel, and the industry says little of it has been spent 🏭\n\nThe British steel industry is calling on the government to get moving on £2.5bn of investment promised when Labour came to power. The money was meant to help the sector cut carbon emissions and compete globally, but it is thought little has been spent so far. Firms say they are struggling with high energy costs and trade disputes.\n\nShould the UK be investing more in its own steel industry? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukeconomy #steelindustry #energycosts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-0ff126.jpg",
       "messageId": 98
+    },
+    "20261228-06299d": {
+      "id": "20261228-06299d",
+      "status": "pending",
+      "createdAt": 1798467354080,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "storyTitle": "London has had biggest exodus of residents among big global capitals, says OECD",
+      "headline": "London has lost more residents than any other big capital",
+      "caption": "Londoners are leaving in record numbers, and housing costs are the big reason 🏙️\n\nAccording to the OECD, London has seen the biggest net loss of residents of any capital city in the industrialised world since 2006. Around 1.8 million people moved from London to other parts of the UK between 2006 and 2025, even though the city has higher average incomes, because housing costs were too high for many.\n\nWould you move out of a big city for cheaper housing? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#london #housing #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-06299d.jpg",
+      "messageId": 99
     }
   },
   "draftLog": [
-    1798380086928,
     1798443065431,
     1798452965071,
     1798453871220,
     1798460154670,
-    1798463755128
+    1798463755128,
+    1798467354807
   ],
   "telegramOffset": 959632742
 }
