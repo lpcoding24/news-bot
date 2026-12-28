@@ -1,7 +1,5 @@
 {
   "seen": {
-    "d607407b8c13": 1797849963616,
-    "19cda3284b1d": 1797849963616,
     "226f52cfe644": 1797853560042,
     "c31c86532338": 1797853560042,
     "6c6f93832c24": 1797862548453,
@@ -139,18 +137,6 @@
     "eb8adc93e3c0": 1798453868492
   },
   "drafts": {
-    "20261221-d60740": {
-      "id": "20261221-d60740",
-      "status": "expired",
-      "createdAt": 1797849965782,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/waterstones-owner-elliott-weighs-15bn-bid-for-cinema-chain-vue-13626438",
-      "storyTitle": "Waterstones-owner Elliott weighs £1.5bn bid for cinema chain Vue",
-      "headline": "Waterstones owner eyes £1.5bn bid for Vue cinemas",
-      "caption": "An investor behind Waterstones is weighing a £1.5bn bid for Vue 🎬\n\nElliott, the investor behind Waterstones, is reportedly considering a £1.5bn offer for Vue, Europe's biggest cinema operator. The move comes during a busy stretch for major film releases. Nothing is agreed yet, so it is one to watch.\n\nDo you still go to the cinema, or do you prefer watching films at home? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #cinema #dealmaking #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261221-d60740.jpg",
-      "messageId": 58
-    },
     "20261221-c31c86": {
       "id": "20261221-c31c86",
       "status": "expired",
