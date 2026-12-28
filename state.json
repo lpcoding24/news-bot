@@ -134,7 +134,10 @@
     "fa5be08e58d7": 1798453868492,
     "eb8adc93e3c0": 1798453868492,
     "43032bdcb96c": 1798460151630,
-    "fa502ca499fe": 1798460151630
+    "fa502ca499fe": 1798460151630,
+    "98597b4ba4c4": 1798463752086,
+    "c0cfd1b4173c": 1798463752086,
+    "0ff12610642e": 1798463752086
   },
   "drafts": {
     "20261221-6c6f93": {
@@ -592,6 +595,18 @@
       "caption": "Thousands of high street jobs are on the line as a well-known discount chain nears collapse 🏬\n\nPoundstretcher, one of Britain's biggest discount chains, is reportedly bracing for collapse, and thousands of jobs are at risk. It's a reminder of how tough the high street has become for shops that rely on everyday shoppers. Watch this space for what happens next.\n\nDo you still shop at discount chains like this, or have your habits changed? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #highstreet #retail #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-43032b.jpg",
       "messageId": 97
+    },
+    "20261228-0ff126": {
+      "id": "20261228-0ff126",
+      "status": "pending",
+      "createdAt": 1798463754466,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "storyTitle": "Steel industry calls on UK government for £2.5bn promised investment",
+      "headline": "£2.5bn promised for UK steel still largely unspent",
+      "caption": "A £2.5bn pledge for UK steel, and the industry says little of it has been spent 🏭\n\nThe British steel industry is calling on the government to get moving on £2.5bn of investment promised when Labour came to power. The money was meant to help the sector cut carbon emissions and compete globally, but it is thought little has been spent so far. Firms say they are struggling with high energy costs and trade disputes.\n\nShould the UK be investing more in its own steel industry? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukeconomy #steelindustry #energycosts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-0ff126.jpg",
+      "messageId": 98
     }
   },
   "draftLog": [
@@ -599,7 +614,8 @@
     1798443065431,
     1798452965071,
     1798453871220,
-    1798460154670
+    1798460154670,
+    1798463755128
   ],
   "telegramOffset": 959632742
 }
