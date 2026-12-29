@@ -123,7 +123,9 @@
     "61ac8c44a5a4": 1798529477436,
     "2a2d54f3c2e5": 1798529477436,
     "00657e23a5cd": 1798529477436,
-    "c8c40c234765": 1798529477436
+    "c8c40c234765": 1798529477436,
+    "24ef65fa53ee": 1798540268400,
+    "1695f8a54cab": 1798540268400
   },
   "drafts": {
     "20261222-013288": {
@@ -569,15 +571,27 @@
       "caption": "Your telly might have a 2038 expiry date 📺\n\nMillions of UK televisions could stop working in 2038 because of two Y2K-style bugs built into them. The risk affects sets that use digital terrestrial TV, such as Freeview, rather than streaming over broadband.\n\nWould you be worried about your TV suddenly stopping? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#technology #uknews #technews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-00657e.jpg",
       "messageId": 100
+    },
+    "20261229-24ef65": {
+      "id": "20261229-24ef65",
+      "status": "pending",
+      "createdAt": 1798540270538,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "storyTitle": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "headline": "AI is cutting graduate job adverts by almost 80%",
+      "caption": "Graduate jobs are disappearing fast, and AI is being blamed 🤖\n\nThe boss of Reed, Britain's biggest recruitment firm, says AI is \"devouring\" UK jobs and warned of a \"massive adjustment\" ahead. The company says graduate jobs advertised on its website fell from 180,000 to 40,000 over the past four years, a near 80% drop.\n\nHave you noticed fewer entry-level jobs being advertised in your field? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ai #careeradvice #ukjobs #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-24ef65.jpg",
+      "messageId": 101
     }
   },
   "draftLog": [
-    1798452965071,
     1798453871220,
     1798460154670,
     1798463755128,
     1798467354807,
-    1798529480138
+    1798529480138,
+    1798540271411
   ],
   "telegramOffset": 959632742
 }
