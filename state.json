@@ -1,6 +1,5 @@
 {
   "seen": {
-    "9a31daa188e8": 1797933678101,
     "d160e99b128a": 1797940887025,
     "3c97123c3a55": 1797940887025,
     "0132885c0a4e": 1797940887025,
@@ -127,18 +126,6 @@
     "c8c40c234765": 1798529477436
   },
   "drafts": {
-    "20261222-9a31da": {
-      "id": "20261222-9a31da",
-      "status": "expired",
-      "createdAt": 1797933680276,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "headline": "SpaceX gives shares to kids worth billions",
-      "caption": "Elon Musk's SpaceX is handing shares to children, and the total is huge 🚀\n\nSpaceX has given millions of its shares to kids through special accounts for under-18s. With the gift from CEO Elon Musk and his rocket company, around $13 billion has now been put into these accounts.\n\nWould you want shares in a company like SpaceX for your kids? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#spacex #elonmusk #investing #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-9a31da.jpg",
-      "messageId": 63
-    },
     "20261222-013288": {
       "id": "20261222-013288",
       "status": "expired",
