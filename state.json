@@ -132,7 +132,9 @@
     "ef89f8b605bf": 1798548347676,
     "c57244ab944d": 1798548347676,
     "467805c2ae77": 1798548347676,
-    "a3e0146be236": 1798548347676
+    "a3e0146be236": 1798548347676,
+    "ec0d56395b5e": 1798551067415,
+    "3ea21567f75e": 1798551067415
   },
   "drafts": {
     "20261222-ad9e2d": {
@@ -590,15 +592,27 @@
       "caption": "Poundstretcher is on the brink, and about 3,000 jobs are at risk 🏬\n\nThe budget retailer has told the courts it intends to appoint administrators after failing to find a buyer. Its owner, US private equity firm Fortress, is now under pressure as staff and shoppers wait to see what happens next.\n\nDo you shop at budget chains like this, or have you stopped since prices rose? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #ukbusiness #highstreet #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-49bcca.jpg",
       "messageId": 103
+    },
+    "20261229-3ea215": {
+      "id": "20261229-3ea215",
+      "status": "pending",
+      "createdAt": 1798551069572,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+      "storyTitle": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+      "headline": "Steel's 'saviour' empire is unravelling",
+      "caption": "Once hailed as steel's saviour, a global metals empire is running into trouble 🏭\n\nSanjeev Gupta bought steelworks around the world and was once seen as a rescuer of the industry. Now his group is struggling to keep control as lawsuits and debts build up. It is a reminder that even big industrial empires can unravel quickly.\n\nWould you trust a big company's promises more or less after seeing a story like this? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #steel #companies #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-3ea215.jpg",
+      "messageId": 104
     }
   },
   "draftLog": [
-    1798463755128,
     1798467354807,
     1798529480138,
     1798540271411,
     1798541170013,
-    1798548350351
+    1798548350351,
+    1798551070218
   ],
   "telegramOffset": 959632742
 }
