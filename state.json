@@ -1,26 +1,5 @@
 {
   "seen": {
-    "e9be1f872018": 1797931868501,
-    "93666ea0104f": 1797931868501,
-    "8fd32df75cb3": 1797931868501,
-    "f8583bed32a6": 1797931868501,
-    "ae934ddb9087": 1797931868501,
-    "b1382dab85bf": 1797931868501,
-    "3e68d41d5300": 1797931868501,
-    "de1112c6575d": 1797931868501,
-    "804e4a6d2649": 1797931868501,
-    "9d2511f64a2a": 1797931868501,
-    "ed7f6af3d40b": 1797931868501,
-    "15020bee3be1": 1797931868501,
-    "f16c748b05a3": 1797931868501,
-    "f75d721b8f21": 1797931868501,
-    "63b6755d220e": 1797931868501,
-    "cfd4435eead9": 1797931868501,
-    "2755cdf956c3": 1797931868501,
-    "68477a569b66": 1797931868501,
-    "75843422d30c": 1797931868501,
-    "0212fc8afda1": 1797931868501,
-    "2f68478a3eb2": 1797931868501,
     "9a31daa188e8": 1797933678101,
     "d160e99b128a": 1797940887025,
     "3c97123c3a55": 1797940887025,
@@ -148,30 +127,6 @@
     "c8c40c234765": 1798529477436
   },
   "drafts": {
-    "20261222-f16c74": {
-      "id": "20261222-f16c74",
-      "status": "expired",
-      "createdAt": 1797931871893,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
-      "storyTitle": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
-      "headline": "Big UK firms are leaving the stock market at record pace",
-      "caption": "Takeovers of UK-listed firms are surging, and analysts are worried 📉\n\nDealogic counted 19 takeovers of London-listed companies worth at least $1bn this year, up 58% on last year. City analysts warn the UK could lose a meaningful stock market if this exodus of its biggest companies continues into 2027.\n\nWould you feel differently about a brand you love if it stopped being listed on the UK stock market? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#stockmarket #takeovers #ukeconomy #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-f16c74.jpg",
-      "messageId": 61
-    },
-    "20261222-2f6847": {
-      "id": "20261222-2f6847",
-      "status": "expired",
-      "createdAt": 1797931872674,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-      "storyTitle": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-      "headline": "Musk and SpaceX give shares worth billions to US children",
-      "caption": "SpaceX shares are heading into children's accounts in the US 🚀\n\nElon Musk and SpaceX have donated shares worth billions of dollars to Trump accounts for US children, Donald Trump announced. Each account holder got two SpaceX shares on Monday, and Musk has pledged to personally match each one.\n\nWould you want your child to own shares in a company like SpaceX from an early age? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#spacex #elonmusk #investing #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-2f6847.jpg",
-      "messageId": 62
-    },
     "20261222-9a31da": {
       "id": "20261222-9a31da",
       "status": "expired",
