@@ -137,7 +137,15 @@
     "98597b4ba4c4": 1798463752086,
     "c0cfd1b4173c": 1798463752086,
     "0ff12610642e": 1798463752086,
-    "06299d0f7d17": 1798467351978
+    "06299d0f7d17": 1798467351978,
+    "fb5b43eeec55": 1798529477436,
+    "b26431adeccb": 1798529477436,
+    "55797beeb190": 1798529477436,
+    "bae43cbc4ba5": 1798529477436,
+    "61ac8c44a5a4": 1798529477436,
+    "2a2d54f3c2e5": 1798529477436,
+    "00657e23a5cd": 1798529477436,
+    "c8c40c234765": 1798529477436
   },
   "drafts": {
     "20261222-f16c74": {
@@ -607,15 +615,27 @@
       "caption": "Londoners are leaving in record numbers, and housing costs are the big reason 🏙️\n\nAccording to the OECD, London has seen the biggest net loss of residents of any capital city in the industrialised world since 2006. Around 1.8 million people moved from London to other parts of the UK between 2006 and 2025, even though the city has higher average incomes, because housing costs were too high for many.\n\nWould you move out of a big city for cheaper housing? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#london #housing #moneyfacts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261228-06299d.jpg",
       "messageId": 99
+    },
+    "20261229-00657e": {
+      "id": "20261229-00657e",
+      "status": "pending",
+      "createdAt": 1798529479318,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "storyTitle": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "headline": "Millions of UK TVs could go dark in 2038",
+      "caption": "Your telly might have a 2038 expiry date 📺\n\nMillions of UK televisions could stop working in 2038 because of two Y2K-style bugs built into them. The risk affects sets that use digital terrestrial TV, such as Freeview, rather than streaming over broadband.\n\nWould you be worried about your TV suddenly stopping? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#technology #uknews #technews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-00657e.jpg",
+      "messageId": 100
     }
   },
   "draftLog": [
-    1798443065431,
     1798452965071,
     1798453871220,
     1798460154670,
     1798463755128,
-    1798467354807
+    1798467354807,
+    1798529480138
   ],
   "telegramOffset": 959632742
 }
