@@ -1,10 +1,5 @@
 {
   "seen": {
-    "ad9e2d65b028": 1797948952780,
-    "fe1a49390fe4": 1797948952780,
-    "6eeca42a92ec": 1797948952780,
-    "fe5c7dad17d5": 1797948952780,
-    "3973eeff51df": 1797948952780,
     "4a4e821119b4": 1798019149420,
     "a5993eeda726": 1798019149420,
     "1a99272cb7e4": 1798019149420,
@@ -134,21 +129,11 @@
     "467805c2ae77": 1798548347676,
     "a3e0146be236": 1798548347676,
     "ec0d56395b5e": 1798551067415,
-    "3ea21567f75e": 1798551067415
+    "3ea21567f75e": 1798551067415,
+    "8ee65f68d0c1": 1798553766925,
+    "c20203384b27": 1798553766925
   },
   "drafts": {
-    "20261222-ad9e2d": {
-      "id": "20261222-ad9e2d",
-      "status": "expired",
-      "createdAt": 1797948954841,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-      "storyTitle": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-      "headline": "Waterstones owner eyes £1.5bn bid for Vue cinemas",
-      "caption": "Could the Waterstones owner be about to buy Vue cinemas? 🎬\n\nUS investor Elliott Advisors, the firm behind Waterstones, is reportedly weighing a £1.5bn bid for cinema chain Vue. It has reportedly lined up financial advisers to look at a possible sale or stock market flotation. Nothing has been agreed yet.\n\nWould you still go to the cinema more often if Vue changed hands? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #cinema #deals #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261222-ad9e2d.jpg",
-      "messageId": 66
-    },
     "20261223-6442a7": {
       "id": "20261223-6442a7",
       "status": "expired",
@@ -604,15 +589,27 @@
       "caption": "Once hailed as steel's saviour, a global metals empire is running into trouble 🏭\n\nSanjeev Gupta bought steelworks around the world and was once seen as a rescuer of the industry. Now his group is struggling to keep control as lawsuits and debts build up. It is a reminder that even big industrial empires can unravel quickly.\n\nWould you trust a big company's promises more or less after seeing a story like this? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #steel #companies #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-3ea215.jpg",
       "messageId": 104
+    },
+    "20261229-8ee65f": {
+      "id": "20261229-8ee65f",
+      "status": "pending",
+      "createdAt": 1798553768971,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "storyTitle": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "headline": "Starbucks plans new food menu tests for 2027",
+      "caption": "Starbucks is planning new food tests for 2027 🥐\n\nStarbucks plans to test new food items in 2027 as its turnaround gains pace. Ideas on the list include pizza-inspired bites, bakery items and updates to its breakfast sandwiches. It is a sign the coffee chain wants to grow beyond drinks.\n\nWould you try a pizza-inspired bite from your local coffee shop? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#starbucks #foodbusiness #retail #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-8ee65f.jpg",
+      "messageId": 105
     }
   },
   "draftLog": [
-    1798467354807,
     1798529480138,
     1798540271411,
     1798541170013,
     1798548350351,
-    1798551070218
+    1798551070218,
+    1798553769790
   ],
   "telegramOffset": 959632742
 }
