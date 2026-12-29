@@ -125,7 +125,9 @@
     "00657e23a5cd": 1798529477436,
     "c8c40c234765": 1798529477436,
     "24ef65fa53ee": 1798540268400,
-    "1695f8a54cab": 1798540268400
+    "1695f8a54cab": 1798540268400,
+    "9ca0e1cf1b44": 1798541166852,
+    "adb0618a0754": 1798541166852
   },
   "drafts": {
     "20261222-013288": {
@@ -583,15 +585,27 @@
       "caption": "Graduate jobs are disappearing fast, and AI is being blamed 🤖\n\nThe boss of Reed, Britain's biggest recruitment firm, says AI is \"devouring\" UK jobs and warned of a \"massive adjustment\" ahead. The company says graduate jobs advertised on its website fell from 180,000 to 40,000 over the past four years, a near 80% drop.\n\nHave you noticed fewer entry-level jobs being advertised in your field? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ai #careeradvice #ukjobs #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-24ef65.jpg",
       "messageId": 101
+    },
+    "20261229-9ca0e1": {
+      "id": "20261229-9ca0e1",
+      "status": "pending",
+      "createdAt": 1798541169126,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "storyTitle": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+      "headline": "Tourists travel for hours to a 'waterfall' that's just a puddle",
+      "caption": "Hours of travel for a waterfall that turned out to be a puddle 💧\n\nVisitors came to Manchester from as far away as the Netherlands, Spain, Pakistan and Cambodia after glowing online reviews called Levenshulme Waterfall a rival to Victoria Falls. When they arrived, many found only a puddle and a trickle, and some called it a scam. It seems the reviews were a prank.\n\nHave you ever travelled somewhere because of online reviews that didn't match reality? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#manchester #viralnews #marketing #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-9ca0e1.jpg",
+      "messageId": 102
     }
   },
   "draftLog": [
-    1798453871220,
     1798460154670,
     1798463755128,
     1798467354807,
     1798529480138,
-    1798540271411
+    1798540271411,
+    1798541170013
   ],
   "telegramOffset": 959632742
 }
