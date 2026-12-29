@@ -124,7 +124,15 @@
     "24ef65fa53ee": 1798540268400,
     "1695f8a54cab": 1798540268400,
     "9ca0e1cf1b44": 1798541166852,
-    "adb0618a0754": 1798541166852
+    "adb0618a0754": 1798541166852,
+    "f720a1657583": 1798548347676,
+    "7adc4d02864e": 1798548347676,
+    "a9cb3cfb0ac9": 1798548347676,
+    "49bcca1c5486": 1798548347676,
+    "ef89f8b605bf": 1798548347676,
+    "c57244ab944d": 1798548347676,
+    "467805c2ae77": 1798548347676,
+    "a3e0146be236": 1798548347676
   },
   "drafts": {
     "20261222-ad9e2d": {
@@ -570,6 +578,18 @@
       "caption": "Hours of travel for a waterfall that turned out to be a puddle 💧\n\nVisitors came to Manchester from as far away as the Netherlands, Spain, Pakistan and Cambodia after glowing online reviews called Levenshulme Waterfall a rival to Victoria Falls. When they arrived, many found only a puddle and a trickle, and some called it a scam. It seems the reviews were a prank.\n\nHave you ever travelled somewhere because of online reviews that didn't match reality? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#manchester #viralnews #marketing #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-9ca0e1.jpg",
       "messageId": 102
+    },
+    "20261229-49bcca": {
+      "id": "20261229-49bcca",
+      "status": "pending",
+      "createdAt": 1798548349690,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "storyTitle": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "headline": "3,000 UK jobs at risk as Poundstretcher heads for administration",
+      "caption": "Poundstretcher is on the brink, and about 3,000 jobs are at risk 🏬\n\nThe budget retailer has told the courts it intends to appoint administrators after failing to find a buyer. Its owner, US private equity firm Fortress, is now under pressure as staff and shoppers wait to see what happens next.\n\nDo you shop at budget chains like this, or have you stopped since prices rose? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#retail #ukbusiness #highstreet #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-49bcca.jpg",
+      "messageId": 103
     }
   },
   "draftLog": [
@@ -577,7 +597,8 @@
     1798467354807,
     1798529480138,
     1798540271411,
-    1798541170013
+    1798541170013,
+    1798548350351
   ],
   "telegramOffset": 959632742
 }
