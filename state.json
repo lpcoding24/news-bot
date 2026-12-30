@@ -133,7 +133,8 @@
     "bfbf3d32e1a4": 1798627565890,
     "edcbd8dd4225": 1798627565890,
     "58f4be264628": 1798627565890,
-    "9c6a4c7d9403": 1798627565890
+    "9c6a4c7d9403": 1798627565890,
+    "b625c9577ea4": 1798628478303
   },
   "drafts": {
     "20261223-164894": {
@@ -591,15 +592,27 @@
       "caption": "UK house prices keep slipping 🏠\n\nThe average UK home cost £270,693 in December, down 0.4% from the month before, according to Nationwide. It was the fourth monthly fall in a row, and house price growth in 2026 has flatlined, the weakest since January 2024. Buyers are struggling with higher borrowing costs and tighter household budgets.\n\nAre you thinking of buying a home this year, or holding off for now? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukhousingmarket #houseprices #moneynews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-58f4be.jpg",
       "messageId": 107
+    },
+    "20261230-b625c9": {
+      "id": "20261230-b625c9",
+      "status": "pending",
+      "createdAt": 1798628480529,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "storyTitle": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "headline": "Gambling boss's lifetime earnings pass £3bn",
+      "caption": "One founder's pay packet has pushed her lifetime earnings past £3bn 💷\n\nDenise Coates, the boss of online gambling firm Bet365, has taken home £276m in pay and dividends. The company, which she built from a portable building in Stoke-on-Trent, reported record revenue of just above £4bn for the year to the end of March 2026.\n\nWould you ever pick a brand's products or services based on how well the company is doing? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #billionaires #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-b625c9.jpg",
+      "messageId": 108
     }
   },
   "draftLog": [
-    1798541170013,
     1798548350351,
     1798551070218,
     1798553769790,
     1798616753319,
-    1798627571917
+    1798627571917,
+    1798628481259
   ],
   "telegramOffset": 959632742
 }
