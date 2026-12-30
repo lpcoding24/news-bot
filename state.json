@@ -131,7 +131,19 @@
     "ec0d56395b5e": 1798551067415,
     "3ea21567f75e": 1798551067415,
     "8ee65f68d0c1": 1798553766925,
-    "c20203384b27": 1798553766925
+    "c20203384b27": 1798553766925,
+    "619555368d49": 1798616750706,
+    "3cd018b6fdab": 1798616750706,
+    "cd4060b0b847": 1798616750706,
+    "780939bc43b5": 1798616750706,
+    "73af506b02cc": 1798616750706,
+    "386320aef888": 1798616750706,
+    "12f6aed910eb": 1798616750706,
+    "8045f52b18f4": 1798616750706,
+    "7d6677165c8a": 1798616750706,
+    "da1d5ea667e7": 1798616750706,
+    "4b2aa1a98421": 1798616750706,
+    "13e716ea8926": 1798616750706
   },
   "drafts": {
     "20261223-6442a7": {
@@ -601,15 +613,27 @@
       "caption": "Starbucks is planning new food tests for 2027 🥐\n\nStarbucks plans to test new food items in 2027 as its turnaround gains pace. Ideas on the list include pizza-inspired bites, bakery items and updates to its breakfast sandwiches. It is a sign the coffee chain wants to grow beyond drinks.\n\nWould you try a pizza-inspired bite from your local coffee shop? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#starbucks #foodbusiness #retail #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261229-8ee65f.jpg",
       "messageId": 105
+    },
+    "20261230-3cd018": {
+      "id": "20261230-3cd018",
+      "status": "pending",
+      "createdAt": 1798616752759,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+      "storyTitle": "Landline users to be moved on to emergency backups as BT switches off copper network",
+      "headline": "BT is switching off the old copper phone network",
+      "caption": "The old copper phone network is about to go dark 📞\n\nBT is preparing to turn off the copper-based landline network, which dates back almost 150 years. Thousands of households that have not switched to a digital service risk losing their phone connection when it ends on 31 January, so they are expected to be moved to emergency alternatives.\n\nHave you already switched your landline to a digital service? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bt #telecoms #ukbusiness #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-3cd018.jpg",
+      "messageId": 106
     }
   },
   "draftLog": [
-    1798529480138,
     1798540271411,
     1798541170013,
     1798548350351,
     1798551070218,
-    1798553769790
+    1798553769790,
+    1798616753319
   ],
   "telegramOffset": 959632742
 }
