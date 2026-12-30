@@ -1,8 +1,5 @@
 {
   "seen": {
-    "164894418d41": 1798028153946,
-    "15041f906935": 1798028153946,
-    "add5e7e925a1": 1798028153946,
     "4d3b0d7ad4c0": 1798036262244,
     "f855f21ff1ec": 1798036262244,
     "858f24eb9bae": 1798036262244,
@@ -137,30 +134,6 @@
     "b625c9577ea4": 1798628478303
   },
   "drafts": {
-    "20261223-164894": {
-      "id": "20261223-164894",
-      "status": "expired",
-      "createdAt": 1798028156752,
-      "source": "CNBC",
-      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "storyTitle": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-      "headline": "A new type of cancer drug is racing towards late-stage trials",
-      "caption": "A new class of cancer drug is moving closer to patients 💊\n\nJohnson & Johnson's experimental drug, ramantamig, is the first trispecific drug to enter late-stage development for multiple myeloma, a common blood cancer. Trispecific drugs are a new class of treatment that could reshape how this disease is handled.\n\nWould you want to hear more about new cancer treatments coming through? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#johnsonandjohnson #pharma #innovation #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-164894.jpg",
-      "messageId": 70
-    },
-    "20261223-add5e7": {
-      "id": "20261223-add5e7",
-      "status": "expired",
-      "createdAt": 1798028157329,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Pet owners given more information on vet costs as reforms kick in",
-      "headline": "Vet bills are about to get clearer for pet owners",
-      "caption": "Big UK vets must now show their prices up front 🐶\n\nNew reforms mean large vet practices in the UK have to publish price lists for common treatments. They must also give clearer breakdowns of pet care plans, so owners can compare costs more easily.\n\nHave you ever been surprised by a vet bill? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#petcare #consumernews #ukbusiness #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261223-add5e7.jpg",
-      "messageId": 71
-    },
     "20261223-4d3b0d": {
       "id": "20261223-4d3b0d",
       "status": "expired",
