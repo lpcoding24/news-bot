@@ -129,7 +129,11 @@
     "7d6677165c8a": 1798616750706,
     "da1d5ea667e7": 1798616750706,
     "4b2aa1a98421": 1798616750706,
-    "13e716ea8926": 1798616750706
+    "13e716ea8926": 1798616750706,
+    "bfbf3d32e1a4": 1798627565890,
+    "edcbd8dd4225": 1798627565890,
+    "58f4be264628": 1798627565890,
+    "9c6a4c7d9403": 1798627565890
   },
   "drafts": {
     "20261223-164894": {
@@ -575,15 +579,27 @@
       "caption": "The old copper phone network is about to go dark 📞\n\nBT is preparing to turn off the copper-based landline network, which dates back almost 150 years. Thousands of households that have not switched to a digital service risk losing their phone connection when it ends on 31 January, so they are expected to be moved to emergency alternatives.\n\nHave you already switched your landline to a digital service? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bt #telecoms #ukbusiness #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-3cd018.jpg",
       "messageId": 106
+    },
+    "20261230-58f4be": {
+      "id": "20261230-58f4be",
+      "status": "pending",
+      "createdAt": 1798627567936,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+      "storyTitle": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
+      "headline": "UK house prices fell for a fourth month in a row",
+      "caption": "UK house prices keep slipping 🏠\n\nThe average UK home cost £270,693 in December, down 0.4% from the month before, according to Nationwide. It was the fourth monthly fall in a row, and house price growth in 2026 has flatlined, the weakest since January 2024. Buyers are struggling with higher borrowing costs and tighter household budgets.\n\nAre you thinking of buying a home this year, or holding off for now? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukhousingmarket #houseprices #moneynews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-58f4be.jpg",
+      "messageId": 107
     }
   },
   "draftLog": [
-    1798540271411,
     1798541170013,
     1798548350351,
     1798551070218,
     1798553769790,
-    1798616753319
+    1798616753319,
+    1798627571917
   ],
   "telegramOffset": 959632742
 }
