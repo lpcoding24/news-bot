@@ -131,7 +131,9 @@
     "edcbd8dd4225": 1798627565890,
     "58f4be264628": 1798627565890,
     "9c6a4c7d9403": 1798627565890,
-    "b625c9577ea4": 1798628478303
+    "b625c9577ea4": 1798628478303,
+    "782e88b45adc": 1798635685854,
+    "b1f697dfa8ad": 1798635685854
   },
   "drafts": {
     "20261223-4d3b0d": {
@@ -577,15 +579,27 @@
       "caption": "One founder's pay packet has pushed her lifetime earnings past £3bn 💷\n\nDenise Coates, the boss of online gambling firm Bet365, has taken home £276m in pay and dividends. The company, which she built from a portable building in Stoke-on-Trent, reported record revenue of just above £4bn for the year to the end of March 2026.\n\nWould you ever pick a brand's products or services based on how well the company is doing? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#business #billionaires #moneyfacts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-b625c9.jpg",
       "messageId": 108
+    },
+    "20261230-b1f697": {
+      "id": "20261230-b1f697",
+      "status": "pending",
+      "createdAt": 1798635687756,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+      "storyTitle": "Forget the corporate ladder: gen Zers are building careers through content creation",
+      "headline": "Gen Z is skipping the corporate ladder with content",
+      "caption": "Forget the corporate ladder? Gen Z is building careers from their phones 📱\n\nWith entry-level jobs harder to find, some young people are using their online followings to win clients and skip the traditional route. One 21-year-old took a gap year, started freelancing as a digital marketer, and used her growing Instagram audience to launch her own startup.\n\nWould you rather build your career through a job or through your own online audience? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#careers #genz #contentcreators #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-b1f697.jpg",
+      "messageId": 109
     }
   },
   "draftLog": [
-    1798548350351,
     1798551070218,
     1798553769790,
     1798616753319,
     1798627571917,
-    1798628481259
+    1798628481259,
+    1798635688292
   ],
   "telegramOffset": 959632742
 }
