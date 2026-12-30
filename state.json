@@ -133,7 +133,12 @@
     "9c6a4c7d9403": 1798627565890,
     "b625c9577ea4": 1798628478303,
     "782e88b45adc": 1798635685854,
-    "b1f697dfa8ad": 1798635685854
+    "b1f697dfa8ad": 1798635685854,
+    "321eef6ce5c5": 1798638352404,
+    "522bb42574d3": 1798638352404,
+    "4183bcab76f7": 1798638352404,
+    "aa4cffa738ae": 1798638352404,
+    "d17a077e6951": 1798638352404
   },
   "drafts": {
     "20261223-4d3b0d": {
@@ -591,15 +596,27 @@
       "caption": "Forget the corporate ladder? Gen Z is building careers from their phones 📱\n\nWith entry-level jobs harder to find, some young people are using their online followings to win clients and skip the traditional route. One 21-year-old took a gap year, started freelancing as a digital marketer, and used her growing Instagram audience to launch her own startup.\n\nWould you rather build your career through a job or through your own online audience? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#careers #genz #contentcreators #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-b1f697.jpg",
       "messageId": 109
+    },
+    "20261230-321eef": {
+      "id": "20261230-321eef",
+      "status": "pending",
+      "createdAt": 1798638354533,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "headline": "Gucci owner's shares fall after boss's 'cows' comment",
+      "caption": "One unfortunate comment from a boss, and shares slip 🐄\n\nKering, the company behind Gucci, saw its shares fall after its boss said luxury firms milk big spenders 'like cows'. The company has since told media outlets the remarks do not reflect what was meant. It is a reminder that words matter, especially for brands that rely on their image.\n\nWould one comment from a boss change how you feel about a brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#gucci #kering #luxurybrands #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-321eef.jpg",
+      "messageId": 110
     }
   },
   "draftLog": [
-    1798551070218,
     1798553769790,
     1798616753319,
     1798627571917,
     1798628481259,
-    1798635688292
+    1798635688292,
+    1798638355337
   ],
   "telegramOffset": 959632742
 }
