@@ -131,7 +131,8 @@
     "522bb42574d3": 1798638352404,
     "4183bcab76f7": 1798638352404,
     "aa4cffa738ae": 1798638352404,
-    "d17a077e6951": 1798638352404
+    "d17a077e6951": 1798638352404,
+    "0b73d6d62c3b": 1798641953491
   },
   "drafts": {
     "20261224-537160": {
@@ -589,6 +590,18 @@
       "caption": "One unfortunate comment from a boss, and shares slip 🐄\n\nKering, the company behind Gucci, saw its shares fall after its boss said luxury firms milk big spenders 'like cows'. The company has since told media outlets the remarks do not reflect what was meant. It is a reminder that words matter, especially for brands that rely on their image.\n\nWould one comment from a boss change how you feel about a brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#gucci #kering #luxurybrands #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-321eef.jpg",
       "messageId": 110
+    },
+    "20261230-0b73d6": {
+      "id": "20261230-0b73d6",
+      "status": "pending",
+      "createdAt": 1798641955470,
+      "source": "CNBC",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "storyTitle": "Restaurant bankruptcies hit record high in 2026",
+      "headline": "Restaurant bankruptcies hit a record high in 2026",
+      "caption": "Restaurant bankruptcies have reached a record high in 2026 📉\n\nAt least 790 restaurant bankruptcy filings have been recorded this year, according to BankruptcyData, the most on record. It's a sign that many eateries are struggling to stay afloat in the current climate.\n\nWhat's the one restaurant near you that you'd miss most if it closed? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#restaurants #business #moneyfacts #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-0b73d6.jpg",
+      "messageId": 111
     }
   },
   "draftLog": [
@@ -596,7 +609,8 @@
     1798627571917,
     1798628481259,
     1798635688292,
-    1798638355337
+    1798638355337,
+    1798641959677
   ],
   "telegramOffset": 959632742
 }
