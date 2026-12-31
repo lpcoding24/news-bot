@@ -132,7 +132,21 @@
     "4183bcab76f7": 1798638352404,
     "aa4cffa738ae": 1798638352404,
     "d17a077e6951": 1798638352404,
-    "0b73d6d62c3b": 1798641953491
+    "0b73d6d62c3b": 1798641953491,
+    "fddd38598f26": 1798703162055,
+    "e6bd45fcbad1": 1798703162055,
+    "a4fc558a2eb0": 1798703162055,
+    "dfae56851528": 1798703162055,
+    "3261b27178f8": 1798703162055,
+    "2310d90c2e23": 1798703162055,
+    "3cf2baafbc83": 1798703162055,
+    "181ccfd4135d": 1798703162055,
+    "00af74072368": 1798703162055,
+    "b254e27ce702": 1798703162055,
+    "187c476da27a": 1798703162055,
+    "080d77ed9a3c": 1798703162055,
+    "5a7d83ea3b9c": 1798703162055,
+    "e05ecd6830d4": 1798703162055
   },
   "drafts": {
     "20261224-537160": {
@@ -602,15 +616,27 @@
       "caption": "Restaurant bankruptcies have reached a record high in 2026 📉\n\nAt least 790 restaurant bankruptcy filings have been recorded this year, according to BankruptcyData, the most on record. It's a sign that many eateries are struggling to stay afloat in the current climate.\n\nWhat's the one restaurant near you that you'd miss most if it closed? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: CNBC\n\n#restaurants #business #moneyfacts #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261230-0b73d6.jpg",
       "messageId": 111
+    },
+    "20261231-dfae56": {
+      "id": "20261231-dfae56",
+      "status": "pending",
+      "createdAt": 1798703164090,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "storyTitle": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "headline": "US bans Chinese car sales until at least 2042",
+      "caption": "The US has signed a law blocking Chinese cars from its market for years to come 🚗\n\nPresident Donald Trump has signed legislation banning Chinese car sales in the US until at least 2042. Lawmakers and big carmakers raised concerns about national security and jobs. The law also covers certain car software and hardware linked to China, Russia, Iran or North Korea, though its main focus is China.\n\nWould you ever buy a car made in China if you had the choice? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#carindustry #useconomy #tradeandtrade #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-dfae56.jpg",
+      "messageId": 112
     }
   },
   "draftLog": [
-    1798616753319,
     1798627571917,
     1798628481259,
     1798635688292,
     1798638355337,
-    1798641959677
+    1798641959677,
+    1798703164974
   ],
   "telegramOffset": 959632742
 }
