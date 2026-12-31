@@ -1,12 +1,5 @@
 {
   "seen": {
-    "f72a8236485d": 1798122676828,
-    "ea15278299d8": 1798122676828,
-    "83184e8ddcb2": 1798122676828,
-    "d7fd03b18ee5": 1798122676828,
-    "fa4845bbad8e": 1798122676828,
-    "d19130667d36": 1798122676828,
-    "921729e9e2fa": 1798122676828,
     "7c59f6ada07b": 1798193765248,
     "d42a1d292f59": 1798193765248,
     "32170e86948b": 1798193765248,
@@ -139,18 +132,6 @@
     "10944b545a86": 1798725679212
   },
   "drafts": {
-    "20261224-ea1527": {
-      "id": "20261224-ea1527",
-      "status": "expired",
-      "createdAt": 1798122679073,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-      "storyTitle": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply | Nils Pratley",
-      "headline": "Imperial Brands agrees to fifth takeover bid after four rejections",
-      "caption": "A British tobacco giant has finally said yes to a takeover bid 🚬\n\nImperial Brands has said it is minded to recommend a fifth joint takeover offer from Altria and Japan Tobacco, after rejecting four earlier bids from the same pair. A takeover means a company is bought by another, often at a premium to its share price. The deal would hand control of the Golden Virginia maker to overseas owners.\n\nDo you think big British brands should stay in UK hands? Tell us below 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#takeovers #britishbusiness #stockmarket #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-ea1527.jpg",
-      "messageId": 78
-    },
     "20261225-d42a1d": {
       "id": "20261225-d42a1d",
       "status": "expired",
@@ -597,7 +578,6 @@
     }
   },
   "draftLog": [
-    1798641959677,
     1798703164974,
     1798714883793,
     1798719362274,
