@@ -1,10 +1,5 @@
 {
   "seen": {
-    "a880f97844fa": 1798115467751,
-    "3d18ecb4e81b": 1798115467751,
-    "bc60a7464f67": 1798115467751,
-    "b860e2d42f00": 1798115467751,
-    "e3b7f6ab2a3e": 1798115467751,
     "f72a8236485d": 1798122676828,
     "ea15278299d8": 1798122676828,
     "83184e8ddcb2": 1798122676828,
@@ -141,30 +136,6 @@
     "f78f9f337bdd": 1798719359510
   },
   "drafts": {
-    "20261224-bc60a7": {
-      "id": "20261224-bc60a7",
-      "status": "expired",
-      "createdAt": 1798115470947,
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "storyTitle": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-      "headline": "Tobacco giant set to leave London in £30bn takeover",
-      "caption": "A £30bn deal could take a big name out of the FTSE 100 📉\n\nImperial Brands, the company behind Davidoff cigarettes and Blu Vapes, is set to be taken over in a deal worth £30bn. If it goes ahead, it would be the latest big UK firm to leave the FTSE 100, the index of the country's largest listed companies.\n\nDo you think the UK is losing too many of its biggest companies? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #finance #markets #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-bc60a7.jpg",
-      "messageId": 76
-    },
-    "20261224-e3b7f6": {
-      "id": "20261224-e3b7f6",
-      "status": "expired",
-      "createdAt": 1798115471942,
-      "source": "Sky News",
-      "link": "https://news.sky.com/story/messi-ad-agency-vccp-to-land-goldman-as-investor-13627206",
-      "storyTitle": "Messi ad agency VCCP to land Goldman as investor",
-      "headline": "Messi's ad agency set to get Goldman Sachs backing",
-      "caption": "Goldman Sachs is set to become an investor in the agency behind Messi's drinks ads 🤝\n\nVCCP, the advertising agency that created marketing campaigns for Lionel Messi's drinks brand, is set to be sold to a new investment vehicle backed by Goldman Sachs. The deal shows how big investors are keen to back creative businesses that work with famous names.\n\nWould a famous face make you more likely to try a drinks brand? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#business #marketing #investing #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261224-e3b7f6.jpg",
-      "messageId": 77
-    },
     "20261224-ea1527": {
       "id": "20261224-ea1527",
       "status": "expired",
