@@ -131,7 +131,10 @@
     "4443a102516a": 1798722950388,
     "10944b545a86": 1798725679212,
     "aecf05f941d0": 1798729278690,
-    "770f3a03487f": 1798730151738
+    "770f3a03487f": 1798730151738,
+    "e92b157a1cd4": 1798731064985,
+    "deb1e2e2b678": 1798731064985,
+    "74399899060a": 1798731064985
   },
   "drafts": {
     "20261225-d42a1d": {
@@ -577,13 +580,26 @@
       "caption": "Google reportedly saw consent as a 'speed bump' in its AI race 🤖\n\nInternal company documents suggest Google was worried its Gemini assistant was not growing fast enough, so it pushed hard on AI for children and students who already used its education apps. The story describes this as a $1bn miscalculation, with user consent treated as an obstacle along the way.\n\nWould you be happy for your kids' school apps to use AI tools by default? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bigtech #ai #google #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-4443a1.jpg",
       "messageId": 115
+    },
+    "20261231-e92b15": {
+      "id": "20261231-e92b15",
+      "status": "pending",
+      "createdAt": 1798731066666,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Why has the US banned Chinese cars?",
+      "headline": "Why has the US banned Chinese cars?",
+      "caption": "Why is the US keeping Chinese cars off its roads? 🚗\n\nThe US has banned Chinese cars, and the question is whether it is because they are more advanced than American models or because state subsidies make them cheaper. The answer matters for car prices, competition and the future of the global car industry.\n\nWould you buy a car made in China if you could? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#cars #globaleconomy #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-e92b15.jpg",
+      "messageId": 116
     }
   },
   "draftLog": [
     1798703164974,
     1798714883793,
     1798719362274,
-    1798722953381
+    1798722953381,
+    1798731067282
   ],
   "telegramOffset": 959632742
 }
