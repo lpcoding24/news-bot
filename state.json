@@ -129,7 +129,15 @@
     "187c476da27a": 1798703162055,
     "080d77ed9a3c": 1798703162055,
     "5a7d83ea3b9c": 1798703162055,
-    "e05ecd6830d4": 1798703162055
+    "e05ecd6830d4": 1798703162055,
+    "577ec789ee44": 1798714880977,
+    "982edde41f33": 1798714880977,
+    "3350a8395cd7": 1798714880977,
+    "ec9385e9ef60": 1798714880977,
+    "87b7955f920b": 1798714880977,
+    "9768d9f23619": 1798714880977,
+    "656b22755b45": 1798714880977,
+    "64f544700db8": 1798714880977
   },
   "drafts": {
     "20261224-bc60a7": {
@@ -575,15 +583,27 @@
       "caption": "The US has signed a law blocking Chinese cars from its market for years to come 🚗\n\nPresident Donald Trump has signed legislation banning Chinese car sales in the US until at least 2042. Lawmakers and big carmakers raised concerns about national security and jobs. The law also covers certain car software and hardware linked to China, Russia, Iran or North Korea, though its main focus is China.\n\nWould you ever buy a car made in China if you had the choice? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#carindustry #useconomy #tradeandtrade #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-dfae56.jpg",
       "messageId": 112
+    },
+    "20261231-64f544": {
+      "id": "20261231-64f544",
+      "status": "pending",
+      "createdAt": 1798714883111,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Bet365 boss gets £276m payout but profits fall",
+      "headline": "Founder's payout hits £276m as profits almost halve",
+      "caption": "A £276m payout, while profits drop by about half 💷\n\nDenise Coates, who founded online betting firm Bet365 in 2000, has received a £276m payout. The news comes as the company's profits fall by about 50%. It is a striking contrast that shows how big rewards for bosses can still land even when a business has a tougher year.\n\nDoes a big payout to a founder make sense when profits are falling? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #billionaires #moneynews #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-64f544.jpg",
+      "messageId": 113
     }
   },
   "draftLog": [
-    1798627571917,
     1798628481259,
     1798635688292,
     1798638355337,
     1798641959677,
-    1798703164974
+    1798703164974,
+    1798714883793
   ],
   "telegramOffset": 959632742
 }
