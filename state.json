@@ -134,7 +134,9 @@
     "770f3a03487f": 1798730151738,
     "e92b157a1cd4": 1798731064985,
     "deb1e2e2b678": 1798731064985,
-    "74399899060a": 1798731064985
+    "74399899060a": 1798731064985,
+    "dd041fd1ce5a": 1798733748258,
+    "e6dfd82bb15b": 1798733748258
   },
   "drafts": {
     "20261225-d42a1d": {
@@ -592,6 +594,18 @@
       "caption": "Why is the US keeping Chinese cars off its roads? 🚗\n\nThe US has banned Chinese cars, and the question is whether it is because they are more advanced than American models or because state subsidies make them cheaper. The answer matters for car prices, competition and the future of the global car industry.\n\nWould you buy a car made in China if you could? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#cars #globaleconomy #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-e92b15.jpg",
       "messageId": 116
+    },
+    "20261231-e6dfd8": {
+      "id": "20261231-e6dfd8",
+      "status": "pending",
+      "createdAt": 1798733750393,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "storyTitle": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "headline": "Spain's solar boom is keeping power bills lower",
+      "caption": "Spain has turned sunshine into a big part of its power supply ☀️\n\nSpain has offered tax breaks to households that make their homes greener, and solar has grown fast as a result. Its solar capacity rose from 6.3GW in 2018 to 41.7GW in 2025, and renewables now make up 60% of its power capacity. The government says this has helped keep electricity prices low and stable while energy prices elsewhere have jumped.\n\nWould you install solar panels on your home if you got a tax break? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#renewableenergy #energynews #solarpower #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-e6dfd8.jpg",
+      "messageId": 117
     }
   },
   "draftLog": [
@@ -599,7 +613,8 @@
     1798714883793,
     1798719362274,
     1798722953381,
-    1798731067282
+    1798731067282,
+    1798733750956
   ],
   "telegramOffset": 959632742
 }
