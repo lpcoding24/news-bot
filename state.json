@@ -137,7 +137,8 @@
     "87b7955f920b": 1798714880977,
     "9768d9f23619": 1798714880977,
     "656b22755b45": 1798714880977,
-    "64f544700db8": 1798714880977
+    "64f544700db8": 1798714880977,
+    "f78f9f337bdd": 1798719359510
   },
   "drafts": {
     "20261224-bc60a7": {
@@ -595,6 +596,18 @@
       "caption": "A £276m payout, while profits drop by about half 💷\n\nDenise Coates, who founded online betting firm Bet365 in 2000, has received a £276m payout. The news comes as the company's profits fall by about 50%. It is a striking contrast that shows how big rewards for bosses can still land even when a business has a tougher year.\n\nDoes a big payout to a founder make sense when profits are falling? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #billionaires #moneynews #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-64f544.jpg",
       "messageId": 113
+    },
+    "20261231-f78f9f": {
+      "id": "20261231-f78f9f",
+      "status": "pending",
+      "createdAt": 1798719361446,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "headline": "One careless remark from a boss can hurt a brand for years",
+      "caption": "One ill-judged comment can do lasting damage to a famous brand 🤔\n\nA BBC piece looks at how company leaders' poorly judged remarks can trigger a backlash. The fallout can take a long time to undo, even for well-known names like Gucci and Lululemon. It's a reminder that reputation is one of a business's most valuable assets.\n\nHas a brand ever lost your trust because of something its boss said? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #brands #marketing #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-f78f9f.jpg",
+      "messageId": 114
     }
   },
   "draftLog": [
@@ -602,7 +615,8 @@
     1798638355337,
     1798641959677,
     1798703164974,
-    1798714883793
+    1798714883793,
+    1798719362274
   ],
   "telegramOffset": 959632742
 }
