@@ -133,7 +133,9 @@
     "9768d9f23619": 1798714880977,
     "656b22755b45": 1798714880977,
     "64f544700db8": 1798714880977,
-    "f78f9f337bdd": 1798719359510
+    "f78f9f337bdd": 1798719359510,
+    "9899eb3f8a52": 1798722950388,
+    "4443a102516a": 1798722950388
   },
   "drafts": {
     "20261224-ea1527": {
@@ -579,15 +581,27 @@
       "caption": "One ill-judged comment can do lasting damage to a famous brand 🤔\n\nA BBC piece looks at how company leaders' poorly judged remarks can trigger a backlash. The fallout can take a long time to undo, even for well-known names like Gucci and Lululemon. It's a reminder that reputation is one of a business's most valuable assets.\n\nHas a brand ever lost your trust because of something its boss said? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #brands #marketing #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-f78f9f.jpg",
       "messageId": 114
+    },
+    "20261231-4443a1": {
+      "id": "20261231-4443a1",
+      "status": "pending",
+      "createdAt": 1798722952457,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "storyTitle": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "headline": "Google's rush to win the AI race may have cost it $1bn",
+      "caption": "Google reportedly saw consent as a 'speed bump' in its AI race 🤖\n\nInternal company documents suggest Google was worried its Gemini assistant was not growing fast enough, so it pushed hard on AI for children and students who already used its education apps. The story describes this as a $1bn miscalculation, with user consent treated as an obstacle along the way.\n\nWould you be happy for your kids' school apps to use AI tools by default? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#bigtech #ai #google #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-4443a1.jpg",
+      "messageId": 115
     }
   },
   "draftLog": [
-    1798635688292,
     1798638355337,
     1798641959677,
     1798703164974,
     1798714883793,
-    1798719362274
+    1798719362274,
+    1798722953381
   ],
   "telegramOffset": 959632742
 }
