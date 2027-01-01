@@ -143,7 +143,18 @@
     "0906e672dc9e": 1798790478382,
     "d555d23d7f08": 1798790478382,
     "5ca82e3a56ed": 1798790478382,
-    "31775f3c828f": 1798790478382
+    "31775f3c828f": 1798790478382,
+    "628333184d4e": 1798802145753,
+    "d7389bd1bff4": 1798802145753,
+    "1b9df6ad7bb5": 1798802145753,
+    "b409257d9b32": 1798802145753,
+    "cd157f6b0922": 1798802145753,
+    "42a64ccb2d39": 1798802145753,
+    "364435945efe": 1798802145753,
+    "6b5927eb010c": 1798802145753,
+    "8c7d81125f5f": 1798802145753,
+    "04bb3262a012": 1798802145753,
+    "8020f86b46e2": 1798802145753
   },
   "drafts": {
     "20261225-e5f599": {
@@ -601,15 +612,27 @@
       "caption": "Higher US car tariffs on Canada could shake up North America's car industry 🚗\n\nThe US has raised tariffs on car imports from Canada, escalating the trade war between the two countries. Experts warn the extra costs could disrupt North America's car sector, the second-largest in the world after China.\n\nDo you think car prices will go up where you live? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #trade #cars #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-7f7f37.jpg",
       "messageId": 118
+    },
+    "20270101-8020f8": {
+      "id": "20270101-8020f8",
+      "status": "pending",
+      "createdAt": 1798802147491,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "storyTitle": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "headline": "US tariffs on Canadian cars and parts rise to 35%",
+      "caption": "Tariffs on Canadian cars just went up, and the trade war is back on 🚗\n\nThe White House has raised tariffs on Canadian passenger vehicles and car parts from 25% to 35%. It stops short of the doubling that had been threatened, but it still reignites a simmering trade dispute between the two neighbours.\n\nWould you pay more for a car if tariffs pushed prices up? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#trade #cars #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-8020f8.jpg",
+      "messageId": 119
     }
   },
   "draftLog": [
-    1798714883793,
     1798719362274,
     1798722953381,
     1798731067282,
     1798733750956,
-    1798790481535
+    1798790481535,
+    1798802148042
   ],
   "telegramOffset": 959632742
 }
