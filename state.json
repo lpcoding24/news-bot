@@ -155,7 +155,8 @@
     "8c7d81125f5f": 1798802145753,
     "04bb3262a012": 1798802145753,
     "8020f86b46e2": 1798802145753,
-    "30a13b005571": 1798806666620
+    "30a13b005571": 1798806666620,
+    "0322ee421f0e": 1798811146667
   },
   "drafts": {
     "20261225-e5f599": {
@@ -637,6 +638,18 @@
       "caption": "One of Britain's biggest buyout firms is weighing a bid for a London-listed company 📈\n\nBridgepoint, one of the UK's largest private equity firms, is reportedly exploring a takeover of EKF Diagnostics, a London-listed medical technology business. A take-private deal would mean the company is bought and taken off the stock market. Nothing is agreed yet, so it is one to watch.\n\nWould you rather see more UK companies stay on the stock market or be bought out? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#takeovers #privateequity #londonstockexchange #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-30a13b.jpg",
       "messageId": 120
+    },
+    "20270101-0322ee": {
+      "id": "20270101-0322ee",
+      "status": "pending",
+      "createdAt": 1798811148787,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+      "storyTitle": "A role in stone: British teenagers carve out futures in medieval building skills",
+      "headline": "Teenagers are learning 800-year-old stone carving skills",
+      "caption": "Young apprentices are keeping medieval stonemasonry alive 🪨\n\nIn Beverley, Yorkshire, St Mary's church needs repairs and has turned to local students to help fix a shortage of skilled builders. The church dates from the 12th century and is known for its carvings and ceilings, so the work needs real craft. It's a reminder that some of the most valuable jobs come from learning a trade by hand.\n\nWould you consider a hands-on trade over a desk job? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#craftsmanship #apprenticeships #skillsshortage #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-0322ee.jpg",
+      "messageId": 121
     }
   },
   "draftLog": [
@@ -644,7 +657,8 @@
     1798733750956,
     1798790481535,
     1798802148042,
-    1798806669414
+    1798806669414,
+    1798811149463
   ],
   "telegramOffset": 959632742
 }
