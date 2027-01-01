@@ -156,7 +156,9 @@
     "8020f86b46e2": 1798802145753,
     "30a13b005571": 1798806666620,
     "0322ee421f0e": 1798811146667,
-    "f382961dbfc6": 1798818345944
+    "f382961dbfc6": 1798818345944,
+    "d78118109f33": 1798821063315,
+    "94b30081a187": 1798821063315
   },
   "drafts": {
     "20261226-6489b7": {
@@ -650,15 +652,27 @@
       "caption": "Dubai bookings are falling as Britons rethink their holidays 🏖️\n\nTravel experts say Dubai has become far less popular since the Iran war began, while Turkey, Egypt and other Middle East resorts are cutting prices to attract visitors. A study also found almost a quarter of people plan no holiday this year at all.\n\nHas anything changed where you book your holidays lately? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#travel #moneynews #holidays #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-f38296.jpg",
       "messageId": 122
+    },
+    "20270101-94b300": {
+      "id": "20270101-94b300",
+      "status": "pending",
+      "createdAt": 1798821065238,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+      "storyTitle": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+      "headline": "US raises tariffs on Canadian cars and car parts",
+      "caption": "The US has raised tariffs on cars from Canada, reigniting the trade fight\n\nPresident Donald Trump has increased tariffs on cars imported from Canada, the latest step in a trade war the White House started against its neighbour. Tariffs are taxes on imports, so the change could affect what car buyers pay and how carmakers plan their supply chains.\n\nWould you pay more for a car if import taxes went up? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#tradewar #tariffs #carindustry #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-94b300.jpg",
+      "messageId": 123
     }
   },
   "draftLog": [
-    1798733750956,
     1798790481535,
     1798802148042,
     1798806669414,
     1798811149463,
-    1798818348480
+    1798818348480,
+    1798821066161
   ],
   "telegramOffset": 959632742
 }
