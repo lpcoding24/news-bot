@@ -154,7 +154,8 @@
     "6b5927eb010c": 1798802145753,
     "8c7d81125f5f": 1798802145753,
     "04bb3262a012": 1798802145753,
-    "8020f86b46e2": 1798802145753
+    "8020f86b46e2": 1798802145753,
+    "30a13b005571": 1798806666620
   },
   "drafts": {
     "20261225-e5f599": {
@@ -624,15 +625,27 @@
       "caption": "Tariffs on Canadian cars just went up, and the trade war is back on 🚗\n\nThe White House has raised tariffs on Canadian passenger vehicles and car parts from 25% to 35%. It stops short of the doubling that had been threatened, but it still reignites a simmering trade dispute between the two neighbours.\n\nWould you pay more for a car if tariffs pushed prices up? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#trade #cars #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-8020f8.jpg",
       "messageId": 119
+    },
+    "20270101-30a13b": {
+      "id": "20270101-30a13b",
+      "status": "pending",
+      "createdAt": 1798806668601,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/bridgepoint-eyes-take-private-of-london-listed-ekf-diagnostics-13629063",
+      "storyTitle": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
+      "headline": "Buyout giant Bridgepoint eyes London-listed EKF Diagnostics",
+      "caption": "One of Britain's biggest buyout firms is weighing a bid for a London-listed company 📈\n\nBridgepoint, one of the UK's largest private equity firms, is reportedly exploring a takeover of EKF Diagnostics, a London-listed medical technology business. A take-private deal would mean the company is bought and taken off the stock market. Nothing is agreed yet, so it is one to watch.\n\nWould you rather see more UK companies stay on the stock market or be bought out? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#takeovers #privateequity #londonstockexchange #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-30a13b.jpg",
+      "messageId": 120
     }
   },
   "draftLog": [
-    1798719362274,
     1798722953381,
     1798731067282,
     1798733750956,
     1798790481535,
-    1798802148042
+    1798802148042,
+    1798806669414
   ],
   "telegramOffset": 959632742
 }
