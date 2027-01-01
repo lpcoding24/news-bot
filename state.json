@@ -155,7 +155,8 @@
     "04bb3262a012": 1798802145753,
     "8020f86b46e2": 1798802145753,
     "30a13b005571": 1798806666620,
-    "0322ee421f0e": 1798811146667
+    "0322ee421f0e": 1798811146667,
+    "f382961dbfc6": 1798818345944
   },
   "drafts": {
     "20261226-6489b7": {
@@ -637,6 +638,18 @@
       "caption": "Young apprentices are keeping medieval stonemasonry alive 🪨\n\nIn Beverley, Yorkshire, St Mary's church needs repairs and has turned to local students to help fix a shortage of skilled builders. The church dates from the 12th century and is known for its carvings and ceilings, so the work needs real craft. It's a reminder that some of the most valuable jobs come from learning a trade by hand.\n\nWould you consider a hands-on trade over a desk job? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#craftsmanship #apprenticeships #skillsshortage #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-0322ee.jpg",
       "messageId": 121
+    },
+    "20270101-f38296": {
+      "id": "20270101-f38296",
+      "status": "pending",
+      "createdAt": 1798818347906,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+      "storyTitle": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "headline": "Dubai bookings plummet as Britons rethink summer trips",
+      "caption": "Dubai bookings are falling as Britons rethink their holidays 🏖️\n\nTravel experts say Dubai has become far less popular since the Iran war began, while Turkey, Egypt and other Middle East resorts are cutting prices to attract visitors. A study also found almost a quarter of people plan no holiday this year at all.\n\nHas anything changed where you book your holidays lately? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#travel #moneynews #holidays #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-f38296.jpg",
+      "messageId": 122
     }
   },
   "draftLog": [
@@ -644,7 +657,8 @@
     1798790481535,
     1798802148042,
     1798806669414,
-    1798811149463
+    1798811149463,
+    1798818348480
   ],
   "telegramOffset": 959632742
 }
