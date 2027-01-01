@@ -136,7 +136,20 @@
     "deb1e2e2b678": 1798731064985,
     "74399899060a": 1798731064985,
     "dd041fd1ce5a": 1798733748258,
-    "e6dfd82bb15b": 1798733748258
+    "e6dfd82bb15b": 1798733748258,
+    "c79b91cff718": 1798790478382,
+    "34665ce3daf7": 1798790478382,
+    "e7689ea7f06c": 1798790478382,
+    "9606ff5761c9": 1798790478382,
+    "756966d7883f": 1798790478382,
+    "9f5386d06881": 1798790478382,
+    "d319acb439a9": 1798790478382,
+    "7f7f3736dcc8": 1798790478382,
+    "d7f179812057": 1798790478382,
+    "0906e672dc9e": 1798790478382,
+    "d555d23d7f08": 1798790478382,
+    "5ca82e3a56ed": 1798790478382,
+    "31775f3c828f": 1798790478382
   },
   "drafts": {
     "20261225-d42a1d": {
@@ -606,15 +619,27 @@
       "caption": "Spain has turned sunshine into a big part of its power supply ☀️\n\nSpain has offered tax breaks to households that make their homes greener, and solar has grown fast as a result. Its solar capacity rose from 6.3GW in 2018 to 41.7GW in 2025, and renewables now make up 60% of its power capacity. The government says this has helped keep electricity prices low and stable while energy prices elsewhere have jumped.\n\nWould you install solar panels on your home if you got a tax break? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#renewableenergy #energynews #solarpower #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261231-e6dfd8.jpg",
       "messageId": 117
+    },
+    "20270101-7f7f37": {
+      "id": "20270101-7f7f37",
+      "status": "pending",
+      "createdAt": 1798790480574,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "headline": "Trump hikes car tariffs on Canada in trade row",
+      "caption": "Higher US car tariffs on Canada could shake up North America's car industry 🚗\n\nThe US has raised tariffs on car imports from Canada, escalating the trade war between the two countries. Experts warn the extra costs could disrupt North America's car sector, the second-largest in the world after China.\n\nDo you think car prices will go up where you live? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#business #trade #cars #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-7f7f37.jpg",
+      "messageId": 118
     }
   },
   "draftLog": [
-    1798703164974,
     1798714883793,
     1798719362274,
     1798722953381,
     1798731067282,
-    1798733750956
+    1798733750956,
+    1798790481535
   ],
   "telegramOffset": 959632742
 }
