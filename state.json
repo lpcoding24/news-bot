@@ -1,6 +1,5 @@
 {
   "seen": {
-    "e5f599b959a1": 1798206351964,
     "835f4cf0d5d9": 1798234222045,
     "6489b7e643eb": 1798268471495,
     "6e113b940a4e": 1798269345224,
@@ -159,18 +158,6 @@
     "0322ee421f0e": 1798811146667
   },
   "drafts": {
-    "20261225-e5f599": {
-      "id": "20261225-e5f599",
-      "status": "expired",
-      "createdAt": 1798206354028,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-      "storyTitle": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
-      "headline": "UK house prices split in two as mortgages bite",
-      "caption": "Britain's property market is splitting in two 🏠\n\nForecasts suggest the north of England and Scotland will keep seeing prices rise into 2027, while parts of southern England, including London, face talk of a quiet crash. Inflation and a Bank of England base rate rise to 4% have pushed mortgage costs up and slowed sales.\n\nAre you seeing this split where you live, or is your area different? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ukproperty #housingmarket #moneyfacts #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261225-e5f599.jpg",
-      "messageId": 81
-    },
     "20261226-6489b7": {
       "id": "20261226-6489b7",
       "status": "expired",
