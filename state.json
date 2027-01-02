@@ -157,7 +157,9 @@
     "da6b8817292e": 1798888549551,
     "2c09629aedf1": 1798888549551,
     "466406a506ae": 1798888549551,
-    "945256e17936": 1798888549551
+    "945256e17936": 1798888549551,
+    "f5f5c0116eac": 1798893946979,
+    "97d90bb18cbc": 1798893946979
   },
   "drafts": {
     "20261226-fa4394": {
@@ -627,15 +629,27 @@
       "caption": "Light after sunset is changing lives across sub-Saharan Africa ☀️\n\nMany families beyond national grids have relied on candles, kerosene and small torches. Affordable pay-as-you-go solar plans are now spreading fast, bringing electricity to millions of homes and businesses. Experts describe it as a tipping point for energy access.\n\nWould you pay for power in small weekly amounts if it meant having it at home? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#solarenergy #africa #cleanenergy #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-05d56d.jpg",
       "messageId": 125
+    },
+    "20270102-97d90b": {
+      "id": "20270102-97d90b",
+      "status": "pending",
+      "createdAt": 1798893949084,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+      "storyTitle": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+      "headline": "Can Britain's flying taxi pioneer deliver on its big promise?",
+      "caption": "Flying taxis are edging closer to reality, but can Britain's pioneer deliver? ✈️\n\nVertical Aerospace, a British company building electric aircraft, is looking for a big investor to help it start commercial service. The race is getting tougher, with competitors also chasing the same goal.\n\nWould you ever take a flying taxi over a regular car or train for a short trip? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#flyingtaxi #aviation #startups #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-97d90b.jpg",
+      "messageId": 126
     }
   },
   "draftLog": [
-    1798806669414,
     1798811149463,
     1798818348480,
     1798821066161,
     1798881348000,
-    1798888552448
+    1798888552448,
+    1798893949772
   ],
   "telegramOffset": 959632742
 }
