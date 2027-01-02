@@ -153,7 +153,10 @@
     "97d90bb18cbc": 1798893946979,
     "024e198635cb": 1798898473578,
     "b0a5a07ae29c": 1798898473578,
-    "87b4a6136cd5": 1798898473578
+    "87b4a6136cd5": 1798898473578,
+    "5079dd909cd9": 1798905668484,
+    "544bfa560458": 1798905668484,
+    "ca8fe1ee13e5": 1798905668484
   },
   "drafts": {
     "20261227-4683e6": {
@@ -635,15 +638,27 @@
       "caption": "Creases are the new cool, and AI is part of the reason 🧥\n\nForget pressed shirts and pristine jeans. For 2027, clothes that look worn in and human-made are tipped to be one of fashion's biggest trends. The shift is partly a backlash against AI, as deepfakes make polished and perfect images feel less trustworthy.\n\nWould you wear clothes with creases or scuffs on purpose? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#fashiontrends #style #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-024e19.jpg",
       "messageId": 127
+    },
+    "20270102-5079dd": {
+      "id": "20270102-5079dd",
+      "status": "pending",
+      "createdAt": 1798905670357,
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+      "storyTitle": "Surge in heating oil prices after strikes on Iran",
+      "headline": "Heating oil prices jump after strikes on Iran",
+      "caption": "Heating oil is getting pricier fast 🛢️\n\nSome suppliers are now charging around £330 for 300 litres of heating oil. That's well above the average of £275 seen on New Year's Eve, and the rise follows strikes on Iran. If you heat your home with oil, it's a good time to check your supplier's prices.\n\nDo you heat your home with oil, gas or electric? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: BBC\n\n#heatingoil #energyprices #costofliving #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-5079dd.jpg",
+      "messageId": 128
     }
   },
   "draftLog": [
-    1798818348480,
     1798821066161,
     1798881348000,
     1798888552448,
     1798893949772,
-    1798898476745
+    1798898476745,
+    1798905670978
   ],
   "telegramOffset": 959632742
 }
