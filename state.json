@@ -159,7 +159,10 @@
     "466406a506ae": 1798888549551,
     "945256e17936": 1798888549551,
     "f5f5c0116eac": 1798893946979,
-    "97d90bb18cbc": 1798893946979
+    "97d90bb18cbc": 1798893946979,
+    "024e198635cb": 1798898473578,
+    "b0a5a07ae29c": 1798898473578,
+    "87b4a6136cd5": 1798898473578
   },
   "drafts": {
     "20261226-fa4394": {
@@ -641,15 +644,27 @@
       "caption": "Flying taxis are edging closer to reality, but can Britain's pioneer deliver? ✈️\n\nVertical Aerospace, a British company building electric aircraft, is looking for a big investor to help it start commercial service. The race is getting tougher, with competitors also chasing the same goal.\n\nWould you ever take a flying taxi over a regular car or train for a short trip? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#flyingtaxi #aviation #startups #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-97d90b.jpg",
       "messageId": 126
+    },
+    "20270102-024e19": {
+      "id": "20270102-024e19",
+      "status": "pending",
+      "createdAt": 1798898476100,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+      "storyTitle": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+      "headline": "Fashion's new must-have: clothes that look lived in",
+      "caption": "Creases are the new cool, and AI is part of the reason 🧥\n\nForget pressed shirts and pristine jeans. For 2027, clothes that look worn in and human-made are tipped to be one of fashion's biggest trends. The shift is partly a backlash against AI, as deepfakes make polished and perfect images feel less trustworthy.\n\nWould you wear clothes with creases or scuffs on purpose? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#fashiontrends #style #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-024e19.jpg",
+      "messageId": 127
     }
   },
   "draftLog": [
-    1798811149463,
     1798818348480,
     1798821066161,
     1798881348000,
     1798888552448,
-    1798893949772
+    1798893949772,
+    1798898476745
   ],
   "telegramOffset": 959632742
 }
