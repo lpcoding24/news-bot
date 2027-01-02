@@ -1,14 +1,5 @@
 {
   "seen": {
-    "ef4fd2ff37ed": 1798293674833,
-    "fa43945cfa22": 1798293674833,
-    "496dd7e42247": 1798293674833,
-    "fe6c1946694a": 1798293674833,
-    "dbf991f6e4b9": 1798293674833,
-    "b25644cea310": 1798293674833,
-    "39c34cfe90e8": 1798293674833,
-    "a98f0b290c93": 1798293674833,
-    "29bd2cfa96e6": 1798293674833,
     "4683e6a1c208": 1798356657677,
     "5a22362cc547": 1798356657677,
     "a1eeda6c5ad4": 1798356657677,
@@ -165,18 +156,6 @@
     "87b4a6136cd5": 1798898473578
   },
   "drafts": {
-    "20261226-fa4394": {
-      "id": "20261226-fa4394",
-      "status": "expired",
-      "createdAt": 1798293676794,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
-      "storyTitle": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
-      "headline": "Ford to end 100 years of car making in Cologne",
-      "caption": "A 100-year run of car making in Germany is coming to an end 🚗\n\nFord is set to stop all vehicle production at its Cologne-Niehl plant in June 2028, with 2,300 jobs lost and costs of €2bn (£1.7bn). The move reflects a tough time for the German car industry as it faces fierce competition from China.\n\nWould you still buy a car from a brand that has pulled out of making cars in Europe? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#ford #carindustry #jobs #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-fa4394.jpg",
-      "messageId": 87
-    },
     "20261227-4683e6": {
       "id": "20261227-4683e6",
       "status": "expired",
