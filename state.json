@@ -150,7 +150,14 @@
     "94b30081a187": 1798821063315,
     "688c188942cf": 1798877745154,
     "941fd9932b6e": 1798881345577,
-    "509c63b01663": 1798881345577
+    "509c63b01663": 1798881345577,
+    "be24935fac20": 1798888549551,
+    "bff70f44e0b7": 1798888549551,
+    "05d56de54d71": 1798888549551,
+    "da6b8817292e": 1798888549551,
+    "2c09629aedf1": 1798888549551,
+    "466406a506ae": 1798888549551,
+    "945256e17936": 1798888549551
   },
   "drafts": {
     "20261226-fa4394": {
@@ -608,15 +615,27 @@
       "caption": "A well-known high street name may be running out of road 🛍️\n\nTG Jones, the high street retailer that traded for centuries as WH Smith, is facing growing doubts over its future. Hopes of a rescue deal with the Canadian owner of HMV are fading this weekend.\n\nDo you still visit high street shops, or do most of your buying happen online? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#retail #highstreet #business #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-509c63.jpg",
       "messageId": 124
+    },
+    "20270102-05d56d": {
+      "id": "20270102-05d56d",
+      "status": "pending",
+      "createdAt": 1798888551620,
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+      "storyTitle": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+      "headline": "Pay-as-you-go solar is booming across sub-Saharan Africa",
+      "caption": "Light after sunset is changing lives across sub-Saharan Africa ☀️\n\nMany families beyond national grids have relied on candles, kerosene and small torches. Affordable pay-as-you-go solar plans are now spreading fast, bringing electricity to millions of homes and businesses. Experts describe it as a tipping point for energy access.\n\nWould you pay for power in small weekly amounts if it meant having it at home? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#solarenergy #africa #cleanenergy #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-05d56d.jpg",
+      "messageId": 125
     }
   },
   "draftLog": [
-    1798802148042,
     1798806669414,
     1798811149463,
     1798818348480,
     1798821066161,
-    1798881348000
+    1798881348000,
+    1798888552448
   ],
   "telegramOffset": 959632742
 }
