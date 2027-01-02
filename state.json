@@ -1,7 +1,5 @@
 {
   "seen": {
-    "052a2f33638f": 1798275678645,
-    "09874ea839f6": 1798275678645,
     "6389b7c951fa": 1798281077614,
     "bf08db98ae50": 1798281077614,
     "6c7c9d769820": 1798281077614,
@@ -155,33 +153,11 @@
     "f382961dbfc6": 1798818345944,
     "d78118109f33": 1798821063315,
     "94b30081a187": 1798821063315,
-    "688c188942cf": 1798877745154
+    "688c188942cf": 1798877745154,
+    "941fd9932b6e": 1798881345577,
+    "509c63b01663": 1798881345577
   },
   "drafts": {
-    "20261226-09874e": {
-      "id": "20261226-09874e",
-      "status": "expired",
-      "createdAt": 1798275681733,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-      "storyTitle": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-      "headline": "Boxing Day shoppers are spending less on the high street",
-      "caption": "Fewer people are heading to the shops for Boxing Day sales this year 🛍️\n\nShoppers are still expected to spend £3.7bn in the post-Christmas sales, but that is 2% down on last year. Cost of living pressures and a longer festive break are cutting into one of the biggest shopping days of the year, while more people are buying online instead.\n\nDid you go out for Boxing Day sales this year, or stay on the sofa? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#boxingday #ukeconomy #retailnews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-09874e.jpg",
-      "messageId": 83
-    },
-    "20261226-052a2f": {
-      "id": "20261226-052a2f",
-      "status": "expired",
-      "createdAt": 1798275682535,
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-      "storyTitle": "From AI crash to El Niño: five threats to the global economy in 2027",
-      "headline": "Five threats that could hit the global economy in 2027",
-      "caption": "The global economy surprised many in 2026. Can it keep it up? 🌍\n\nThe economy weathered a turbulent 2026 better than feared, helped by the boom in AI investment. The Guardian looks at the key questions that will decide whether that strength carries on into the new year, including the risk of an AI crash and the impact of El Niño.\n\nDo you think the AI boom will keep the economy strong next year? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: The Guardian\n\n#globaleconomy #ai #moneynews #businessnews #success",
-      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20261226-052a2f.jpg",
-      "messageId": 84
-    },
     "20261226-6c7c9d": {
       "id": "20261226-6c7c9d",
       "status": "expired",
@@ -649,6 +625,18 @@
       "caption": "The US has raised tariffs on cars from Canada, reigniting the trade fight\n\nPresident Donald Trump has increased tariffs on cars imported from Canada, the latest step in a trade war the White House started against its neighbour. Tariffs are taxes on imports, so the change could affect what car buyers pay and how carmakers plan their supply chains.\n\nWould you pay more for a car if import taxes went up? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#tradewar #tariffs #carindustry #businessnews #success",
       "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270101-94b300.jpg",
       "messageId": 123
+    },
+    "20270102-509c63": {
+      "id": "20270102-509c63",
+      "status": "pending",
+      "createdAt": 1798881347384,
+      "source": "Sky News",
+      "link": "https://news.sky.com/story/tg-jones-fate-in-doubt-as-rescue-talks-falter-with-hmv-owner-13629298",
+      "storyTitle": "TG Jones’ fate in doubt as rescue talks falter with HMV-owner",
+      "headline": "High street chain's future in doubt as rescue talks stall",
+      "caption": "A well-known high street name may be running out of road 🛍️\n\nTG Jones, the high street retailer that traded for centuries as WH Smith, is facing growing doubts over its future. Hopes of a rescue deal with the Canadian owner of HMV are fading this weekend.\n\nDo you still visit high street shops, or do most of your buying happen online? 👇\n\nFollow @successbehindit for business news made simple.\n\nSource: Sky News\n\n#retail #highstreet #business #businessnews #success",
+      "imageUrl": "https://raw.githubusercontent.com/lpcoding24/news-bot/main/drafts/20270102-509c63.jpg",
+      "messageId": 124
     }
   },
   "draftLog": [
@@ -656,7 +644,8 @@
     1798806669414,
     1798811149463,
     1798818348480,
-    1798821066161
+    1798821066161,
+    1798881348000
   ],
   "telegramOffset": 959632742
 }
